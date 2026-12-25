@@ -12,10 +12,10 @@ Partially adapted from various Inorganic Chemistry lectures and Professor [Hyung
 
 Among atomic orbitals, the most interesting orbitals are arguably the $d$ orbitals. Not only are they important in inorganic chemistry and organometallic chemistry, they also look more interesting than the simpler $s$ or $p$ orbitals without being too complicated like the $f$ orbitals.
 
-Among a set of five $d$ orbitals, the orbital with the most interesting shape is the $d_{z^2}$ orbital. How come other $d$ orbitals have four symmetrical lobes, where as the $d_{z^2}$ orbital has two opposing lobes with a ring in the middle? In this article, we figure out why the $d_{z^2}$ orbital has this unusual shape by deriving it in a very simple way.
+Among a set of five $d$ orbitals, the orbital with the most interesting shape is the $d_{z^2}$ orbital. How come other $d$ orbitals have four symmetrical lobes, whereas the $d_{z^2}$ orbital has two opposing lobes with a ring in the middle? In this article, we figure out why the $d_{z^2}$ orbital has this unusual shape by deriving it in a very simple way.
 
 # A Simple Trend?
-Let’s look at the trend of the orbital shapes as we go from $1s$ → $2p$ → $3d$. We will only consider the angular properties of orbitals while ignoring any radial aspects. The $s$ orbital is just a sphere - same from all angles with no angular nodes. The three $p$ orbitals each consist of two opposing lobes, pointing at $x$, $y$, and $z$ directions. They each have one angular node that separates the two lobes (the nodal planes being $x = 0$, $y = 0$, $z = 0$). From this observation, you would expect the $d$ orbitals to each have four symmetric lobes with two angular nodal planes inbetween them.
+Let’s look at the trend of the orbital shapes as we go from $1s$ → $2p$ → $3d$. We will only consider the angular properties of orbitals while ignoring any radial aspects. The $s$ orbital is just a sphere - same from all angles with no angular nodes. The three $p$ orbitals each consist of two opposing lobes, pointing at $x$, $y$, and $z$ directions. They each have one angular node that separates the two lobes (the nodal planes being $x = 0$, $y = 0$, $z = 0$). From this observation, you would expect the $d$ orbitals to each have four symmetric lobes with two angular nodal planes between them.
 
 ![Family of orbitals](/assets/img/d-orbitals/all_orbitals.png)
 
@@ -29,7 +29,7 @@ Moving on to linear independence, suppose we have a set of vectors. When any vec
 
 ![unit vectors](/assets/img/d-orbitals/unit_vectors.png)
 
-The set of three unit vectors $\hat{x}$, $\hat{y}$, and $\hat{j}$, each in the $x$, $y$, or $z$ direction respectively, is linearly independent. This is because you cannot obtain the unit vector $\hat{x}$ with any linear combination of unit vectors $\hat{y}$ and $\hat{z}$, as $\hat{y}$ and $\hat{z}$ are perpendicular to $\hat{x}$. Any linear combination of $\hat{y}$ and $\hat{z}$ would be perpendicular to $\hat{x}$, so the linear combination cannot form the $\hat{x}$ unit vector. The same goes for $\hat{y}$ and for $\hat{z}$, making the set $\left\\{\hat{x},\, \hat{y},\, \hat{z}\right\\}$ linearly independent[^1].
+The set of three unit vectors $\hat{x}$, $\hat{y}$, and $\hat{z}$, each in the $x$, $y$, or $z$ direction respectively, is linearly independent. This is because you cannot obtain the unit vector $\hat{x}$ with any linear combination of unit vectors $\hat{y}$ and $\hat{z}$, as $\hat{y}$ and $\hat{z}$ are perpendicular to $\hat{x}$. Any linear combination of $\hat{y}$ and $\hat{z}$ would be perpendicular to $\hat{x}$, so the linear combination cannot form the $\hat{x}$ unit vector. The same goes for $\hat{y}$ and for $\hat{z}$, making the set $\left\\{\hat{x},\, \hat{y},\, \hat{z}\right\\}$ linearly independent[^1].
 
 This is the same for atomic orbitals. Take a set of $p$ orbitals for example. Roughly speaking, the $p_x$ orbital corresponds to the unit vector $\hat{x}$, the $p_y$ orbital to $\hat{y}$, and the $p_z$ orbital to $\hat{z}$. Therefore, roughly speaking, a set of $p$ orbitals should be linearly independent. To really check if a set of $p$ orbital is linearly independent, we need to have a way to determine if two orbitals are perpendicular (more precisely, orthogonal) or not.
 
@@ -45,7 +45,7 @@ For $p_x$ and $p_y$ orbitals, the product has two positive parts and two negativ
 
 # *d* orbitals
 
-With the mathematical details out of the way, let us discuss about $d$ orbitals. Like $p$ orbitals, a set of $d$ orbitals should be linearly independent. Previously, we supposed that a set of $d$ orbitals could contain six $d$ orbitals rather than five: $d_{xy}$, $d_{yz}$, $d_{xz}$, $d_{x^2 - y^2}$, $d_{z^2 - x^2}$, $d_{z^2 - y^2}$. The question is, are these $d$ orbitals linearly independent?
+With the mathematical details out of the way, let us discuss $d$ orbitals. Like $p$ orbitals, a set of $d$ orbitals should be linearly independent. Previously, we supposed that a set of $d$ orbitals could contain six $d$ orbitals rather than five: $d_{xy}$, $d_{yz}$, $d_{xz}$, $d_{x^2 - y^2}$, $d_{z^2 - x^2}$, $d_{z^2 - y^2}$. The question is, are these $d$ orbitals linearly independent?
 
 To begin with, let us start with a set of three $d$ orbitals: $\left\\{d_{xy},\, d_{yz},\, d_{xz}\right\\}$. The picture below shows that the $d_{xz}$ orbital and $d_{yz}$ orbital are orthogonal. 
 
@@ -59,11 +59,11 @@ Likewise, the three $d$ orbitals are mutually orthogonal, and like the set of th
 
 $d_{x^2 - y^2}$ is also orthogonal with $d_{xz}$ (as shown above), as well as $d_{yz}$ (not shown). As the orbitals of the set $\left\\{d_{xy},\, d_{yz},\, d_{xz},\, d_{x^2 - y^2}\right\\}$ are all mutually orthogonal, the set of four $d$ orbitals is also linearly independent.
 
-What happens if we add the $d_{z^2 - x^2}$ orbital and $d_{z^2 - y^2}$ orbital to the set $\left\\{d_{xy},\, d_{yz},\, d_{xz},\, d_{x^2 - y^2}\right\\}$, resulting in a set of six $d$ orbitals $\left\\{d_{xy},\, d_{yz},\, d_{xz},\, d_{x^2 - y^2},\, d_{z^2 - x^2},\, d_{z^2 - y^2}\right\\}$? Like $d_{x^2 - y^2}$, the two new $d$ orbitals should be orthogonal to $d_{xy}$, $d_{yz}$, $d_{xz}$, and $d_{x^2 - y^2}$. Below is the product of $d_{z^2 - x^2}$ and $d_{x^2 - y^2}$ and the product of $d_{z^2 - y^2}$ and $d_{x^2 - y^2}$.
+What happens if we add the $d_{z^2 - x^2}$ orbital and $d_{z^2 - y^2}$ orbital to the set $\left\\{d_{xy},\, d_{yz},\, d_{xz},\, d_{x^2 - y^2}\right\\}$, resulting in a set of six $d$ orbitals $\\{d_{xy},\, d_{yz},\, d_{xz},\,\allowbreak d_{x^2 - y^2},\, d_{z^2 - x^2},\, d_{z^2 - y^2}\\}$? Like $d_{x^2 - y^2}$, the two new $d$ orbitals should be orthogonal to $d_{xy}$, $d_{yz}$, $d_{xz}$, and $d_{x^2 - y^2}$. Below is the product of $d_{z^2 - x^2}$ and $d_{x^2 - y^2}$ and the product of $d_{z^2 - y^2}$ and $d_{x^2 - y^2}$.
 
 ![product of new d orbitals](/assets/img/d-orbitals/nonzero_product.png)
 
-Unfortunately, **the $d_{z^2 - x^2}$ and $d_{z^2 - y^2}$ orbitals are not orthogonal with $d_{x^2 - y^2}$.** The product of $d_{z^2 - x^2}$ and $d_{x^2 - y^2}$ has more negative lobes than positive lobes. The product of $d_{z^2 - y^2}$ and $d_{x^2 - y^2}$ has more positive lobes than negative lobes.
+Unfortunately, **the $d_{z^2 - x^2}$ and $d_{z^2 - y^2}$ orbitals are not orthogonal with $d_{x^2 - y^2}$.** The product of $d_{z^2 - x^2}$ and $d_{x^2 - y^2}$ has more negative lobes than positive lobes. The product of $d_{z^2 - y^2}$ and $d_{x^2 - y^2}$ has more positive lobes than negative lobes. In fact, the set of six is not linearly independent, as $d_{z^2 - y^2} - d_{z^2 - x^2} = d_{x^2 - y^2}$.
 
 ![sum of products of new d orbitals](/assets/img/d-orbitals/nonzero_product_sum.png)
 
@@ -83,11 +83,11 @@ The exact way of obtaining $d_{z^2}$ is to sum $d_{z^2 - x^2}$ and $d_{z^2 - y^2
 
 The fact that the average of $d_{z^2 - x^2}$ and $d_{z^2 - y^2}$ is $d_{z^2}$ can be applied to intuitively understand the crystal field splitting patterns, without resorting to group theory.
 
-Let's first look at octahedral splitting. There are two types of repulsions between ligands (denoted by green lines and circles) and the $d$ orbitals: small repulsions and large repulsions. For small repulsions, the $d$ orbitals are only weakly destablized by the ligands. $d$ orbitals that feel small repulsions are $d_{xy}$, $d_{yz}$, and $d_{xz}$ as shown below.
+Let's first look at octahedral splitting. There are two types of repulsions between ligands (denoted by green lines and circles) and the $d$ orbitals: small repulsions and large repulsions. For small repulsions, the $d$ orbitals are only weakly destabilized by the ligands. $d$ orbitals that feel small repulsions are $d_{xy}$, $d_{yz}$, and $d_{xz}$ as shown below.
 
 ![Octahedral splitting small repulsions](/assets/img/d-orbitals/o_small_rep.png)
 
-For large repulsions, the $d$ orbitals are strongly destablized by the ligands. By inspection, the $d$ orbitals (excluding $d_{z^2}$) that feel large repulsions are $d_{x^2 - y^2}$, $d_{z^2 - x^2}$, and $d_{z^2 - y^2}$, as four lobes of each $d$ orbital are directed towards the ligands. As the three $d$ orbitals experience the same amount of destablization, and as $d_{z^2}$ is the average of $d_{z^2 - x^2}$ and $d_{z^2 - y^2}$, $d_{z^2}$ also experience the same amount of destablization as the rest.
+For large repulsions, the $d$ orbitals are strongly destabilized by the ligands. By inspection, the $d$ orbitals (excluding $d_{z^2}$) that feel large repulsions are $d_{x^2 - y^2}$, $d_{z^2 - x^2}$, and $d_{z^2 - y^2}$, as four lobes of each $d$ orbital are directed towards the ligands. As the three $d$ orbitals experience the same amount of destabilization, and as $d_{z^2}$ is the average of $d_{z^2 - x^2}$ and $d_{z^2 - y^2}$, $d_{z^2}$ also experience the same amount of destabilization as the rest.
 
 ![Octahedral splitting large repulsions](/assets/img/d-orbitals/o_large_rep.png)
 
@@ -95,7 +95,7 @@ This results in the familiar $e_g$ and $t_{2g}$ octahedral splitting pattern.
 
 ![Octahedral splitting](/assets/img/d-orbitals/octahedral_splitting.png)
 
-For tetrahedral splitting, the large repulsion cases are the same $d$ orbitals as the small repulsion cases of octahedral splitting. As shown below, the four lobes of each $d$ orbital is somewhat directed to the four ligands. Therefore, the $d$ orbitals that feel large repulsions are $d_{xy}$, $d_{yz}$, $d_{xz}$. As the lobes are directed at a 45 degree angle from the four ligands, tetrahedral splitting is smaller than octahedral splitting.
+For tetrahedral splitting, the large repulsion cases are the same $d$ orbitals as the small repulsion cases of octahedral splitting. As shown below, the four lobes of each $d$ orbital is somewhat directed to the four ligands. Therefore, the $d$ orbitals that feel large repulsions are $d_{xy}$, $d_{yz}$, $d_{xz}$. As the lobes are directed at an angle of about 35 degrees from the four ligands, tetrahedral splitting is smaller than octahedral splitting.
 
 ![Tetrahedral splitting large repulsions](/assets/img/d-orbitals/t_large_rep.png)
 
@@ -103,7 +103,7 @@ The $d$ orbitals with small repulsions are the same $d$ orbitals as the ones wit
 
 ![Tetrahedral splitting small repulsions](/assets/img/d-orbitals/t_small_rep.png)
 
-This results in the inverted $t_{2g}$ and $e_g$ tetrahedral splitting pattern.
+This results in the inverted $t_2$ and $e$ tetrahedral splitting pattern.
 ![Tetrahedral splitting](/assets/img/d-orbitals/tetrahedral_splitting.png)
 
 By knowing that $d_{z^2}$ is the average of $d_{z^2 - x^2}$ and $d_{z^2 - y^2}$, other splitting patterns can be easily derived without group theory.

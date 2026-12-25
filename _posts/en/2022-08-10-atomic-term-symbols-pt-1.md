@@ -22,13 +22,13 @@ $$\hat{H} = \sum_{i\,=\,1}^{n}\left ( -\frac{1}{2}\nabla_i^2 \right ) + \sum_{i\
 
 For now, the potential term of $\hat{H}$ only includes Coulombic interactions. We ignore terms arising from interactions such as spin-orbit interaction or spin-spin interaction, as their contributions are small.[^1]
 
-The eigenfunctions of $\hat{H}$, $\psi \left(r_1, \theta_1, \phi_1, \sigma_1;\,r_2, \theta_2, \phi_2, \sigma_2;\, \cdots ;\,r_n, \theta_n, \phi_n, \sigma_n \right)$,[^2] are the energy states of helium. This $\psi$ can be obtained numerically (with near-exact results) or with approximations such as the Hartree-Fock self-consistent-field (SCF) method with Slater-type orbitals (STOs), which retains the orbital concept.
+The eigenfunctions of $\hat{H}$, $\psi (r_1, \theta_1, \phi_1, \sigma_1;\,\allowbreak r_2, \theta_2, \phi_2, \sigma_2;\, \cdots ;\,\allowbreak r_n, \theta_n, \phi_n, \sigma_n )$,[^2] are the energy states of the atom. This $\psi$ can be obtained numerically (with near-exact results) or with approximations such as the Hartree-Fock self-consistent-field (SCF) method with Slater-type orbitals (STOs), which retains the orbital concept.
 
 However, for our discussion of multi-electron atoms, there is no need to obtain such $\psi$. The exact details of $\psi$ are not important; what is important is the fact that $\psi$ is an **eigenfunction of the operator $\hat{H}$**. This will prove to be very important, as we discover other properties of $\hat{H}$ and $\psi$.
 
 # Complete Set of Commuting Observables
 
-Consider a hydrogen-like atom with one electron. The $\psi$ of this system are the atomic orbitals. As you may know, $\hat{H}$ commutes not with $\bold{\hat{l}}$, the orbital angular momentum operator, but with its square, $\hat{l}^2$.[^3] As a result, $\psi$ can be *chosen* to be an eigenfunction of both $\hat{H}$ and $\hat{l}^2$. Even if $\psi$, an eigenfunction of $\hat{H}$, happens to not be an eigenfunction of $\hat{l}^2$, a suitable linear combination involving $\psi$ must be an eigenfunction of $\hat{l}^2$.
+Consider a hydrogen-like atom with one electron. The $\psi$ of this system are the atomic orbitals. As you may know, $\hat{H}$ commutes with $\bold{\hat{l}}$, the orbital angular momentum operator. However, the components of $\bold{\hat{l}}$ do not commute with each other, so we use its square, $\hat{l}^2$, which commutes with each component.[^3] As a result, $\psi$ can be *chosen* to be an eigenfunction of both $\hat{H}$ and $\hat{l}^2$. Even if $\psi$, an eigenfunction of $\hat{H}$, happens to not be an eigenfunction of $\hat{l}^2$, a suitable linear combination involving $\psi$ must be an eigenfunction of $\hat{l}^2$.
 
 Physically, this means that particular energy states have a definite value of the observable $\left\| \bold{l} \right\|^2$ in addition to $E$, the energy. 
 
@@ -95,23 +95,23 @@ $$\hat{H} \psi = E \psi = -\frac{Z^2m_ee^4}{8\epsilon_0^2h^2n^2} \psi $$
 
 $$\hat{l}^2 \psi = \left| \bold{l} \right|^2 \psi =l\left(l+1\right)\hbar^2 \psi $$
 
-$$\hat{l}_z \psi = l_z \psi = m_h \hbar \, \psi $$
+$$\hat{l}_z \psi = l_z \psi = m_l \hbar \, \psi $$
 
 $$\hat{s}^2 \psi = \left| \bold{s} \right|^2 \psi =s\left(s+1\right)\hbar^2 \psi $$
 
 $$\hat{s}_z \psi = s_z \psi = m_s \hbar \, \psi $$
 
-When specifying a particular $\psi$, we can substitute $E$ with the principle quantum number $n = 1,\, 2,\, 3,\, \cdots$, as
+When specifying a particular $\psi$, we can substitute $E$ with the principal quantum number $n = 1,\, 2,\, 3,\, \cdots$, as
 
 $$E = -\frac{Z^2m_ee^4}{8\epsilon_0^2h^2n^2}$$
 
-We can substitute $\left\| \bold{l} \right\|^2$ with the (orbital) angular momentum quantum number $l = 0, \,1, \,2, \,\cdots,\, n$, as
+We can substitute $\left\| \bold{l} \right\|^2$ with the (orbital) angular momentum quantum number $l = 0, \,1, \,2, \,\cdots,\, n-1$, as
 
 $$\left| \bold{l} \right|^2=l\left(l+1\right)\hbar^2 $$
 
 We can substitute $l_z$ with the magnetic quantum number $m_l = -l,\, -l+1,\, \cdots, \,0, \,\cdots, \,+l-1, \,+l$, as
 
-$$l_z = m_h \hbar$$
+$$l_z = m_l \hbar$$
 
 We can substitute $\left\| \bold{s} \right\|^2$ with $s$, as
 
@@ -129,7 +129,7 @@ Our last example dealt with a $1s$ orbital, spin up energy state $\psi$. This en
 
 ![Quantum Numbers](/assets/img/atomic-term-symbols/hydrogen_quantum_numbers.png)
 
-We can adopt the **bra-ket notation**, where a vector (a wave function) is denoted by a bra($\|$) and a ket($ \rangle $). A very apt name for an energy state would be a list of its quantum numbers ($n\,l\,m_l\,s\,m_s$). This name goes inbetween the bra and the ket to denote the energy state $\psi$.
+We can adopt the **bra-ket notation**, where a vector (a wave function) is denoted by a ket, $\|\psi\rangle$, and its conjugate by a bra, $\langle\psi\|$. A very apt name for an energy state would be a list of its quantum numbers ($n\,l\,m_l\,s\,m_s$). This name goes inside the ket to denote the energy state $\psi$.
 
 $$\psi = \psi_{\left(n, \,l, \,m_l,\, s,\, m_s\right)} = \left |\, n\,l\,m_l\,s\,m_s\,\right \rangle$$
 
@@ -139,7 +139,7 @@ Thus, the $1s$ orbital, spin up energy state $\psi$ is equivalent to $\left \|\,
 
 To conclude, this section can be condensed into a single statement:
 
-> An energy state of a hydrogen-like atom is characterized by orbital and spin quantum quantum numbers. With the bra-ket notation:
+> An energy state of a hydrogen-like atom is characterized by orbital and spin quantum numbers. With the bra-ket notation:
 >
 > $$\psi = \left |\, n\,l\,m_l\,s\,m_s\,\right \rangle$$
 
@@ -155,9 +155,9 @@ If this seems too convenient, this is because it is incorrect. There are two com
 
 First, we go back to our discussion of hydrogen-like atoms. For an energy state to be described by quantum numbers, the operator associated with the observable/quantum number (i.e. $\hat{s}_z$ for $m_s$) must *commute* with the Hamiltonian, $\hat{H}$.
 
-For a helium atom to be denoted $ \left \|\, n_1\,l_1\,m_{l1}\,s_1\,m_{s1};\,n_2\,l_2\,m_{l2}\,s_2\,m_{s2}\,\right \rangle$, operators $ \hat{H} _{1} $, $ \hat{l} _{1} ^{2} $, $ \hat{l} _{1z} $, $  \hat{s} _{1} ^{2} $, $ \hat{s} _{1z} $, $ \hat{H} _{2} $, $\hat{l} _2 ^2$, $\hat{l} _{2z}$, $\hat{s} _2 ^2$, and $\hat{s} _{2z}$ must commute with $\hat{H}$. Even ignoring $\hat{H} _1$ and $\hat{H} _2$,[^4] operators $\hat{l} _1^2$, $\hat{l} _{1z}$, $\hat{s} _1^2$, $\hat{s} _{1z}$, $\hat{l}_2^2$, $\hat{l} _{2z}$, $\hat{s} _2^2$, and $\hat{s} _{2z}$ *do not commute* with $\hat{H}$.
+For a helium atom to be denoted $ \left \|\, n_1\,l_1\,m_{l1}\,s_1\,m_{s1};\,n_2\,l_2\,m_{l2}\,s_2\,m_{s2}\,\right \rangle$, operators $ \hat{H} _{1} $, $ \hat{l} _{1} ^{2} $, $ \hat{l} _{1z} $, $  \hat{s} _{1} ^{2} $, $ \hat{s} _{1z} $, $ \hat{H} _{2} $, $\hat{l} _2 ^2$, $\hat{l} _{2z}$, $\hat{s} _2 ^2$, and $\hat{s} _{2z}$ must commute with $\hat{H}$. Even ignoring $\hat{H} _1$ and $\hat{H} _2$,[^4] operators $\hat{l} _1^2$, $\hat{l} _{1z}$, $\hat{l}_2^2$, and $\hat{l} _{2z}$ *do not commute* with $\hat{H}$. The spin operators do commute with $\hat{H}$, but the second reason below rules out $m _{s1}$ and $m _{s2}$.
 
-This means that such helium energy state does not have definite values of observables $E$, $\left\| \bold{l} _1 \right\| ^2$, $l _{1z}$, $\left\| \bold{s} _1 \right\| ^2$, $s _{1z}$, $\left\| \bold{l} _2 \right\| ^2$, $l _{2z}$, $\left\| \bold{s} _2 \right\| ^2$ and $s _{2z}$, as such energy state is *not an eigenfunction* of all of the operators listed above. Consequently, it is not possible to assign the quantum numbers $l _1\,m _{l1}\,s _1\,m _{s1};\,l _2\,m _{l2}\,s _2\,m _{s2}$, and the notation $ \left \|\, n _1\,l _1\,m _{l1}\,s _1\,m _{s1};\,n _2\,l _2\,m _{l2}\,s _2\,m _{s2}\,\right \rangle$ is wrong.
+This means that such helium energy state cannot have definite values of all of the observables $E$, $\left\| \bold{l} _1 \right\| ^2$, $l _{1z}$, $\left\| \bold{s} _1 \right\| ^2$, $s _{1z}$, $\left\| \bold{l} _2 \right\| ^2$, $l _{2z}$, $\left\| \bold{s} _2 \right\| ^2$ and $s _{2z}$, as such energy state is *not an eigenfunction* of all of the operators listed above. Consequently, it is not possible to assign the quantum numbers $l _1\,m _{l1}\,s _1\,m _{s1};\,l _2\,m _{l2}\,s _2\,m _{s2}$, and the notation $ \left \|\, n _1\,l _1\,m _{l1}\,s _1\,m _{s1};\,n _2\,l _2\,m _{l2}\,s _2\,m _{s2}\,\right \rangle$ is wrong.
 
 Second, the scheme $ \left \|\, n_1\,l_1\,m_{l1}\,s_1\,m_{s1};\,n_2\,l_2\,m_{l2}\,s_2\,m_{s2}\,\right \rangle$ implies that we can distinguish the two electrons: one is spin up and one is spin down. However, all electrons are identical and it is impossible to distinguish between any electrons in an atom. For the ground state helium, (1) there is no "electron 1" and "electron 2" and (2) no electron is simply spin up or down, but any electron can be spin up or spin down upon measurement.
 
@@ -169,7 +169,7 @@ In classical mechanics, angular momentum is a vector and therefore adds vectoral
 
 $$\bold{L} = \sum_i \bold{l}_i$$
 
-Quantum mechanics has angular momentum *operators*, which also adds vectorally. For starters, the total[^7] orbital angular momentum operator $\hat{L}$ is defined as the sum of all orbital angular momentum operator $\hat{l}_i$ for all electrons.
+Quantum mechanics has angular momentum *operators*, which also adds vectorally. For starters, the total orbital angular momentum operator $\hat{L}$ is defined as the sum of all orbital angular momentum operator $\hat{l}_i$ for all electrons.
 
 $$\hat{L} = \sum_i \hat{l}_i$$
 
@@ -177,7 +177,7 @@ This is the orbital angular momentum operator of the entire atom. The operators 
 
 $$\hat{L}_z = \sum_i \hat{l}_{iz}$$
 
-The total[^7] spin operator $\hat{S}$ is defined as the sum of all spin operators $\hat{s}_i$ for all electrons.
+The total spin operator $\hat{S}$ is defined as the sum of all spin operators $\hat{s}_i$ for all electrons.
 
 $$\hat{S} = \sum_i \hat{s}_i$$
 
@@ -189,7 +189,7 @@ As expected, any orbital angular momentum operator ($\hat{L}^2$ or $\hat{L}_z$) 
 
 ![Commuting Operators](/assets/img/atomic-term-symbols/pentagram_2.png)
 
-This means that energy state $\psi \left(r_1, \theta_1, \phi_1, \sigma_1;\,r_2, \theta_2, \phi_2, \sigma_2;\, \cdots ;\,r_n, \theta_n, \phi_n, \sigma_n \right)$ can be described completely by the observables of $\hat{H}$, $\hat{L}^2$, $\hat{L}_z$, $\hat{S}^2$, and $\hat{S}_z$, as $\psi$ is an eigenfunction of all of the operators above. 
+This means that energy state $\psi (r_1, \theta_1, \phi_1, \sigma_1;\,\allowbreak r_2, \theta_2, \phi_2, \sigma_2;\, \cdots ;\,\allowbreak r_n, \theta_n, \phi_n, \sigma_n )$ can be described completely by the observables of $\hat{H}$, $\hat{L}^2$, $\hat{L}_z$, $\hat{S}^2$, and $\hat{S}_z$, as $\psi$ is an eigenfunction of all of the operators above. 
 
 $$\hat{H} \psi = E \psi$$
 
@@ -201,7 +201,7 @@ $$\hat{S}^2 \psi = \left| \bold{S} \right|^2 \psi$$
 
 $$\hat{S}_z \psi = S_z \psi$$
 
-Among the quantum numbers associated to these operators and observables, the multi-electron atom equivalent of the principle quantum number $n$ requires special treatment and will be discussed at the very end. For all other quantum numbers, in SI units,
+Among the quantum numbers associated to these operators and observables, the multi-electron atom equivalent of the principal quantum number $n$ requires special treatment and will be discussed at the very end. For all other quantum numbers, in SI units,
 
 $$\hat{L}^2 \psi = \left| \bold{L} \right|^2 \psi =L\left(L+1\right)\hbar^2 \psi $$
 
@@ -219,7 +219,7 @@ We substitute the observable $L_z$ with $M_L = -L,\, -L+1,\, \cdots, \,+L-1, \,+
 
 $$L_z = M_L \hbar $$
 
-We substitute the observable $\left\| \bold{S} \right\|^2$ with the total orbital angular momentum quantum number $S = 0, \,1/2,\, 1,\, 3/2,\, \cdots$ as
+We substitute the observable $\left\| \bold{S} \right\|^2$ with the total spin quantum number $S = 0, \,1/2,\, 1,\, 3/2,\, \cdots$ as
 
 $$\left| \bold{S} \right|^2 =S\left(S+1\right)\hbar^2 $$
 
@@ -233,13 +233,13 @@ Depending on the value of $S$, $M_S$ can take integer values (e.g. $M_S = -1,\, 
 
 The observable $E$, energy, is problematic as although it is discrete, there is no formula to relate a quantum number to its corresponding observable. In fact, there is not much pattern at all! Instead of using quantum numbers like hydrogen-like atoms, we need a different scheme to describe energy in an easy way.
 
-Luckily, for many electron configurations (ex. $1s^22s^22p^3$), no two energy states has the same $L$, $M_L$, $S$, and $M_S$. Therefore, in many cases, we can substitute $E$ with the electron configuration.
+Luckily, for many electron configurations (ex. $1s^22s^22p^3$), no two energy states have the same $L$, $M_L$, $S$, and $M_S$. Therefore, in many cases, we can substitute $E$ with the electron configuration.
 
 ![Observables and Quantum Numbers](/assets/img/atomic-term-symbols/observables_qnumbers_2.png)
 
 To sum up, for all cases, $E$, $L$, $M_L$, $S$, and $M_S$ can be used to specify an energy state. For many frequently encountered cases:
 
-> An energy state of a multi-electron atom is characterized by its electron configuration and orbital and spin quantum quantum numbers. With the bra-ket notation:
+> An energy state of a multi-electron atom is characterized by its electron configuration and orbital and spin quantum numbers. With the bra-ket notation:
 >
 > $$\psi = \left |\, (e^- \text{ config)}\,L\,M_L\,S\,M_S\,\right \rangle$$
 

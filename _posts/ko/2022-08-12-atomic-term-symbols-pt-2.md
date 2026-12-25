@@ -42,9 +42,9 @@ $$\psi = \left |\, (e^- \text{ config)}\,L\,M_L\,S\,M_S\,\right \rangle$$
 
 # Atomic Term Symbol
 
-시작하기 전, 우선 에너지 상태 $\left \|\, (e^- \text{ config)}\,L\,M_L\,S\,M_S\,\right \rangle$의 에너지가 어떻게 결정되는지 알아야 합니다. 먼저 에너지를 결정하는 가장 큰 요인은 전자 배치$(e^- \text{ config)$입니다. 두 번째로 주요한 요인은 바로 $S$입니다. 일반화학의 훈트 규칙에서 바닥 상태 전자 배치를 결정할 때 전자 스핀을 최대한 같은 방향으로 만들려 하는 것과 같은 원리이지요. 앞서 언급된 두 요인보다는 덜 중요하지만 $L$ 또한 에너지에 영향을 미칩니다. $L$은 수소꼴 원자의 오비탈 에너지($s = p = d = f = \cdots$)와는 다르게 다전자 원자의 오비탈 에너지가 $l$에 의해 결정되는 것($s < p < d < f < \cdots$)과 관련이 있습니다.
+시작하기 전, 우선 에너지 상태 $\left \|\, (e^- \text{ config)}\,L\,M_L\,S\,M_S\,\right \rangle$의 에너지가 어떻게 결정되는지 알아야 합니다. 먼저 에너지를 결정하는 가장 큰 요인은 전자 배치$(e^- \text{ config})$입니다. 두 번째로 주요한 요인은 바로 $S$입니다. 일반화학의 훈트 규칙에서 바닥 상태 전자 배치를 결정할 때 전자 스핀을 최대한 같은 방향으로 만들려 하는 것과 같은 원리이지요. 앞서 언급된 두 요인보다는 덜 중요하지만 $L$ 또한 에너지에 영향을 미칩니다. $L$은 수소꼴 원자의 오비탈 에너지($s = p = d = f = \cdots$)와는 다르게 다전자 원자의 오비탈 에너지가 $l$에 의해 결정되는 것($s < p < d < f < \cdots$)과 관련이 있습니다.
 
-$M_L$과 $M_S$는 에너지에 **아무런 영향**도 없습니다. 이를 종합적하면 (1) 같은 전자 배치와 (2) 같은 $L$과 (3) 같은 $S$의 에너지 상태는 degenerate하다고 말할 수 있습니다. 이를 에너지 준위 관점으로 정리하여 아래의 결론을 도출할 수 있습니다.
+$M_L$과 $M_S$는 에너지에 **아무런 영향**도 없습니다. 이를 종합하면 (1) 같은 전자 배치와 (2) 같은 $L$과 (3) 같은 $S$의 에너지 상태는 degenerate하다고 말할 수 있습니다. 이를 에너지 준위 관점으로 정리하여 아래의 결론을 도출할 수 있습니다.
 
 > 원자의 에너지 준위는 전자 배치, 합계 궤도 각운동량 양자수 $L$, 그리고 합계 스핀 양자수 $S$에 의해 결정됩니다.
 
@@ -66,7 +66,7 @@ Term symbol에서는 직접적으로 $S$를 표기하는 대신 더 유용한 sp
 >
 > $$\left(2L+1\right)\left(2S+1\right)$$
 
-몇 가지 예시를 통하여 term symbol을 이해해봅시다. 수소의 바닥 상태 준위는 $1s^1 \: ^2S$입니다. 이는 $S = 1/2$ ($2S+1 = 2$이기에)과 $L = 0$를 의미합니다. 이 바닥 생태 준위의 에너지 *상태*의 $M_L = 0$ 그리고 $M_S = +1/2, -1/2$이 가능합니다. 위 에너지 상태를 브라켓 표기법으로 나타내면 $\left \|\, 1s^1\,0\,0\,\frac{1}{2}\,+\frac{1}{2}\,\right \rangle$과 $\left \|\, 1s^1\,0\,0\,\frac{1}{2}\,-\frac{1}{2}\,\right \rangle$이며 둘 다 $1s^1 \: ^2S$에 속합니다. 이 에너지 준위의 degeneracy(축퇴도)는 2이며, 이는 간단하게 보고 알거나 spin multiplicity인 $2S+1$를 $2L+1$과 곱하여 알 수 있습니다.
+몇 가지 예시를 통하여 term symbol을 이해해봅시다. 수소의 바닥 상태 준위는 $1s^1 \;{}^2S$입니다. 이는 $S = 1/2$ ($2S+1 = 2$이기에)과 $L = 0$를 의미합니다. 이 바닥 상태 준위의 에너지 *상태*의 $M_L = 0$ 그리고 $M_S = +1/2, -1/2$이 가능합니다. 위 에너지 상태를 브라켓 표기법으로 나타내면 $\left \|\, 1s^1\,0\,0\,\frac{1}{2}\,+\frac{1}{2}\,\right \rangle$과 $\left \|\, 1s^1\,0\,0\,\frac{1}{2}\,-\frac{1}{2}\,\right \rangle$이며 둘 다 $1s^1 \;{}^2S$에 속합니다. 이 에너지 준위의 degeneracy(축퇴도)는 2이며, 이는 간단하게 보고 알거나 spin multiplicity인 $2S+1$를 $2L+1$과 곱하여 알 수 있습니다.
 
 참고로 $^2S$ term symbol은 "doublet S" 또는 "이중항 S"라고 읽습니다. 
 
@@ -79,7 +79,7 @@ Term symbol에서는 직접적으로 $S$를 표기하는 대신 더 유용한 sp
 |      $2$      |            $5$            | Quintet (오중항) |
 | $\frac{5}{2}$ |            $6$            |  Sextet (육중항) |
 
-더 복잡한 예시는 $1s^22s^22p^3 \: ^3P$(triplet P)인 바닥 상태 에너지 준위 질소입니다. Term symbol에 의하면 $L=1$이고 $S=1$입니다. 따라서 이 에너지 준위의 degeneracy는 $(2\times1+1)(2\times1+1) = 9$이며, 질소는 바닥 상태가 총 9개가 있음을 알 수 있습니다.
+더 복잡한 예시는 $1s^22s^22p^2 \;{}^3P$(triplet P)인 바닥 상태 에너지 준위 탄소입니다. Term symbol에 의하면 $L=1$이고 $S=1$입니다. 따라서 이 에너지 준위의 degeneracy는 $(2\times1+1)(2\times1+1) = 9$이며, 탄소는 바닥 상태가 총 9개가 있음을 알 수 있습니다.
 
 # $L$과 $S$ 구하기: $1s^1 2s^1$
 
@@ -89,11 +89,11 @@ Term symbol을 직접적으로 구하는 첫 번째 예시로 $1s^1 2s^1$ 전자
 
 ## 첫 번째 접근 방법: 노가다
 
-파동함수가 특별히 전자의 파동함수라면 두 전자의 표지를 서로 바꾸었을 때 전체 파동함수의 부호가 반대로 변해야 하며, 이를 antisymmetric(반대칭)이라고 합니다. 이를 토대로 전자 배치(microstate(미시상태)[^2]라고 불립니다)로부터 파생되는 파동함수를 만들어봅시다.
+파동함수가 특별히 전자의 파동함수라면 두 전자의 표지를 서로 바꾸었을 때 전체 파동함수의 부호가 반대로 변해야 하며, 이를 antisymmetric(반대칭)이라고 합니다. 이를 토대로 전자 배치(microstate(미시상태)[^3]라고 불립니다)로부터 파생되는 파동함수를 만들어봅시다.
 
 ![모든 Microstate](/assets/img/atomic-term-symbols/microstates_helium_1.png)
 
-두 전자의 스핀이 업 상태인 첫 번째 microstate에 대응될 법한 파동함수는 $1s(1)\alpha(1)\,2s(2)\alpha(2)$[^3]입니다(이는 전자 1이 $1s$에 스핀 업, 전자 2가 $2s$에 스핀 업 상태로 있다는 것을 의미합니다). 하지만 전자는 서로 구분할 수 없기 때문에 $2s(1)\alpha(1)\,1s(2)\alpha(2)$라는, 이번에는 전자 2가 $2s$에 있는 파동함수도 동등하게 타당한 파동함수입니다.
+두 전자의 스핀이 업 상태인 첫 번째 microstate에 대응될 법한 파동함수는 $1s(1)\alpha(1)\,2s(2)\alpha(2)$[^2]입니다(이는 전자 1이 $1s$에 스핀 업, 전자 2가 $2s$에 스핀 업 상태로 있다는 것을 의미합니다). 하지만 전자는 서로 구분할 수 없기 때문에 $2s(1)\alpha(1)\,1s(2)\alpha(2)$라는, 이번에는 전자 1이 $2s$에 있는 파동함수도 동등하게 타당한 파동함수입니다.
 
 ![Microstate 1](/assets/img/atomic-term-symbols/microstates_helium_2.png)
 
@@ -105,19 +105,19 @@ Term symbol을 직접적으로 구하는 첫 번째 예시로 $1s^1 2s^1$ 전자
 
 ![Microstate 2](/assets/img/atomic-term-symbols/microstates_helium_4.png)
 
-세 번째와 네 번째 microstate는 조금 다릅니다. $1s$ 전자가 스핀 업이고 $2s$ 전자가 스핀 다운인 세 번째 microstate는 우선 $1s(1)\alpha(1)\,2s(2)\beta(2)$와 $2s(1)\beta(1)\,1s(2)\alpha(2)$라는 파동함수를 만들 수 있습니다.  $1s$ 전자가 스핀 다운이고 $2s$ 전자가 스핀 업인 네 번째 microstate는 $1s(1)\beta(1)\,2s(2)\alpha(2)$와 $2s(1)\beta(1)\,1s(2)\alpha(2)$라는 파동함수를 만들 수 있습니다.
+세 번째와 네 번째 microstate는 조금 다릅니다. $1s$ 전자가 스핀 업이고 $2s$ 전자가 스핀 다운인 세 번째 microstate는 우선 $1s(1)\alpha(1)\,2s(2)\beta(2)$와 $2s(1)\beta(1)\,1s(2)\alpha(2)$라는 파동함수를 만들 수 있습니다.  $1s$ 전자가 스핀 다운이고 $2s$ 전자가 스핀 업인 네 번째 microstate는 $1s(1)\beta(1)\,2s(2)\alpha(2)$와 $2s(1)\alpha(1)\,1s(2)\beta(2)$라는 파동함수를 만들 수 있습니다.
 
 ![Microstate 3 and 4](/assets/img/atomic-term-symbols/microstates_helium_5.png)
 
-따라서 세 번째 microstate의 antisymmetric한 파동함수가 $1s(1)\alpha(1)\,2s(2)\beta(2) - 2s(1)\beta(1)\,1s(2)\alpha(2)$이고 네 번째 microstate의 antisymmetric한 파동함수가 $1s(1)\beta(1)\,2s(2)\alpha(2)-2s(1)\alpha(1)\,1s(2)\beta(2)$라고 생각하실 수 있으나, 앞의 두 함수는 적합한 파동함수가 아니며 이에는 크게 두 가지 이유가 있습니다.
+따라서 세 번째 microstate의 antisymmetric한 파동함수가 $1s(1)\alpha(1)\,2s(2)\beta(2) - 2s(1)\beta(1)\,1s(2)\alpha(2)$이고 네 번째 microstate의 antisymmetric한 파동함수가 $1s(1)\beta(1)\,2s(2)\alpha(2)-2s(1)\alpha(1)\,1s(2)\beta(2)$라고 생각하실 수 있으나, 앞의 두 함수는 $\hat{S}^2$의 eigenfunction이 아니므로 적합한 파동함수가 아닙니다.
 
-첫 번째 이유는 전자를 서로 구분하지 못하는 특성입니다. 위에서 보시듯 세 번째 microstate의 $1s$ 전자는 스핀 업, 네 번째 microstate의 $1s$ 전자가 스핀 다운입니다. 하지만 어느 에너지 상태든 한 전자의 스핀이 동등한 확률로 스핀 업이나 스핀 다운이어야 하며, 어느 에너지 상태든 $1s$ 전자가 스핀 업과 스핀 다운 상태의 1:1 선형결합이어야 합니다(이는 $2s$ 전자도 마찬가지입니다). 관점을 달리 보아서 어느 에너지 상태든 한 전자가 속해있는 오비탈이 동등한 확률로 $1s$나 $2s$이어야 하며, 어느 에너지 상태든 스핀 업 전자가 $1s$ 상태와 $2s$ 상태의 1:1 선형결합이어야 합니다(이는 스핀 다운 전자도 마찬가지 입니다). 결론적으로 에너지 상태가 되기 위한 적합한 파동함수를 구하기 위해서는 위에서 구한 두 antisymmetric한 파동함수에 선형결합을 취해야 합니다. 두 파동함수의 덧셈은 한 에너지 상태의 파동함수가 되며(이 또한 antisymmetric합니다), 두 파동함수의 뺄셈은 다른 에너지 상태의 파동함수가 됩니다(또한 antisymmetric).
+에너지 상태가 되기 위한 적합한 파동함수를 구하기 위해서는 위에서 구한 두 antisymmetric한 파동함수에 선형결합을 취해야 합니다. 두 파동함수의 덧셈은 한 에너지 상태의 파동함수가 되며(이 또한 antisymmetric합니다), 두 파동함수의 뺄셈은 다른 에너지 상태의 파동함수가 됩니다(또한 antisymmetric).
 
-따라서 $1s(1)\alpha(1)\,2s(2)\beta(2) - 2s(1)\beta(1)\,1s(2)\alpha(2) + 1s(1)\beta(1)\,2s(2)\alpha(2) - 2s(1)\alpha(1)\,1s(2)\beta(2)$와 $1s(1)\alpha(1)\,2s(2)\beta(2) + 2s(1)\beta(1)\,1s(2)\alpha(2) - 1s(1)\beta(1)\,2s(2)\alpha(2) - 2s(1)\alpha(1)\,1s(2)\beta(2)$가 세 번째와 네 번째 에너지 상태의 파동함수입니다.
+따라서 $1s(1)\alpha(1)\,2s(2)\beta(2) - 2s(1)\beta(1)\,1s(2)\alpha(2) + 1s(1)\beta(1)\,2s(2)\alpha(2) - 2s(1)\alpha(1)\,1s(2)\beta(2)$와 $1s(1)\alpha(1)\,2s(2)\beta(2) - 2s(1)\beta(1)\,1s(2)\alpha(2) - 1s(1)\beta(1)\,2s(2)\alpha(2) + 2s(1)\alpha(1)\,1s(2)\beta(2)$가 세 번째와 네 번째 에너지 상태의 파동함수입니다.
 
 ![상태 3 and 4](/assets/img/atomic-term-symbols/microstates_helium_6.png)
 
-두번째 이유(이유보다는 결론에 비슷하지만)는 새로운 두 antisymmetric 파동함수는 $\hat{H}, \hat{L}^2, \hat{L}_z, \hat{S}^2, \hat{S}_z$의 eigenfunction이지만 처음 만들었던 antisymmetric 파동함수는 아니기 때문입니다.
+새로운 두 antisymmetric 파동함수는 $\hat{H}, \hat{L}^2, \hat{L}_z, \hat{S}^2, \hat{S}_z$의 eigenfunction이지만 처음 만들었던 antisymmetric 파동함수는 아닙니다.
 
 결과적으로 $1s^12s^1$ 전자 배치로부터 총 4개의 에너지 상태/파동함수를 구할 수 있었습니다. 아래의 파동함수는 $\hat{H}, \hat{L}^2, \hat{L}_z, \hat{S}^2, \hat{S}_z$의 eigenfunction이 되게끔 특별히 선택하였습니다. 여기에서 볼 수 있는 중요한 사실은 에너지 상태/파동함수의 총 개수가 microstate의 총 개수와 같다는 점입니다.
 
@@ -167,11 +167,11 @@ $$\left[1s(1)\,2s(2)-2s(1)\,1s(2)\right]\alpha(1)\alpha(2)$$
 
 $$\left[1s(1)\,2s(2)-2s(1)\,1s(2)\right]\beta(1)\beta(2)$$
 
-$$\left[1s(1)\,2s(2) - 2s(1)\,1s(2)\right]\left[\alpha(1)\,\beta(2) + \beta(1)\,\alpha(2)\right]$$
+$$\left[1s(1)\,2s(2) - 2s(1)\,1s(2)\right]\allowbreak\left[\alpha(1)\,\beta(2) + \beta(1)\,\alpha(2)\right]$$
 
-$$\left[1s(1)\,2s(2) + 2s(1)\,1s(2)\right]\left[\alpha(1)\,\beta(2) - \beta(1)\,\alpha(2)\right]$$
+$$\left[1s(1)\,2s(2) + 2s(1)\,1s(2)\right]\allowbreak\left[\alpha(1)\,\beta(2) - \beta(1)\,\alpha(2)\right]$$
 
-위 파동함수에 연산자 $\hat{L} ^2 = \left(\hat{l} _1 + \hat{l} _2\right) ^2$, $\hat{L}_z = \hat{l} _{1z} + \hat{l} _{2z}$,  $\hat{S} ^2 = \left(\hat{s} _1 + \hat{s} _2\right) ^2$, $\hat{S} _z = \hat{s} _{1z} + \hat{s} _{2z}$를 취하여 $\left\|\bold{L}\right\| ^2, L_z \left\|\bold{S}\right\| ^2$, $S_z$를 직접적으로 구해 $L, M_L, S, M_S$를 얻을 수 있습니다. 첫 번째 파동함수의 스핀 부분 함수로 예시를 들자면,
+위 파동함수에 연산자 $\hat{L} ^2 = \left(\hat{l} _1 + \hat{l} _2\right) ^2$, $\hat{L}_z = \hat{l} _{1z} + \hat{l} _{2z}$,  $\hat{S} ^2 = \left(\hat{s} _1 + \hat{s} _2\right) ^2$, $\hat{S} _z = \hat{s} _{1z} + \hat{s} _{2z}$를 취하여 $\left\|\bold{L}\right\| ^2, L_z, \left\|\bold{S}\right\| ^2$, $S_z$를 직접적으로 구해 $L, M_L, S, M_S$를 얻을 수 있습니다. 첫 번째 파동함수의 스핀 부분 함수로 예시를 들자면,
 
 $$\hat{S}_z \left(\alpha(1)\alpha(2)\right) = \left(\hat{s}_{1z} + \hat{s}_{2z}\right)\alpha(1)\alpha(2)$$
 
@@ -224,7 +224,7 @@ $$ = +\hbar \left(\alpha(1)\alpha(2)\right) $$
 
 위의 $M_L$과 $M_S$ 값 중 $M_S$의 최댓값은 +1, 최솟값은 -1입니다. 한 term symbol의 $S$의 값이 1보다 크다고 가정해봅시다. 그렇다면 $M_S$의 최댓값은 +1보다 커야 하고, 최솟값은 -1보다 작아야합니다. 그렇지 않으므로 $S$는 1보다 크지 않아야하며 term symbol이 가질 수 있는 최대 $S$는 1임을 결론지을 수 있습니다.
 
-$M_L$의 최댓값은 0이므로 $L$은 무조건 0입니다. 따라서 가능한 최대의 $S$와 최대의 $L$의 조합은 $L = 0$과 $S = 1$입니다. 이는 $^3S$ term symbol에 해당되며 총 3개의 에너지 상태를 포함합니다: $M_L = 0$ 동시에 $M_S = -1, \,0, \,+1$. Term symbol $^3$을 확정 지은 후 위의 표에서 해당하는 $M_L$과 $M_S$에 속한 항 하나씩, 총 3개의 항을 지운 후 더 작은 $S$와 $L$를 지닌 term symbol을 찾습니다.
+$M_L$의 최댓값은 0이므로 $L$은 무조건 0입니다. 따라서 가능한 최대의 $S$와 최대의 $L$의 조합은 $L = 0$과 $S = 1$입니다. 이는 $^3S$ term symbol에 해당되며 총 3개의 에너지 상태를 포함합니다: $M_L = 0$ 동시에 $M_S = -1, \,0, \,+1$. Term symbol $^3S$를 확정 지은 후 위의 표에서 해당하는 $M_L$과 $M_S$에 속한 항 하나씩, 총 3개의 항을 지운 후 더 작은 $S$와 $L$를 지닌 term symbol을 찾습니다.
 
 ![항을 지운 표](/assets/img/atomic-term-symbols/table_cross.png)
 
@@ -238,7 +238,7 @@ $M_L = 0$과 $M_S = 0$인 항목 중 microstate $\left(0^+, 0^-\right)$을 지�
 
 접근방식 2가 접근방식 1보다 월등히 빠르지만 이보다 훨씬 빠르고 간편한 방법이 존재하며, 앞으로 소개할 방법은 접근방식 2를 일반화 한 것입니다. 다시금 되돌아가 $m_{s1}$의 최댓값 $(+\frac{1}{2})$과 $m_{s2}$의 최댓값 $(+\frac{1}{2})$을 더하여 $M_S$의 최댓값 $(+1)$을 구한 것을 떠올려봅시다. $m_{s1}$의 최댓값은 $s_1$이고, $m_{s2}$의 최댓값은 $s_2$이기 때문에 $M_S$의 최댓값은 $s_1 \left(\frac{1}{2}\right)$과 $s_2 \left(\frac{1}{2}\right)$의 합과 같습니다. 
 
-이제는 임의의 각운동량 양자수 $j_1$ and $m_{j1}$과 $j_2$ and $m_{j2}$를 더하여 $J$와 $M_J$ (이에 $j_1$와 $j_2$도 명시하는 것이 엄밀하나 생략하겠습니다) (아래 그림에서는 $j_1 = \frac{3}{2}$이며 $j_2 = 1$입니다).
+이제는 임의의 각운동량 양자수 $j_1$과 $m_{j1}$, $j_2$와 $m_{j2}$를 더하여 $J$와 $M_J$를 구해봅시다 (이에 $j_1$와 $j_2$도 명시하는 것이 엄밀하나 생략하겠습니다) (아래 그림에서는 $j_1 = \frac{3}{2}$이며 $j_2 = 1$입니다).
 
 ![j1과 j2](/assets/img/atomic-term-symbols/j1j2.png)
 
@@ -250,7 +250,7 @@ $M_J$의 최댓값은 $j_1+j_2$입니다.
 
 ![j1과 j2](/assets/img/atomic-term-symbols/J52.png)
 
-$J_{\text{max}} = j_1 + j_2$임을 알았다면 $J_{\text{min}}$는 무엇일까요? $M_J$의 최솟값은 $m_{j1}$과 $m_{j2}$의 최댓값의 합이 아닌 차입니다. 이는 $j_1$와 $j_2$의 차와 같습니다.
+$J_{\text{max}} = j_1 + j_2$임을 알았다면 $J_{\text{min}}$는 무엇일까요? $M_J$의 최댓값 중 가장 작은 값은 $m_{j1}$과 $m_{j2}$의 최댓값의 합이 아닌 차입니다. 이는 $j_1$와 $j_2$의 차와 같습니다.
 
 ![j1과 j2](/assets/img/atomic-term-symbols/j1j2_sub.png)
 
@@ -258,7 +258,7 @@ $J_{\text{max}} = j_1 + j_2$임을 알았다면 $J_{\text{min}}$는 무엇일까
 
 ![j1과 j2](/assets/img/atomic-term-symbols/J12.png)
 
-그리하여 $J_{\text{min}} = \left\|j_1 - j_2\right\|$이며, 가능한 $J$의 값은 $\left\|j_1 - j_2\right\|,\,\cdots,\,j_1 + j_2$입니다. 확인차 microstate의 총 가짓수(가능한 $j_1$, $m_{j1}$, $j_2$, $m_{j2}$ 조합의 가짓수)와 에너지 상태의 총 가짓수(가능한 $j_1$, $j_2$, $J$, $M_J$ 조합의 가짓수)를 해야려봅시다. $j_1$, $j_2$는 상수이므로 전자는 $\left(2j_1+1\right)\left(2j_2+1\right)$입니다. 후자는 $\sum_J \left(2J+1\right)$를 $J = \left\|j_1 - j_2\right\|,\,\cdots,\,j_1 + j_2$에 걸쳐 계산한 합입니다.
+그리하여 $J_{\text{min}} = \left\|j_1 - j_2\right\|$이며, 가능한 $J$의 값은 $\left\|j_1 - j_2\right\|,\,\cdots,\,j_1 + j_2$입니다. 확인차 microstate의 총 가짓수(가능한 $j_1$, $m_{j1}$, $j_2$, $m_{j2}$ 조합의 가짓수)와 에너지 상태의 총 가짓수(가능한 $j_1$, $j_2$, $J$, $M_J$ 조합의 가짓수)를 헤아려봅시다. $j_1$, $j_2$는 상수이므로 전자는 $\left(2j_1+1\right)\left(2j_2+1\right)$입니다. 후자는 $\sum_J \left(2J+1\right)$를 $J = \left\|j_1 - j_2\right\|,\,\cdots,\,j_1 + j_2$에 걸쳐 계산한 합입니다.
 
 $$\left(2j_1+1\right)\left(2j_2+1\right) = \sum_{J\,=\,\left|j_1 - j_2\right|}^{j_1 + j_2} \left(2J+1\right)$$
 
@@ -300,7 +300,7 @@ $L = 0$과 $S = 0, 1$를 합쳐 term symbol로 표현하면 $^1S$과 $^3S$입니
 
 $$\hat{H} = \hat{H}^{(0)} = \sum_{i\,=\,1}^{n}\left ( -\frac{1}{2}\nabla_i^2 \right ) + \sum_{i\,=\,1}^{n}\left ( -\frac{Z}{r_i} \right ) + \sum_{i}\sum_{j\,>\,i} \left ( \frac{1}{r_{ij}} \right )$$
 
-이 Hamiltonian (이상 $\hat{H}^{(0)}$로 표기함)은 다른 연산자 $\hat{L}^2$, $\hat{L}_z$, $\hat{S}^2$, $\hat{S}_z$와 모두 서로 commute하였으며, 이로 인하여 같은 전자 배치, $L$, $S$의 에너지 상태는 degenerate하였습니다. 하지만 실제 Hamiltonian $\hat{H}$는 모든 전자에 대해 $\hat{\bold{l}}_i\cdot\hat{\bold{s}}_i$로 표현되는 항($\hat{H}^{(1)}$)을 포함합니다. 대략적으로 설명하자면 $\hat{\bold{l}}_i\cdot\hat{\bold{s}}_i$는 전자 스핀으로 인한 자기 모멘트와 전자의 궤도에 의한 자기장의 상호작용을 나타낸다고 할 수 있습니다. 따라서 실제 Hamiltonian은 $\hat{H}^{(0)}$보다 다음 식과 더 가깝습니다 (함수 $\xi(r_j)$는 크게 중요하지 않습니다).
+이 Hamiltonian (이상 $\hat{H}^{(0)}$로 표기함)은 다른 연산자 $\hat{L}^2$, $\hat{L}_z$, $\hat{S}^2$, $\hat{S}_z$와 모두 서로 commute하였으며, 이로 인하여 같은 전자 배치, $L$, $S$의 에너지 상태는 degenerate하였습니다. 하지만 실제 Hamiltonian $\hat{H}$는 모든 전자에 대해 $\hat{\bold{l}}_i\cdot\hat{\bold{s}}_i$로 표현되는 항($\hat{H}^{(1)}$)을 포함합니다. 대략적으로 설명하자면 $\hat{\bold{l}}_i\cdot\hat{\bold{s}}_i$는 전자 스핀으로 인한 자기 모멘트와 전자의 궤도에 의한 자기장의 상호작용을 나타낸다고 할 수 있습니다. 따라서 실제 Hamiltonian은 $\hat{H}^{(0)}$보다 다음 식과 더 가깝습니다 (함수 $\xi(r_i)$는 크게 중요하지 않습니다).
 
 $$\hat{H} = \hat{H}^{(0)} + \hat{H}^{(1)} = \sum_{i\,=\,1}^{n}\left ( -\frac{1}{2}\nabla_i^2 \right ) + \sum_{i\,=\,1}^{n}\left ( -\frac{Z}{r_i} \right ) + \sum_{i}\sum_{j\,>\,i} \left ( \frac{1}{r_{ij}} \right ) + \sum_{i\,=\,1}^{n} \left( \xi(r_i)\, \hat{\bold{l}}_i\cdot\hat{\bold{s}}_i \right) $$
 
@@ -316,11 +316,11 @@ $$\hat{J} = \hat{L} + \hat{S}$$
 
 $\hat{L}$과 $\hat{S}$ 같이 $\hat{J}$도 자기만의 양자수($J$와 $M_J$)가 있으며 아래 관계식을 따릅니다 (참고로 $M_J = -J, \,-J+1,\,\cdots,\,+J-1,\,+J$).
 
-$$\hat{J}^2 \psi = \left\| \bold{J} \right\|^2 \psi =J\left(J+1\right)\hbar^2 \psi $$
+$$\hat{J}^2 \psi = \left| \bold{J} \right|^2 \psi =J\left(J+1\right)\hbar^2 \psi $$
 
 $$\hat{J}_z \psi = J_z \psi = M_J \hbar \, \psi $$
 
-이전에는 $\hat{H}$, $\hat{L}^2$, $\hat{L}_z$, $\hat{S}^2$, $\hat{S}_z$가 서로 commute하여  complete set of commuting observables를 이루었습니다. 지금은 $\hat{H}$, $\hat{L}^2$, $\hat{S}^2$, $\hat{J}^2$, $\hat{J}_z$가 서로 commute하여 complete set of commuting observables를 이룹니다. 
+이전에는 $\hat{H}$, $\hat{L}^2$, $\hat{L}_z$, $\hat{S}^2$, $\hat{S}_z$가 서로 commute하여  complete set of commuting observables를 이루었습니다. 지금은 $\hat{H}$, $\hat{L}^2$, $\hat{S}^2$, $\hat{J}^2$, $\hat{J}_z$가 서로 commute하여 ($\hat{L}^2$과 $\hat{S}^2$은 근사적으로) complete set of commuting observables를 이룹니다. 
 
 따라서 에너지 *상태*를 특정하기 위해서는 $L$, $M_L$, $S$, $M_S$가 아닌 $L$, $S$, $J$, $M_J$를 사용해야합니다. 에너지 *준위*(즉, term symbol)의 경우 $L$, $S$, $J$를 사용합니다. 다른 $M_J$ 값을 가지지만 같은 $L$, $S$, $J$의 값을 가지는 에너지 상태는 degenerate하기 때문에 $M_J$가 없는 것이며 이는 $E^{(1)}$ 식에 $M_J$가 없다는 사실로부터 유추할 수 있습니다.
 

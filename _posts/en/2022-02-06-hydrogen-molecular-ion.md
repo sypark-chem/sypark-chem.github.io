@@ -15,7 +15,7 @@ I intend to share some of my findings during this journey, without the complicat
 
 # Housekeeping
 
-As the HMI is at the atomic scale, it is a good idea to use atomic units - units for length and energy for our purposes. They are the Bohr radius $a_0$, which is equal to $5.29 \times 10^{-11} \text{ m}$, and the Hartree $E_h$, which equal to $27.2 \text { eV}$. The Hartree is useful as it is also equal to twice the absolute value of the energy of a ground state hydrogen.
+As the HMI is at the atomic scale, it is a good idea to use atomic units - units for length and energy for our purposes. They are the Bohr radius $a_0$, which is equal to $5.29 \times 10^{-11} \text{ m}$, and the Hartree $E_h$, which is equal to $27.2 \text { eV}$. The Hartree is useful as it is also equal to twice the absolute value of the energy of a ground state hydrogen.
 
 Now is a good time to remind ourselves of the spherical coordinate system, which is essential when solving the Schrödinger equation for hydrogen. The spherical coordinates $r$, $\theta$, and $\phi$ are defined as follows, with their bounds being $0 \leq r\, ,\; 0 \leq \theta \leq \pi\, ,\; 0 \leq \phi < 2\pi$.
 
@@ -49,23 +49,23 @@ What we must recognize is that this is continuous - the wavefunction of the unit
 
 # Changes in the Coordinate System
 
-Before we deal with the MOs, let us first think about the coordinate system. As the internuclear distance starts from zero and then increase, the system is no longer spherically symmetric. Thus, we must resort to a newer coordinate system that better reflects the altered symmetry.
+Before we deal with the MOs, let us first think about the coordinate system. As the internuclear distance starts from zero and then increases, the system is no longer spherically symmetric. Thus, we must resort to a newer coordinate system that better reflects the altered symmetry.
 
-The natural symmetry that arises is the prolate spheroidal (an ellipse spun around the major axis) symmetry, with the foci of the prolate spheroid on the two nuclei. To exploit this new symmetry, we use the prolate spheroidal coordinate system, which we will shorten it to 'spheroidal coordinates'.
+The natural symmetry that arises is the prolate spheroidal (an ellipse spun around the major axis) symmetry, with the foci of the prolate spheroid on the two nuclei. To exploit this new symmetry, we use the prolate spheroidal coordinate system, which we will shorten to 'spheroidal coordinates'.
 
 For spheroidal coordinates, we let $D$ be the internuclear distance, and we set the origin to be its midpoint. The internuclear bonding axis is set as the z-axis, and the x and y-axes are set accordingly. 
 
-The distance between nuclei A (located at $(0, 0, -\frac{D}{2})$) is denoted as $r_A$, and the distance between nuclei B (located at $(0, 0, +\frac{D}{2})$) is denoted as $r_B$. 
+The distance between the electron and nucleus A (located at $(0, 0, -\frac{D}{2})$) is denoted as $r_A$, and the distance between the electron and nucleus B (located at $(0, 0, +\frac{D}{2})$) is denoted as $r_B$. 
 
 ![Prolate Spherical Coordinates](/assets/img/hydrogen-molecular-ion/elliptic_coords.png)
 
 We introduce three coordinates, $\xi$, $\eta$, and $\phi$ (same as the $\phi$ of the hydrogen atom).
 
-$$\xi = \frac{r_A+r_B}{D} \qquad \qquad \qquad \qquad \qquad \qquad \quad 1 \leq \xi$$
+$$\xi = \frac{r_A+r_B}{D} \qquad \qquad \allowbreak {1 \leq \xi}$$
 
-$$\eta = \frac{r_A-r_B}{D} \qquad \qquad \qquad \qquad \quad \; -1 \leq \eta \leq +1$$
+$$\eta = \frac{r_A-r_B}{D} \qquad \qquad \allowbreak {-1 \leq \eta \leq +1}$$
 
-$$\phi = \tan^{-1}\left ( \frac{y}{x} \right ) \text{, usually defined to be } 0 \leq \phi < 2\pi$$
+$$\phi = \tan^{-1}\left ( \frac{y}{x} \right ) \text{,}\allowbreak \text{ usually defined to be } {0 \leq \phi < 2\pi}$$
 
 The surface formed by fixing various coordinates can be deduced from the definition of certain conic sections. Fixing $\xi$ and varying the other coordinates yields a prolate spheroid (an ellipse spun around the major axis). Fixing $\eta$ and varying the other coordinates forms one half of a two-sheet hyperboloid (half of a hyperbola spun around the major axis).
 
@@ -73,7 +73,7 @@ The surface formed by fixing various coordinates can be deduced from the definit
 
 We will not do any advanced mathematics with spheroidal coordinates. The reason spheroidal coordinates were introduced is to demonstrate how the coordinate system morphs from the united-atom limit to the separated-atoms limit. 
 
-As $D \to 0$, $\frac{1}{2}D \xi = \frac{1}{2} \left ( r_A + r_B \right )$ approaches $r$ of spherical coordinates. Therefore, the prolate spheroid formed by fixing $\xi$ is now a sphere, formed by fixing $r$. Similarly, as $D \to 0$, the hyperboloid formed by fixing $\eta$ is now a cone, formed by fixing $\eta$.
+As $D \to 0$, $\frac{1}{2}D \xi = \frac{1}{2} \left ( r_A + r_B \right )$ approaches $r$ of spherical coordinates. Therefore, the prolate spheroid formed by fixing $\xi$ is now a sphere, formed by fixing $r$. Similarly, as $D \to 0$, the hyperboloid formed by fixing $\eta$ is now a cone, formed by fixing $\theta$.
 
 ![Spherical coordinates surfaces](/assets/img/hydrogen-molecular-ion/spherical_coordinate_surf.png)
 
@@ -123,6 +123,6 @@ The MOs for the HMI can be thought of as extensions of the AOs of hydrogen-like 
 
 # Footnotes
 
-[^1]: This assumes that the Born-Oppenheimer approximation.
+[^1]: This assumes the Born-Oppenheimer approximation.
 
-[^2]: The order in which the orbitals are presented are determined by energy, in descending order. This is different from the typical LCAO-MO example with second-order homonuclear diatomic molecules.
+[^2]: The order in which the orbitals are presented are determined by energy, in descending order. This is different from the typical LCAO-MO example with second-period homonuclear diatomic molecules.

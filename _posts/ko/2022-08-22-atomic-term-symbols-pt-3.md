@@ -54,7 +54,7 @@ $-M_L$과 $M_S$인 항목, $M_L$과 $-M_S$인 항목, 마지막으로 $-M_L$과 
 >
 > 1. 표의 1/4 정도를 먼저 채웁니다 (ex. $M_L \leq 0$ and $M_S \leq 0$)
 > 2. 나머지 3/4은 가로와 세로 대칭성을 토대로 완성합니다.
-> 3. Microstate의 갯수가 맞는지 해야려 점검합니다.
+> 3. Microstate의 개수가 맞는지 헤아려 점검합니다.
 
 참고로 전자 배치를 먼저 그린 후 microstate 표를 만들지 말고 microstate 표를 만들면서 시작하면 시간을 많이 절약할 수 있습니다.
 
@@ -119,7 +119,7 @@ $^1S$ ($L = 0$, $S = 0$)의 경우 $J_{\text{min}} = 0$이고 $J_{\text{max}} = 
 
 여태까지 배웠던 점 중 세 가지를 $1s^22s^22p^43p^2$ 전자 배치를 가지는 들뜬 네온을 통해 복습해봅시다.
 
-1. 완전히 채워진 부껍질은 전체 $M_L$과 $M_S$에 기여하지 않음으로 term symbol을 구할 때 무시할 수 있습니다.
+1. 완전히 채워진 부껍질은 전체 $M_L$과 $M_S$에 기여하지 않으므로 term symbol을 구할 때 무시할 수 있습니다.
 2. 양공을 전자로, 전자를 양공으로 바꾸어 $L$과 $S$를 구해도 됩니다.
 3. (파트 2에서) 양자수 $j_1$와 $j_2$로 표현되는 두 각운동량의 합은 전체 각운동량 양자수 $J$를 만들어내며 이는 $ J=\left\|j_1 - j_2\right\|,\,\cdots,\,j_1 + j_2$ 값을 가집니다.
 
@@ -127,7 +127,7 @@ $^1S$ ($L = 0$, $S = 0$)의 경우 $J_{\text{min}} = 0$이고 $J_{\text{max}} = 
 
 2번에 따르면 $2p^43p^2$ 전자 배치 대신 $2p$ 부껍질의 전자를 양공으로 바꾼 $2p^23p^2$ 전자 배치로 term symbol을 구할 수 있습니다.
 
-남은 $2p^23p^2$ 전자 배치는 $2p^2$ 전자 배치와 $3p^2$ 전자 배치로 나눌 수 있습니다. 일반적인 (equivalent electron인) $np^2$의 term symbol($J$를 제외한)은 $^3P$, $^1P$, $^1S$입니다(이는 바닥 상태 탄소의 term symbol을 구할 때 나온 결과입니다). $2p^2$와 $3p^2$ 부껍질 사이(즉, non-equivalent electrons 사이)는 각각의 term symbol의 $L$과 $S$ (아래에는 $l_i$과 $s_i$로 표기함)를 3번에 따라 서로 "더하여" 새로운 $2p^23p^2$ 전자 배치의 term symbol을 구하고자 합니다.
+남은 $2p^23p^2$ 전자 배치는 $2p^2$ 전자 배치와 $3p^2$ 전자 배치로 나눌 수 있습니다. 일반적인 (equivalent electron인) $np^2$의 term symbol($J$를 제외한)은 $^3P$, $^1D$, $^1S$입니다(이는 바닥 상태 탄소의 term symbol을 구할 때 나온 결과입니다). $2p^2$와 $3p^2$ 부껍질 사이(즉, non-equivalent electrons 사이)는 각각의 term symbol의 $L$과 $S$ (아래에는 $l_i$과 $s_i$로 표기함)를 3번에 따라 서로 "더하여" 새로운 $2p^23p^2$ 전자 배치의 term symbol을 구하고자 합니다.
 
 A. $^3P$와 $^3P$의 합
 
@@ -169,7 +169,7 @@ C. $^1D$와 $^3P$의 합
 
 ⇒ $^3F$, $^3D$, and $^3P$
 
-D. $^3P$와 $^1S$의 합과 같음.
+D. $^3P$와 $^1S$의 합.
 
 | Term Symbol | &nbsp; &nbsp; $l_i$ &nbsp; &nbsp; | &nbsp; &nbsp; $s_i$ &nbsp; &nbsp; |
 |:-----------:|:-----:|:-----:|
@@ -186,13 +186,13 @@ D. $^3P$와 $^1S$의 합과 같음.
 
 ⇒ $^3P$
 
-E. $^1S$와 $^3P$의 합과 같음
+E. $^1S$와 $^3P$의 합
 
 이는 D. $^3P$와 $^1S$의 합과 같음.
 
 ⇒ $^3P$
 
-F. $^1D$와 $^1D$의 합과 같음
+F. $^1D$와 $^1D$의 합
 
 | Term Symbol | &nbsp; &nbsp; $l_i$ &nbsp; &nbsp; | &nbsp; &nbsp; $s_i$ &nbsp; &nbsp; |
 |:-----------:|:-----:|:-----:|
@@ -276,7 +276,7 @@ $^5D$, $^5P$, $^5S$, $^3F$ (two), $^3D$ (three), $^3P$ (five), $^3S$, $^1G$, $^1
 
 ![Term Symbol](/assets/img/atomic-term-symbols/term_symbols_C_2.png)
 
-따라서 세 번째 규칙으로 넘어가 $J$로 바닥 상태 term symbol을 판단해야 합니다. $2p$ 부껍질이 반보다 더 적게 채워저있기 때문에 $J$가 가장 작은 term symbol을 골라야 합니다.
+따라서 세 번째 규칙으로 넘어가 $J$로 바닥 상태 term symbol을 판단해야 합니다. $2p$ 부껍질이 반보다 더 적게 채워져 있기 때문에 $J$가 가장 작은 term symbol을 골라야 합니다.
 
 ![Term Symbol](/assets/img/atomic-term-symbols/term_symbols_C_3.png)
 
@@ -288,7 +288,7 @@ $^5D$, $^5P$, $^5S$, $^3F$ (two), $^3D$ (three), $^3P$ (five), $^3S$, $^1G$, $^1
 
 ![에너지 도표](/assets/img/atomic-term-symbols/energy_diagram_2.png)
 
-바닥 상태 term symbol을 알고 싶을 때 처음부터 *모든* term symbol을 구할 필요가 없습니다. 바닥 상태 term symbol과 관련이 있는 microstate를 통해 바닥 상태 term symbol을 찾는 간단한 방법이 존재합니다. 우선 $M_S$가 가장 큰 microstate를 구해야 하며, 이는 일반화학의 휸트 규칙으로 "바닥 상태"를 구하는 것과 동일하고 양자역학적으로는 휸트 규칙에서 했던 것처럼 가장 큰 $S$를 가진 term symbol을 구하는 것과 동등합니다.
+바닥 상태 term symbol을 알고 싶을 때 처음부터 *모든* term symbol을 구할 필요가 없습니다. 바닥 상태 term symbol과 관련이 있는 microstate를 통해 바닥 상태 term symbol을 찾는 간단한 방법이 존재합니다. 우선 $M_S$가 가장 큰 microstate를 구해야 하며, 이는 일반화학의 훈트 규칙으로 "바닥 상태"를 구하는 것과 동일하고 양자역학적으로는 훈트 규칙에서 했던 것처럼 가장 큰 $S$를 가진 term symbol을 구하는 것과 동등합니다.
 
 ![최대 스핀 Microstate](/assets/img/atomic-term-symbols/microstates_C_1.png)
 

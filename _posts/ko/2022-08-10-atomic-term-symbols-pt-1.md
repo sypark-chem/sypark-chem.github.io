@@ -22,13 +22,13 @@ $$\hat{H} = \sum_{i\,=\,1}^{n}\left ( -\frac{1}{2}\nabla_i^2 \right ) + \sum_{i\
 
 위의 $\hat{H}$의 퍼텐셜 에너지 항에는 오직 쿨롱 상호작용만 포함되어 있습니다. Spin-orbit coupling(스핀-궤도 결합)과 같은 상호작용은 영향이 작아 지금으로선 무시하도록 합니다.[^1]
 
-$\hat{H}$의 eigenfunction을 $\psi \left(r_1, \theta_1, \phi_1, \sigma_1;\,r_2, \theta_2, \phi_2, \sigma_2;\, \cdots ;\,r_n, \theta_n, \phi_n, \sigma_n \right)$[^2]이라고 하면 이 $\psi$는 다전자 원자의 *에너지 상태*입니다. 이런 $\psi$는 수치적인 방법으로 또는 Hartree-Fock self-consistent-field (SCF) 방법과 같은 근사법으로 구할 수 있습니다.
+$\hat{H}$의 eigenfunction을 $\psi (r_1, \theta_1, \phi_1, \sigma_1;\,\allowbreak r_2, \theta_2, \phi_2, \sigma_2;\, \cdots ;\,\allowbreak r_n, \theta_n, \phi_n, \sigma_n )$[^2]이라고 하면 이 $\psi$는 다전자 원자의 *에너지 상태*입니다. 이런 $\psi$는 수치적인 방법으로 또는 Hartree-Fock self-consistent-field (SCF) 방법과 같은 근사법으로 구할 수 있습니다.
 
 하지만 다전자 원자의 특성을 논하기 위해서는 $\psi$의 함수꼴을 정확히 알 필요는 없습니다. 가장 중요한 점은 $\psi$가 **$\hat{H}$의 eigenfunction**이라는 점이며 앞으로 $\hat{H}$와 $\psi$의 특성을 알아보고자 합니다.
 
 # Complete Set of Commuting Observables
 
-수소꼴 원자의 $\psi$는 당연하게도 원자 오비탈입니다. 아시다시피 수소꼴 원자의 $\hat{H}$는 궤도 각운동량 연산자 $\bold{\hat{l}}$와 commute하지 않고 $\bold{\hat{l}}$의 제곱인 $\hat{l}^2$과 commute합니다.[^3] 이로 인하여 $\psi$는 $\hat{H}$와 $\hat{l}^2$의 eigenfunction이 동시에 되게끔 선택할 수 있으며, 만약 $\hat{H}$의 eigenfunction인 어떤 $\psi$가 $\hat{l}^2$의 eigenfunction이 아니라도 $\psi$와 다른 파동함수의 적당한 선형 결합을 통하여 $\hat{H}$와 $\hat{l}^2$의 eigenfunction인 다른 파동함수를 만들 수 있습니다.
+수소꼴 원자의 $\psi$는 당연하게도 원자 오비탈입니다. 아시다시피 수소꼴 원자의 $\hat{H}$는 궤도 각운동량 연산자 $\bold{\hat{l}}$와 commute합니다. 다만 $\bold{\hat{l}}$의 세 성분은 서로 commute하지 않으므로, 각 성분과 commute하는 $\hat{l}^2$을 사용합니다.[^3] 이로 인하여 $\psi$는 $\hat{H}$와 $\hat{l}^2$의 eigenfunction이 동시에 되게끔 선택할 수 있으며, 만약 $\hat{H}$의 eigenfunction인 어떤 $\psi$가 $\hat{l}^2$의 eigenfunction이 아니라도 $\psi$와 다른 파동함수의 적당한 선형 결합을 통하여 $\hat{H}$와 $\hat{l}^2$의 eigenfunction인 다른 파동함수를 만들 수 있습니다.
 
 이의 물리학적 의의는 $\psi$로 서술되는 에너지 상태가 확실한 $\left\| \bold{l} \right\|^2$ 값과 $E$(에너지) 값을 가진다는 것을 의미합니다. 참고로 이런 관측될 수 있는 값을 observable(가관측량)이라고 합니다.
 
@@ -56,7 +56,7 @@ $$\hat{s}_z \psi = s_z \psi$$
 
 ![수소](/assets/img/atomic-term-symbols/hydrogen.png)
 
-다전자 원자의 **모든 에너지 상태는 특정 $E$, $\left\| \bold{l} \right\|^2$, $l_z$, $\left\| \bold{s} \right\|^2$, $s_z$을 가진, degenerate한 에너지 상태의 선형 결합으로 만들어질 수 있습니다.** 이의 예로는 파동함수 $\psi = \frac{Z^\frac{3}{2}}{\sqrt{\pi}}e^{-Zr} \times \frac{1}{\sqrt{2}}\left(\alpha(\sigma) + \beta(\sigma)\right)$를 들 수 있습니다.
+수소꼴 원자의 **모든 에너지 상태는 특정 $E$, $\left\| \bold{l} \right\|^2$, $l_z$, $\left\| \bold{s} \right\|^2$, $s_z$을 가진, degenerate한 에너지 상태의 선형 결합으로 만들어질 수 있습니다.** 이의 예로는 파동함수 $\psi = \frac{Z^\frac{3}{2}}{\sqrt{\pi}}e^{-Zr} \times \frac{1}{\sqrt{2}}\left(\alpha(\sigma) + \beta(\sigma)\right)$를 들 수 있습니다.
 
 ![중첩](/assets/img/atomic-term-symbols/hydrogen_superposition_1.png)
 
@@ -98,7 +98,7 @@ $$\hat{H} \psi = E \psi = -\frac{Z^2m_ee^4}{8\epsilon_0^2h^2n^2} \psi $$
 
 $$\hat{l}^2 \psi = \left| \bold{l} \right|^2 \psi =l\left(l+1\right)\hbar^2 \psi $$
 
-$$\hat{l}_z \psi = l_z \psi = m_h \hbar \, \psi $$
+$$\hat{l}_z \psi = l_z \psi = m_l \hbar \, \psi $$
 
 $$\hat{s}^2 \psi = \left| \bold{s} \right|^2 \psi =s\left(s+1\right)\hbar^2 \psi $$
 
@@ -108,13 +108,13 @@ $$\hat{s}_z \psi = s_z \psi = m_s \hbar \, \psi $$
 
 $$E = -\frac{Z^2m_ee^4}{8\epsilon_0^2h^2n^2}$$
 
-$\left\| \bold{l} \right\|^2$는 (궤도) 각운동량 양자수 $l = 0, \,1, \,2, \,\cdots,\, n$로 치환할 수 있습니다.
+$\left\| \bold{l} \right\|^2$는 (궤도) 각운동량 양자수 $l = 0, \,1, \,2, \,\cdots,\, n-1$로 치환할 수 있습니다.
 
 $$\left| \bold{l} \right|^2=l\left(l+1\right)\hbar^2 $$
 
 $l_z$는 자기양자수 $m_l = -l,\, -l+1,\, \cdots, \,0, \,\cdots, \,+l-1, \,+l$로 치환할 수 있습니다.
 
-$$l_z = m_h \hbar$$
+$$l_z = m_l \hbar$$
 
 $\left\| \bold{s} \right\|^2$는 $s$라는 양자수로 치환할 수 있습니다.
 
@@ -132,7 +132,7 @@ $m_l$과 같이 $m_s = -s,\, -s+1,\, \cdots, \,+s-1, \,+s$입니다. $s = 1/2$�
 
 ![양자수](/assets/img/atomic-term-symbols/hydrogen_quantum_numbers.png)
 
-이때 유용한 표기법은 바로 브라켓(bra-ket) 표기법입니다. 이는 벡터(파동함수)를 브라(bra, $\|$)와 켓(ket, $ \rangle $)으로 표기하는 것이며, 그 사이에는 벡터의 이름이 들어가게 됩니다. 에너지 상태를 나타내기 위한 가장 적합한 이름은 바로 양자수를 나열한 것($n\,l\,m_l\,s\,m_s$)이며, 아래와 같이 $\psi$를 간단하게 표기할 수 있습니다.
+이때 유용한 표기법은 바로 브라켓(bra-ket) 표기법입니다. 이는 벡터(파동함수)를 켓(ket, $\|\psi\rangle$)으로, 그 켤레를 브라(bra, $\langle\psi\|$)로 표기하는 것이며, 켓 안에는 벡터의 이름이 들어가게 됩니다. 에너지 상태를 나타내기 위한 가장 적합한 이름은 바로 양자수를 나열한 것($n\,l\,m_l\,s\,m_s$)이며, 아래와 같이 $\psi$를 간단하게 표기할 수 있습니다.
 
 $$\psi = \psi_{\left(n, \,l, \,m_l,\, s,\, m_s\right)} = \left |\, n\,l\,m_l\,s\,m_s\,\right \rangle$$
 
@@ -158,9 +158,9 @@ $$\psi = \psi_{\left(n, \,l, \,m_l,\, s,\, m_s\right)} = \left |\, n\,l\,m_l\,s\
 
 우선 수소꼴 원자를 되돌아보면 에너지 상태가 양자수로 나타내지기 위해서는 그 양자수/observable과 연관된 연산자가 Hamiltonian $\hat{H}$와 commute하는 것이 필요조건입니다.
 
-따라서 헬륨 원자가 $ \left \|\, n_1\,l_1\,m_{l1}\,s_1\,m_{s1};\,n_2\,l_2\,m_{l2}\,s_2\,m_{s2}\,\right \rangle$로 표기되기 위해서는 연산자 $ \hat{H} _{1} $, $ \hat{l} _{1} ^{2} $, $ \hat{l} _{1z} $, $  \hat{s} _{1} ^{2} $, $ \hat{s} _{1z} $, $ \hat{H} _{2} $, $\hat{l} _2 ^2$, $\hat{l} _{2z}$, $\hat{s} _2 ^2$, $\hat{s} _{2z}$가 $\hat{H}$와 commute해야 합니다. $\hat{H} _1$와 $\hat{H} _2$[^4]를 무시하더라도 $\hat{l} _1 ^2$, $\hat{l} _{1z} $, $\hat{s} _1 ^2$, $\hat{s} _{1z} $, $\hat{l}_2 ^2 $, $\hat{l} _{2z} $, $\hat{s} _2 ^2$, $\hat{s} _{2z} $는 $\hat{H}$와 *commute하지 않습니다.*
+따라서 헬륨 원자가 $ \left \|\, n_1\,l_1\,m_{l1}\,s_1\,m_{s1};\,n_2\,l_2\,m_{l2}\,s_2\,m_{s2}\,\right \rangle$로 표기되기 위해서는 연산자 $ \hat{H} _{1} $, $ \hat{l} _{1} ^{2} $, $ \hat{l} _{1z} $, $  \hat{s} _{1} ^{2} $, $ \hat{s} _{1z} $, $ \hat{H} _{2} $, $\hat{l} _2 ^2$, $\hat{l} _{2z}$, $\hat{s} _2 ^2$, $\hat{s} _{2z}$가 $\hat{H}$와 commute해야 합니다. $\hat{H} _1$와 $\hat{H} _2$[^4]를 무시하더라도 $\hat{l} _1 ^2$, $\hat{l} _{1z} $, $\hat{l}_2 ^2 $, $\hat{l} _{2z} $는 $\hat{H}$와 *commute하지 않습니다.* 스핀 연산자는 $\hat{H}$와 commute하지만, 아래의 두 번째 이유로 $m _{s1}$과 $m _{s2}$를 지정할 수 없습니다.
 
-이는 헬륨의 에너지 상태가 위에 나열된 모든 연산자의 eigenfunction이 될 수 없기에 확정적인 observable $E$, $\left\| \bold{l} _1 \right\| ^2$, $l _{1z}$, $\left\| \bold{s} _1 \right\| ^2$, $s _{1z}$, $\left\| \bold{l} _2 \right\| ^2$, $l _{2z}$, $\left\| \bold{s} _2 \right\| ^2$, $s _{2z}$ 값을 가지지 않다는 것을 의미합니다. 따라서 양자수 $l _1\,m _{l1}\,s _1\,m _{s1};\,l _2\,m _{l2}\,s _2\,m _{s2}$를 지정할 수 없게 되며 $ \left \|\, n _1\,l _1\,m _{l1}\,s _1\,m _{s1};\,n _2\,l _2\,m _{l2}\,s _2\,m _{s2}\,\right \rangle$와 같은 표기는 불가능합니다.
+이는 헬륨의 에너지 상태가 위에 나열된 모든 연산자의 eigenfunction이 될 수 없기에 확정적인 observable $E$, $\left\| \bold{l} _1 \right\| ^2$, $l _{1z}$, $\left\| \bold{s} _1 \right\| ^2$, $s _{1z}$, $\left\| \bold{l} _2 \right\| ^2$, $l _{2z}$, $\left\| \bold{s} _2 \right\| ^2$, $s _{2z}$ 값을 모두 가질 수는 없다는 것을 의미합니다. 따라서 양자수 $l _1\,m _{l1}\,s _1\,m _{s1};\,l _2\,m _{l2}\,s _2\,m _{s2}$를 지정할 수 없게 되며 $ \left \|\, n _1\,l _1\,m _{l1}\,s _1\,m _{s1};\,n _2\,l _2\,m _{l2}\,s _2\,m _{s2}\,\right \rangle$와 같은 표기는 불가능합니다.
 
 이에 더불어 $ \left \|\, n_1\,l_1\,m_{l1}\,s_1\,m_{s1};\,n_2\,l_2\,m_{l2}\,s_2\,m_{s2}\,\right \rangle$와 같은 표기는 두 전자를 구분할 수 있다는 것을 의미합니다. 하지만 세상의 모든 전자는 같고 서로 구별하는 것이 불가능합니다. 바닥 상태 헬륨의 경우 (1) '전자 1'과 '전자 2'는 존재하지 않으며 (2) 항상 스핀 업 그리고 항상 스핀 다운인 전자는 없고 어느 전자든 관찰 행위에 의해 스핀 업 또는 다운으로 측정될 수 있습니다.
 
@@ -172,7 +172,7 @@ $$\psi = \psi_{\left(n, \,l, \,m_l,\, s,\, m_s\right)} = \left |\, n\,l\,m_l\,s\
 
 $$\bold{L} = \sum_i \bold{l}_i$$
 
-양자역학에서는 각운동량 *연산자*가 있으며 이 또한 벡터와 비슷하게 더하고 뺄 수 있습니다. 예를 들어 전체[^1] 궤도 각운동량 연산자(total orbital angular momentum operator) $\hat{L}$은 모든 전자의 (궤도) 각운동량 연산자 $\hat{l}_i$의 총합입니다.
+양자역학에서는 각운동량 *연산자*가 있으며 이 또한 벡터와 비슷하게 더하고 뺄 수 있습니다. 예를 들어 전체 궤도 각운동량 연산자(total orbital angular momentum operator) $\hat{L}$은 모든 전자의 (궤도) 각운동량 연산자 $\hat{l}_i$의 총합입니다.
 
 $$\hat{L} = \sum_i \hat{l}_i$$
 
@@ -180,7 +180,7 @@ $$\hat{L} = \sum_i \hat{l}_i$$
 
 $$\hat{L}_z = \sum_i \hat{l}_{iz}$$
 
-전체[^1] 스핀 연산자 $\hat{S}$는 모든 전자의 스핀 연산자 $\hat{s}_i$의 총합입니다.
+전체 스핀 연산자 $\hat{S}$는 모든 전자의 스핀 연산자 $\hat{s}_i$의 총합입니다.
 
 $$\hat{S} = \sum_i \hat{s}_i$$
 
@@ -192,7 +192,7 @@ $$\hat{S}_z = \sum_i \hat{s}_{iz}$$
 
 ![Commute하는 연산자](/assets/img/atomic-term-symbols/pentagram_2.png)
 
-이는 에너지 상태 $\psi \left(r_1, \theta_1, \phi_1, \sigma_1;\,r_2, \theta_2, \phi_2, \sigma_2;\, \cdots ;\,r_n, \theta_n, \phi_n, \sigma_n \right)$가 $\hat{H}$, $\hat{L}^2$, $\hat{L}_z$, $\hat{S}^2$, $\hat{S}_z$ 연산자 모두의 eigenfunction이며 이러한 연산자의 observable로 완전히 특정됨을 의미합니다. 
+이는 에너지 상태 $\psi (r_1, \theta_1, \phi_1, \sigma_1;\,\allowbreak r_2, \theta_2, \phi_2, \sigma_2;\, \cdots ;\,\allowbreak r_n, \theta_n, \phi_n, \sigma_n )$가 $\hat{H}$, $\hat{L}^2$, $\hat{L}_z$, $\hat{S}^2$, $\hat{S}_z$ 연산자 모두의 eigenfunction이며 이러한 연산자의 observable로 완전히 특정됨을 의미합니다. 
 
 $$\hat{H} \psi = E \psi$$
 
@@ -228,7 +228,7 @@ $$\left| \bold{S} \right|^2 =S\left(S+1\right)\hbar^2 $$
 
 $S$는 $L$과 다르게 반정수가 될 수 있으며, 수소꼴 원자와 다르게 $1/2$ 이외의 다양한 값이 가능합니다.
 
-아래의 관계식에 따라 $S_z$는 $M_S = -S, \,-S+1, \,\cdots, \,+S-1, \,+S$[^5]
+아래의 관계식에 따라 $S_z$는 $M_S = -S, \,-S+1, \,\cdots, \,+S-1, \,+S$[^5]로 대체합니다.
 
 $$ S_z = M_S \hbar $$
 

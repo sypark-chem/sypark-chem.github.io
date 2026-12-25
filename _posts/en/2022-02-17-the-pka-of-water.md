@@ -13,12 +13,12 @@ This article is based off of three sources.
 
 On the $\text{p}K_{\text{a}}$ of water:
 
-- [What is the pKa of water?](https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Supplemental_Modules_(Organic_Chemistry)/Fundamentals/What_is_the_pKa_of_water) on LibreTexts 
+- [What is the pKa of water?](https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Supplemental_Modules_(Organic_Chemistry)/Fundamentals/What_is_the_pKa_of_water) on LibreTexts[^5] 
 - [pKa Values in the Undergraduate Curriculum: What Is the Real pKa of Water?](https://doi.org/10.1021/acs.jchemed.6b00623) by Silverstein and Heller, published in the *Journal of Chemical Education*
 
 And on $\text{p}K_{\text{a}}$ in general:
 
-- [pKa Values in the Undergraduate Curriculum: Introducing pKa Values Measured in DMSO to Illustrate Solvent Effects](https://doi.org/10.1007/s40828-020-00112-z) by Silverstein and Heller
+- [pKa Values in the Undergraduate Curriculum: Introducing pKa Values Measured in DMSO to Illustrate Solvent Effects](https://doi.org/10.1007/s40828-020-00112-z) by Heller and Silverstein
 
 # 14.0 or 15.7
 
@@ -44,17 +44,17 @@ Let us now calculate the molarity of pure water. The molar mass of water is $18.
 
 The calculation above is **wrong** for three reasons.
 
-1. The activity of water should be taken as unity and only unity: pure substances in their reference state have their activities as set to $1$.
+1. The activity of water should be taken as unity and only unity: pure substances in their standard state have their activities as set to $1$.
 2. The term 'concentration' for the molar concentration of water implies that water can be viewed as both a solvent and a solute, which is not possible.
 3. Even if this was possible, $ \left [ \text{H}_{2}\text{O} \right ] = 55.3 \text{M}$ is too large to be considered as dilute. Thus, one cannot approximate the activity of water with its molar concentration.
 
-This may seem like a silly mistake; one may ask why such error is very widespread. This is well laid out in the aforementioned ["What is the pKa of water?"](https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Supplemental_Modules_(Organic_Chemistry)/Fundamentals/What_is_the_pKa_of_water) article. In essence, this mistake was first made by prominent chemists like Brønsted who were just as confused as you. After a while, some other physical organic chemists also made the same mistake while trying to indirectly obtain the $\text{p}K_{\text{a}}$ of water. Then it made its way to countless publications, textbooks, and $\text{p}K_{\text{a}}$ tables without being scrutinized, and now thousands and millions of chemistry students are left to suffer from the resulting confusion.
+This may seem like a silly mistake; one may ask why such error is very widespread. This is well laid out in the aforementioned ["What is the pKa of water?"](https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Supplemental_Modules_(Organic_Chemistry)/Fundamentals/What_is_the_pKa_of_water) article. In essence, the idea of including the concentration of water goes back to Brønsted in 1928, although he used only the conventional values in his 1937 textbook. After a while, some other physical organic chemists arrived at $15.7$ while trying to indirectly obtain the $\text{p}K_{\text{a}}$ of water. Then it made its way to countless publications, textbooks, and $\text{p}K_{\text{a}}$ tables without being scrutinized, and now thousands and millions of chemistry students are left to suffer from the resulting confusion.
 
 The **correct** way of obtaining the $\text{p}K_{\text{a}}$ of water continues from $\left [ \text{H}^{+} \right ] = 1.0 \times 10^{-7} \text{M}$ and $\left [ \text{OH}^{-} \right ] = 1.0 \times 10^{-7} \text{M}$.
 
 $$K_\text{a} = \frac{1.0 \times 10^{-14}}{a_{\text{H}_{2}\text{O}}} = 1.0 \times 10^{-14}$$
 
-The activity of water is taken as unity (as $1$), and even though this '$1$' is mathematically insignificant, it is very important in chemistry. It signifies that water is in its *reference state* as a pure liquid. Thus, the resulting $\text{p}K_{\text{a}} = 14.0$ ***automatically implies* that water is the solvent and not a solute**. This emphasis on the solvent will prove to be very important for the rest of the article.
+The activity of water is taken as unity (as $1$), and even though this '$1$' is mathematically insignificant, it is very important in chemistry. It signifies that water is in its *standard state* as a pure liquid. Thus, the resulting $\text{p}K_{\text{a}} = 14.0$ ***automatically implies* that water is the solvent and not a solute**. This emphasis on the solvent will prove to be very important for the rest of the article.
 
 # Water as Both Solvent and Acid
 
@@ -64,7 +64,7 @@ Although we have established that the $\text{p}K_{\text{a}}$ of water is indeed 
 
 Because acetylene has a smaller $\text{p}K_{\text{a}}$ than ammonia, it is the stronger acid. 
 
-More specifically, acetylene is a stronger acid in ammonia *in water*, as the $\text{p}K_{\text{a}}$ values assume the solvent to be water. 
+More specifically, acetylene is a stronger acid than ammonia *in water*, as the $\text{p}K_{\text{a}}$ values assume the solvent to be water. 
 
 Here's another example.
 
@@ -82,7 +82,7 @@ From the $ \text{p} K_{\text{a}}^{\ast} $ of acetylacetone and water, we can con
 
 # One Caveat
 
-One caveat of the method above, using different solvents, is the fact for some rare cases, the strength of some acids may differ from solvent to solvent.
+One caveat of the method above, using different solvents, is that the order of acid strength may change from solvent to solvent.
 
 ![Different solvents](/assets/img/the-pka-of-water/different_solvents.png)
 
@@ -92,7 +92,7 @@ For example, in water, acetic acid is a stronger acid than the ammonium ion (top
 
 When learning organic chemistry, there is this notion that the strength of an acid is *inherent*. The $\text{p}K_{\text{a}}$ is thought of as a measure of such inherent property. The fact is, as we have seen above, the strength of an acid is not inherent and rather *depends* on a variety of factors, namely the solvent. It is a mistake to use the $\text{p}K_{\text{a}}$ (based on water) for a solvent vastly different from water, such as DMSO.
 
-That being said, the $\text{p}K_{\text{a}}$ is *not too terrible* for judging the strength of an acid in any solvent, water or not. Below is a graph of $\text{p}K_{\text{a}}$ and $\text{p}K_{\text{a}}^{\ast}$. In general, as $\text{p}K_{\text{a}}$ increases, $\text{p}K_{\text{a}}^{\ast}$ increases linearly. In essence, strong acids are strong acids and weak acids are weak acids, irrespective of the solvent.
+That being said, the $\text{p}K_{\text{a}}$ is *not too terrible* for judging the strength of an acid in any solvent, water or not. Below is a graph of $\text{p}K_{\text{a}}$ and $\text{p}K_{\text{a}}^{\ast}$. Within a family of acids, as $\text{p}K_{\text{a}}$ increases, $\text{p}K_{\text{a}}^{\ast}$ increases roughly linearly. In essence, the stronger acid within a family tends to stay stronger, irrespective of the solvent.
 
 ![DMSO water](/assets/img/the-pka-of-water/DMSO_water.png)
 
@@ -123,3 +123,9 @@ There is an entire book devoted to acid-base equilibria in various solvents. Che
 [^3]: Activity is the "effective concentration" of chemical species. To learn more, check out [this article](https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Supplemental_Modules_(Physical_and_Theoretical_Chemistry)/Physical_Properties_of_Matter/Solutions_and_Mixtures/Nonideal_Solutions/Activity).
 
 [^4]: The proper way to relate activity and molar concentration is by using the equation $a = \gamma \frac{c}{c^{\circ}}$, where $\gamma$ is the activity coefficient (dependent on solvent, solute, concentration, etc.) which approaches unity (the value $1$) as the concentration approaches $0 \, \text{M}$ (infinite dilution). $c$ is the molarity and $c^{\circ}$ is the standard concentration, usually set as $1 \, \text{M}$. Note how the activity $a$ is a dimensionless quantity - this is the conclusive reason why all equilibrium constants are dimensionless.
+
+[^5]: The LibreTexts article is by Tom Neils (Grand Rapids Community College, emeritus) and Stephanie Schaertel (Grand Valley State University). Neils has also co-authored these papers on the topic:
+
+    - Neils, T. L.; Schaertel, S.; Silverstein, T. P. "The pKa of Water and the Fundamental Laws Describing Solution Equilibria: An Appeal for a Consistent Thermodynamic Pedagogy." *Helv. Chim. Acta* **2024**, *107* (11), e202400103. [doi:10.1002/hlca.202400103](https://doi.org/10.1002/hlca.202400103)
+    - Neils, T. L.; Silverstein, T. P.; Schaertel, S. "H<sub>2</sub>O(aq) Does Not Exist: Critique of a Proof-of-Concept Derivation." *J. Chem. Educ.* **2023**, *100* (4), 1676–1679. [doi:10.1021/acs.jchemed.3c00099](https://doi.org/10.1021/acs.jchemed.3c00099)
+    - Silverstein, T. P.; Neils, T. "A Meta-Analysis of Published Brønsted Plots Supports Brønsted's 'Conventional' pKa Values: 14.00 for Water and 0.00 for H<sup>+</sup>(aq)." *Eur. J. Org. Chem.* **2025**, *28* (9), e202401135. [doi:10.1002/ejoc.202401135](https://doi.org/10.1002/ejoc.202401135)

@@ -108,7 +108,7 @@ First, some electron configuration produces two or more of the same term symbol.
 
 Second, electron configurations consisting of only filled subshells are always $^1S$, as all $m_l$ and $m_s$ cancel out between all electrons, resulting in $M_L = 0$ and $M_S = 0$. In fact, like $M_L$ and $M_S$, $M_J$ always equals zero. Thus, $J = 0$ and their term symbol is indeed always $^1S_0$.
 
-The last and most important point is about electron holes, which are the absense of electrons. Electron configurations with some electron holes (lack of electrons) have the same term symbols as those with the same number of electrons in the same subshell. In other words, adding $n$ electrons to an empty subshell is the same (with respect to angular momentum) as removing $n$ electrons from a full subshell. Holes act like electrons; they contribute to the overall angular momenta in the same way.
+The last and most important point is about electron holes, which are the absence of electrons. Electron configurations with some electron holes (lack of electrons) have the same term symbols as those with the same number of electrons in the same subshell. In other words, adding $n$ electrons to an empty subshell is the same (with respect to angular momentum) as removing $n$ electrons from a full subshell. Holes act like electrons; they contribute to the overall angular momenta in the same way.
 
 ![Holes](/assets/img/atomic-term-symbols/holes.png)
 
@@ -126,7 +126,7 @@ From the $1s^22s^22p^43p^2$ configuration, we can ignore completely filled subsh
 
 With point 2, the $2p^43p^2$ configuration can be replaced with the $2p^23p^2$ configuration by replacing electron holes in the $2p$ subshell with electrons.
 
-We are left with the $2p^23p^2$ configuration. This configuration consist of the $2p^2$ configuration and the $3p^2$ configuration. For a $np^2$ configuration (equivalent electrons), the term symbols are (without $J$) $^3P$, $^1P$, and $^1S$ (as we have calculated for ground state carbon). Between $2p^2$ and $3p^2$ subshells (which are non-equivalent electrons), the $L$ and $S$ of the term symbols (denoted $l_i$ and $s_i$ below) can be "added" according to point 3 to produce new term symbols characterizing $2p^23p^2$ as a whole.
+We are left with the $2p^23p^2$ configuration. This configuration consist of the $2p^2$ configuration and the $3p^2$ configuration. For a $np^2$ configuration (equivalent electrons), the term symbols are (without $J$) $^3P$, $^1D$, and $^1S$ (as we have calculated for ground state carbon). Between $2p^2$ and $3p^2$ subshells (which are non-equivalent electrons), the $L$ and $S$ of the term symbols (denoted $l_i$ and $s_i$ below) can be "added" according to point 3 to produce new term symbols characterizing $2p^23p^2$ as a whole.
 
 A. Adding $^3P$ and $^3P$
 
@@ -258,7 +258,7 @@ If you count the number of states of each of these term symbols, it adds up to $
 
 Until now, we were occupied with finding out *all* possible term symbols from an electron configuration. An important question to ask is "what is the *most stable* term symbol among all term symbols?" In other words, "what is the ground state of an atom?"[^1]
 
-Three empirical rules by spectroscopist Friederich Hund allow us to obtain the ground state term symbol.
+Three empirical rules by spectroscopist Friedrich Hund allow us to obtain the ground state term symbol.
 
 1. The term symbol with the largest value of $S$ is the most stable.
 2. For term symbols with the same value of $S$, the term symbol with the largest value of $L$ is the most stable.
@@ -295,7 +295,7 @@ Of those microstates, we choose the microstate with the largest value of $M_L$, 
 
 ![Microstate with maximum L](/assets/img/atomic-term-symbols/microstates_C_2.png)
 
-As $S = 1$ and $L = 1$, the term symbol without $J$ is $^3P$. Calculating the remaining $J$ and choosing the right value according to Hund's Law leaves us with the same ground state term symbol: $^3P_0$.
+As $S = 1$ and $L = 1$, the term symbol without $J$ is $^3P$. Calculating the remaining $J$ and choosing the right value according to Hund's Rules leaves us with the same ground state term symbol: $^3P_0$.
 
 ![Microstate with J](/assets/img/atomic-term-symbols/microstates_C_3.png)
 
@@ -305,9 +305,9 @@ We start with the microstate with the largest value of $M_S$.
 
 ![Microstate Mn](/assets/img/atomic-term-symbols/microstate_Mn.png)
 
-Incidently enough, there is only one microstate left, which leaves us with $M_L = 0$. Therefore, $L=0$ and the term symbol (without $J$) is $^6S$. 
+Incidentally, there is only one microstate left, which leaves us with $M_L = 0$. Therefore, $L=0$ and the term symbol (without $J$) is $^6S$. 
 
-As the $3d$ subshell is exactly half-filled, it presents a dilemma with determining $J$ using Hund's Rules. However, the only possible value of $J$ is $5/2$, so the ground state term symbol of $J$ is $^6S_{5/2}$. 
+As the $3d$ subshell is exactly half-filled, it presents a dilemma with determining $J$ using Hund's Rules. However, the only possible value of $J$ is $5/2$, so the ground state term symbol is $^6S_{5/2}$. 
 
 Hund's Rules works very well for ground state electron configuration, but may fail for other excited configurations. In addition, Hund's Rules cannot be reliably used to determine the energy order between the term symbols. In essence, **use Hund's Rules only for the ground state of an atom.**
 
