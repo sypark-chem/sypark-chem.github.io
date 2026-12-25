@@ -52,6 +52,12 @@ google_analytics: G-SVXZ7N3VZF
 # plugins:
 #   - jekyll-sitemap
 
+# Repo files to leave out of the published site
+exclude:
+  - README.md
+  - LICENSE
+  - cv/
+
 # Exclude from processing.
 # The following items will not be processed, by default.
 # Any item listed under the `exclude:` key here will be automatically added to

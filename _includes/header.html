@@ -1,7 +1,5 @@
 <header class="site-header" role="banner" style="background-color: #222; color: white;">
 
-  {% I18n_Headers %}
-
   <div id="progress-container">
     <div id="progress-bar"></div>
   </div>
@@ -24,12 +22,12 @@
     {%- assign page_paths = site.header_pages | default: default_paths -%}
     <!--<a class="site-title" rel="author" href="{{ "/" | relative_url }}" style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">{{ site.data.l10n.title | escape }}</a>-->
     <a class="site-title" rel="author" href="{{ '/' | relative_url }}">
-      <img src="/assets/img/name.png" width="200" style="padding: 10px 10px 13px 10px;">
+      <img src="/assets/img/name.png" alt="Shinyoung Park" width="200" style="padding: 10px 10px 13px 10px;">
     </a>
 
     {%- if page_paths -%}
       <nav class="site-nav">
-        <input type="checkbox" id="nav-trigger" class="nav-trigger" />
+        <input type="checkbox" id="nav-trigger" class="nav-trigger" autocomplete="off" />
         <label for="nav-trigger">
           <span class="menu-icon">
             <svg viewBox="0 0 18 15" width="18px" height="15px">

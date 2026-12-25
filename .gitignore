@@ -6,3 +6,7 @@ _site/
 .bundle/
 vendor/
 .DS_Store
+# CV sources (contain phone number)
+/cv/
+# Blog review files
+/_review/

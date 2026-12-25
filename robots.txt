@@ -1,0 +1,2 @@
+Sitemap: https://sypark-chem.me/sitemap.xml
+Sitemap: https://sypark-chem.me/ko/sitemap.xml

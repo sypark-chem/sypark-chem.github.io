@@ -1,11 +1,11 @@
 ---
 layout: default
-title: "겔러리"
-permalink: /gallery
+title: "갤러리"
+permalink: /gallery/
 lang: ko
 ---
 
-# 겔러리
+# 갤러리
 
 ### 학생회
 
