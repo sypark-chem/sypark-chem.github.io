@@ -41,7 +41,7 @@ permalink: /:categories/:title/
 
 languages: ["en", "ko"]
 default_lang: "en"
-exclude_from_localization: ["assets/css", "assets/img", "css", "js"]
+exclude_from_localization: ["assets", "css", "js"]
 parallel_localization: false
 
 sass:
