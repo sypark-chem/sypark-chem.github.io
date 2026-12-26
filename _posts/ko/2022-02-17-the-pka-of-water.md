@@ -26,11 +26,11 @@ lang: ko
 
 아래는 David Klein 저 *Organic Chemistry*에서의 한 예시입니다.
 
-![pKa values](/assets/img/the-pka-of-water/pKa_values.png)
+![물의 pKa를 15.7로 표기한 Klein 저 Organic Chemistry의 표 3.1](/assets/img/the-pka-of-water/pKa_values.png)
 
 또 유기화학자 사이에서 널리 쓰이는 Ripin과 Evans의 $\text{p}K_{\text{a}}$표도 그렇고요.
 
-![Evans](/assets/img/the-pka-of-water/evans.png)
+![Ripin과 Evans의 pKa 표 일부. 물의 pKa가 물에서는 15.7, DMSO에서는 32로 표기됨](/assets/img/the-pka-of-water/evans.png)
 
 이 값은 다음과 같은 방법으로 유도할 수 있습니다[^2]. 먼저 각 화학종의 활동도(activity, $a$)[^3]로 산 해리 상수(acid dissociation constant, $K_\text{a}$)를 쓰면
 
@@ -40,17 +40,17 @@ $$K_\text{a} = \frac{a_{\text{H}^{+}} a_{\text{OH}^{-}}}{a_{\text{H}_2\text{O}}}
 
 최종적으로 남은 변수는 $a_{\text{H}_2\text{O}}$입니다. 물을 용매로 생각하여 이 값을 $1$로 설정하는 것 대신 물을 용질이라 생각하여 물의 몰 농도를 활동도에 대입할 것입니다.
 
-물의 몰 농도를 구해봅시다. 물의 분자량은 $18.015 \, \text{g/mol}$이며 밀도는 $25 ^{\circ} \text{C}$에서 $997 \, \text{g/L}$입니다. 따라서 물의 몰 농도 $ \left [ \text{H}_{2}\text{O} \right ]$는 $55.3 \, \text{M}$입니다. 이 값을 물의 활동도에 대입하면 $\text{p} K _{\text{a}} = 15.7 $이라는 값을 얻게 됩니다.
+물의 몰 농도를 구해봅시다. 물의 몰 질량은 $18.015 \, \text{g/mol}$이며 밀도는 $25 ^{\circ} \text{C}$에서 $997 \, \text{g/L}$입니다. 따라서 물의 몰 농도 $ \left [ \text{H}_{2}\text{O} \right ]$는 $55.3 \, \text{M}$입니다. 이 값을 물의 활동도에 대입하면 $\text{p} K _{\text{a}} = 15.7 $이라는 값을 얻게 됩니다.
 
 위 유도식은 총 세 가지 이유로 *틀렸습니다*.
 
 1. 물의 활동도는 단순히 $1$입니다: 표준 상태의 순수한 물질은 활동도가 $1$로 정의되기 때문이지요.
 2. 용매인 물을 용질로 취급하는 것, 그리고 이에 따라 물의 '농도'를 계산하는 것은 용납하기 어렵습니다.
-3. 설령 용납하더라도 $ \left [ \text{H}_{2}\text{O} \right ] = 55.3 \text{M}$는 묽은 용액으로 가정하기에 너무 큽니다. 따라서 활동도를 몰 농도로 근사하는 것 또한 불가능합니다.
+3. 설령 용납하더라도 $ \left [ \text{H}_{2}\text{O} \right ] = 55.3 \, \text{M}$는 묽은 용액으로 가정하기에 너무 큽니다. 따라서 활동도를 몰 농도로 근사하는 것 또한 불가능합니다.
 
-참으로 어리석은 실수이지 않을 수 없습니다. 하지만 왜 이 잘못된 $\text{p}K_{\text{a}}$가 너무나도 널리 받아들여졌을까요? 이는 위에서 소개해드린 ["What is the pKa of water?"](https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Supplemental_Modules_(Organic_Chemistry)/Fundamentals/What_is_the_pKa_of_water)글에서 더 자세히 알 수 있습니다. 간단하게 설명하자면 물의 농도를 포함하는 발상은 1928년 브뢴스테드(Brønsted)로 거슬러 올라갑니다. 다만 그는 1937년 교과서에서 통상적인 값만 사용하였습니다. 그 이후 어떤 물리유기화학자들이 물의 $\text{p}K_{\text{a}}$를 간접적으로 계산하려다 $15.7$이라는 값을 얻었으며, 이런 오류가 제대로 검증되지 않고 수많은 출판물과 서적과 $\text{p}K_{\text{a}}$표에 그대로 실리게 되었습니다. 이로 인해 유기화학을 배우는 수천만의 학생들이 헷갈린 것은 덤이고요. 
+참으로 어리석은 실수이지 않을 수 없습니다. 하지만 왜 이 잘못된 $\text{p}K_{\text{a}}$가 너무나도 널리 받아들여졌을까요? 이는 위에서 소개해드린 ["What is the pKa of water?"](https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Supplemental_Modules_(Organic_Chemistry)/Fundamentals/What_is_the_pKa_of_water) 글에서 더 자세히 알 수 있습니다. 간단하게 설명하자면 물의 농도를 포함하는 발상은 1928년 브뢴스테드(Brønsted)로 거슬러 올라갑니다. 다만 그는 1937년 교과서에서 통상적인 값만 사용하였습니다. 그 이후 어떤 물리유기화학자들이 물의 $\text{p}K_{\text{a}}$를 간접적으로 계산하려다 $15.7$이라는 값을 얻었으며, 이런 오류가 제대로 검증되지 않고 수많은 출판물과 서적과 $\text{p}K_{\text{a}}$표에 그대로 실리게 되었습니다. 이로 인해 유기화학을 배우는 수천만의 학생들이 헷갈린 것은 덤이고요. 
 
-물의 $\text{p}K_{\text{a}}$를 유도하는 **옳은** 방법은 $\left [ \text{H}^{+} \right ] = 1.0 \times 10^{-7} \text{M}$와 $\left [ \text{OH}^{-} \right ] = 1.0 \times 10^{-7} \text{M}$ 값의 대입부터 이어집니다.
+물의 $\text{p}K_{\text{a}}$를 유도하는 **옳은** 방법은 $\left [ \text{H}^{+} \right ] = 1.0 \times 10^{-7} \, \text{M}$와 $\left [ \text{OH}^{-} \right ] = 1.0 \times 10^{-7} \, \text{M}$ 값의 대입부터 이어집니다.
 
 $$K_\text{a} = \frac{1.0 \times 10^{-14}}{a_{\text{H}_{2}\text{O}}} = 1.0 \times 10^{-14}$$
 
@@ -58,25 +58,25 @@ $$K_\text{a} = \frac{1.0 \times 10^{-14}}{a_{\text{H}_{2}\text{O}}} = 1.0 \times
 
 # 물은 용매이면서 산이다
 
-비록 물의 $\text{p}K_{\text{a}}$가 $14.0$임을 위에서 확정지었지만 이 값을 활용할 때는 특히 주의해야 합니다. 아래 예시를 한 번 봅시다.
+비록 물의 $\text{p}K_{\text{a}}$가 $14.0$임을 위에서 확정 지었지만 이 값을 활용할 때는 특히 주의해야 합니다. 아래 예시를 한번 봅시다.
 
-![Acid base example](/assets/img/the-pka-of-water/acid_base_example.png)
+![물에서 아세틸렌(pKa 25)과 아마이드 이온이 아세틸렌의 짝염기, 암모니아(pKa 38)와 이루는 평형](/assets/img/the-pka-of-water/acid_base_example.png)
 
 아세틸렌의 $\text{p}K_{\text{a}}$가 암모니아의 $\text{p}K_{\text{a}}$보다 더 작으며, 따라서 아세틸렌은 암모니아보다 더 강한 산입니다. 참 쉽죠? 
 
-더 구체적으로는 위 $\text{p}K_{\text{a}}$값들이 물이 용매임을 가정하기에 *물에서* 아세틸렌이 암모니아보다 더 강한 산입니다. 
+더 구체적으로는 위 $\text{p}K_{\text{a}}$값들이 물이 용매임을 가정하기에 *물에서* 아세틸렌이 암모니아보다 더 강한 산입니다.[^6] 
 
 다른 예시를 봅시다.
 
-![Water](/assets/img/the-pka-of-water/water.png)
+![물에서 acetylacetone(pKa 9.0)과 수산화 이온이 acetylacetone의 짝염기, 물(pKa 14.0)과 이루는 평형](/assets/img/the-pka-of-water/water.png)
 
 이 경우에는 acetylacetone(좌측의 1,3-diketone)은 **용매이며 산**으로 작용하는 물보다 더 강한 산입니다. 만일 acetylacetone과 **산/용질**로만 고려되는 물의 세기를 비교하고 싶다면 물이 아닌 다른 용매에서 비교해야 합니다.
 
-![Dimethyl sulfoxide](/assets/img/the-pka-of-water/dimethyl_sulfoxide.png)
+![Dimethyl sulfoxide(DMSO)의 구조](/assets/img/the-pka-of-water/dimethyl_sulfoxide.png)
 
 Dimethyl sulfoxide(DMSO) 용매계에서 acetylacetone과 물은 새로운 $\text{p}K_{\text{a}}$를 갖게 됩니다. 일반적으로 이 새 $\text{p}K_{\text{a}}$도 단순히 $\text{p}K_{\text{a}}$라고 지칭하나 헷갈리지 않도록 특별히 $\text{p}K_{\text{a}}^{\ast}$라고 지칭하겠습니다.
 
-![DMSO](/assets/img/the-pka-of-water/DMSO.png)
+![DMSO에서의 같은 평형. pKa*는 acetylacetone이 13.3, 물이 32](/assets/img/the-pka-of-water/DMSO.png)
 
 Acetylacetone과 물의 $ \text{p} K_{\text{a}}^{\ast} $를 통하여 acetylacetone이 *산/용질*로 작용하는 물보다 더 강한 산임을 알 수 있습니다.
 
@@ -84,7 +84,7 @@ Acetylacetone과 물의 $ \text{p} K_{\text{a}}^{\ast} $를 통하여 acetylacet
 
 다른 용매계에서 산의 세기를 비교하는 방법의 가장 큰 단점은 일부 산에 대하여 산의 세기의 순서가 뒤바뀔 수 있다는 점입니다.
 
-![Different solvents](/assets/img/the-pka-of-water/different_solvents.png)
+![아세트산과 암모니아가 아세트산 이온, 암모늄 이온과 이루는 평형. 물에서는 생성물이(Keq = 10^4.4), DMSO에서는 반응물이(Keq = 10^-2.1) 우세함](/assets/img/the-pka-of-water/different_solvents.png)
 
 예를 들어 물에서 아세트산은 암모늄 이온보다 더 강한 산입니다(위 화학평형). 하지만 DMSO에서는 암모늄 이온이 아세트산보다 더 강한 산이며(아래 화학평형), 보시는 것과 같이 산의 세기의 순서가 반대입니다.
 
@@ -94,11 +94,11 @@ Acetylacetone과 물의 $ \text{p} K_{\text{a}}^{\ast} $를 통하여 acetylacet
 
 하지만 이 실수가 큰 문제는 되지 않습니다. 아래는 $\text{p}K_{\text{a}}$와 $\text{p}K_{\text{a}}^{\ast}$의 그래프입니다. 같은 계열의 산끼리는 $\text{p}K_{\text{a}}$가 증가할 때 $\text{p}K_{\text{a}}^{\ast}$도 대체로 증가하는 것이 보입니다. 즉, 같은 계열 안에서는 한 용매계에서 더 강한 산이 다른 용매계에서도 대체로 더 강한 산입니다.
 
-![DMSO water](/assets/img/the-pka-of-water/DMSO_water.png)
+![카복실산, 알코올, CH 산, 암모늄 이온의 물에서의 pKa와 DMSO에서의 pKa* 그래프. 계열마다 직선이 하나씩 있음](/assets/img/the-pka-of-water/DMSO_water.png)
 
 간단히 정리하자면:
 
-메탄올과 아세트산과 같은 극성 양성자성 용매(polar protic solvent)의 경우 $\text{p}K_{\text{a}}$는 산의 세기를 예측하는 데 매우 좋은 척도입니다. 이는 모든 극성 양성자성 용매에 화학종이 비슷한 양상으로 용해되기 때문이지요.
+메탄올과 에탄올과 같은 극성 양성자성 용매(polar protic solvent)의 경우 $\text{p}K_{\text{a}}$는 산의 세기를 예측하는 데 매우 좋은 척도입니다. 이는 이런 용매가 물과 비슷한 양상으로 화학종을 용해하기 때문이지요.
 
 아세톤이나 THF와 같은 극성 비양성자성 용매(polar aprotic solvent)의 경우 $\text{p}K_{\text{a}}$는 산의 세기를 예측하는 데 나쁘지 않은 척도입니다. 하지만 이런 목적으로는 $\text{p}K_{\text{a}}^{\ast}$가 월등히 좋으며 가능하다면 극성 비양성자성 용매를 다룰 때 $\text{p}K_{\text{a}}$ 대신 $\text{p}K_{\text{a}}^{\ast}$를 사용하는 것이 좋습니다.
 
@@ -110,7 +110,7 @@ Acetylacetone과 물의 $ \text{p} K_{\text{a}}^{\ast} $를 통하여 acetylacet
 
 # 추가 문헌
 
-다양한 용매계에서의 산-염기 평형을 다룬 책이 있으며, 궁금하시다면 한 번 보시는 것도 추천해 드립니다.
+다양한 용매계에서의 산-염기 평형을 다룬 책이 있으며, 궁금하시다면 한번 보시는 것도 추천해 드립니다.
 
 - Acids and Bases: Solvent Effects on Acid-Base Strength by Brian G. Cox
 
@@ -118,14 +118,16 @@ Acetylacetone과 물의 $ \text{p} K_{\text{a}}^{\ast} $를 통하여 acetylacet
 
 [^1]: $25 ^{\circ} \text{C}$, 출처에 따라 $ 1 \, \text{atm}$ 또는 $1 \, \text{bar}$.
 
-[^2]: 이 글에서 소개된 방법 말고도 다른 다양한 방법으로 $\text{p}K_{\text{a}} = 15.7$를 유도할 수 있습니다. 매우 엄밀한 $\text{p}K_{\text{a}} = 14.0$의 유도 과정을 포함한 더 완전한 설명은 ["What is the pKa of water?"](https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Supplemental_Modules_(Organic_Chemistry)/Fundamentals/What_is_the_pKa_of_water)에서 찾으실 수 있습니다.
+[^2]: 이 글에서 소개된 방법 말고도 다른 다양한 방법으로 $\text{p}K_{\text{a}} = 15.7$을 유도할 수 있습니다. 매우 엄밀한 $\text{p}K_{\text{a}} = 14.0$의 유도 과정을 포함한 더 완전한 설명은 ["What is the pKa of water?"](https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Supplemental_Modules_(Organic_Chemistry)/Fundamentals/What_is_the_pKa_of_water)에서 찾으실 수 있습니다.
 
 [^3]: 활동도는 화학종의 '실질적 농도'라고 볼 수 있습니다. 더 자세하게 알고 싶으시다면 [이 글](https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Supplemental_Modules_(Physical_and_Theoretical_Chemistry)/Physical_Properties_of_Matter/Solutions_and_Mixtures/Nonideal_Solutions/Activity)을 찾아보시길 바랍니다.
 
 [^4]: 활동도를 몰 농도로 근사하는 과정을 더 엄밀하게 설명하자면 다음 공식을 사용해야 합니다: $a = \gamma \frac{c}{c^{\circ}}$. $\gamma$는 용매, 용질, 농도 등의 영향을 받는 활동도 계수이며 농도가 $0 \, \text{M}$에 접근할 때 (무한하게 희석할 때) $1$에 수렴하게 됩니다. $c$는 몰 농도이고 $c^{\circ}$ 는 표준 농도이며 주로 $1 \, \text{M}$로 정의합니다. 활동도 $a$는 차원이 없는 값이며 따라서 일반화학에서 배웠듯이 모든 평형 상수 또한 차원이 없습니다.
 
-[^5]: 위 LibreTexts 글의 저자는 Tom Neils(Grand Rapids Community College 명예교수)와 Stephanie Schaertel(Grand Valley State University)입니다. Neils는 이 주제에 관하여 다음 논문들도 공동 집필하였습니다.
+[^5]: 위 LibreTexts 글의 저자는 Tom Neils(Grand Rapids Community College 명예교수)와 Stephanie Schaertel(Grand Valley State University 교수)입니다. Neils는 이 주제에 관하여 다음 논문들도 공동 집필하였습니다.
 
     - Neils, T. L.; Schaertel, S.; Silverstein, T. P. "The pKa of Water and the Fundamental Laws Describing Solution Equilibria: An Appeal for a Consistent Thermodynamic Pedagogy." *Helv. Chim. Acta* **2024**, *107* (11), e202400103. [doi:10.1002/hlca.202400103](https://doi.org/10.1002/hlca.202400103)
     - Neils, T. L.; Silverstein, T. P.; Schaertel, S. "H<sub>2</sub>O(aq) Does Not Exist: Critique of a Proof-of-Concept Derivation." *J. Chem. Educ.* **2023**, *100* (4), 1676–1679. [doi:10.1021/acs.jchemed.3c00099](https://doi.org/10.1021/acs.jchemed.3c00099)
     - Silverstein, T. P.; Neils, T. "A Meta-Analysis of Published Brønsted Plots Supports Brønsted's 'Conventional' pKa Values: 14.00 for Water and 0.00 for H<sup>+</sup>(aq)." *Eur. J. Org. Chem.* **2025**, *28* (9), e202401135. [doi:10.1002/ejoc.202401135](https://doi.org/10.1002/ejoc.202401135)
+
+[^6]: 이 두 값은 추정치입니다. $\text{NH}_2^{-}$나 아세틸렌의 짝염기처럼 강한 염기는 물 자체와 반응하기 때문에 물에서 직접 측정할 수 없습니다.

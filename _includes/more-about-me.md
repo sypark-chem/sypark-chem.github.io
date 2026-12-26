@@ -4,6 +4,7 @@
 [View CV as PDF](/assets/CV_shinyoungpark_blog.pdf)<br>
 <img src="/assets/img/icons/mail.svg" alt="Email" style="height: 1em; vertical-align: -0.12em;"> <span style="unicode-bidi: isolate-override; direction: rtl;">liam.krap.gnuoynihs</span>@<span style="unicode-bidi: isolate-override; direction: rtl;">moc.liamg</span><br>
 <a href="https://orcid.org/0009-0000-3648-5124" style="white-space: nowrap;"><img src="/assets/img/icons/orcid.svg" alt="ORCID" style="height: 1em; vertical-align: -0.12em;"> 0009-0000-3648-5124</a><br>
+<a href="https://scholar.google.com/citations?user=v2qv_sYAAAAJ" style="white-space: nowrap;"><img src="/assets/img/icons/scholar.svg" alt="Google Scholar" style="height: 1em; vertical-align: -0.12em;"> Google Scholar</a><br>
 <a href="https://www.linkedin.com/in/sypark-chem" style="white-space: nowrap;"><img src="/assets/img/icons/linkedin.svg" alt="LinkedIn" style="height: 1em; vertical-align: -0.12em;"> sypark-chem</a><br>
 <a href="https://github.com/sypark-chem" style="white-space: nowrap;"><img src="/assets/img/icons/github.svg" alt="GitHub" style="height: 1em; vertical-align: -0.12em;"> sypark-chem</a>
 {: style="font-size: 15px;"}
@@ -58,7 +59,7 @@
 </div>
 <div class="info-row">
     <div style="text-align: left;">
-        Graduate student with <a href="https://rosen.cbe.princeton.edu/">Prof. Andrew S. Rosen</a>
+        Ph.D. student with <a href="https://rosen.cbe.princeton.edu/">Prof. Andrew S. Rosen</a>
     </div>
     <div style="text-align: right;">
         <i>2026 &ndash; Present</i>

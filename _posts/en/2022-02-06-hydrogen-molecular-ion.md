@@ -7,9 +7,9 @@ lang: en
 
 # Introduction
 
-In the widely used textbook *Principles of Modern Chemistry* by David W. Oxtoby, the hydrogen molecular ion $\text{H}_2^+$ (HMI) is used as a bridge between atomic orbitals (AOs) and molecular orbitals (MOs). The textbook states that the wavefunction of the HMI can be solved exactly as it is a one-electron system[^1]. It, however, does not actually solve the HMI and instead uses its results from someplace else. It then goes on about approximating MOs with the Linear Combination of Atomic Orbital method (LCAO), which is the main takeaway of the chapter.
+In the widely used textbook *Principles of Modern Chemistry* by David W. Oxtoby, the hydrogen molecular ion $\text{H}_2^+$ (HMI) is used as a bridge between atomic orbitals (AOs) and molecular orbitals (MOs). The textbook states that the wavefunction of the HMI can be solved exactly as it is a one-electron system[^1]. It, however, does not actually solve the HMI and instead uses its results from someplace else. It then goes on about approximating MOs with the Linear Combination of Atomic Orbitals (LCAO) method, which is the main takeaway of the chapter.
 
-I have always wondered how the HMI is exactly solved until recently. Now, with a new understanding of quantum mechanics and differential equations, I set out to tackle this long-anticipated question. Thankfully, with some papers and resources on obtaining a very accurate solution for the HMI, I was able to approximately calculate the wavefunctions for the HMI with the Jupyter Notebooks in my [GitHub repo, hydrogen-molecular-ion](https://github.com/KeroseneNotForConsumption/hydrogen-molecular-ion). 
+Until recently, I had always wondered how the HMI is solved exactly. Now, with a new understanding of quantum mechanics and differential equations, I set out to tackle this long-anticipated question. Thankfully, with some papers and resources on obtaining a very accurate solution for the HMI, I was able to approximately calculate the wavefunctions for the HMI with the Jupyter Notebooks in my [GitHub repo, hydrogen-molecular-ion](https://github.com/sypark-chem/hydrogen-molecular-ion). 
 
 I intend to share some of my findings during this journey, without the complicated mathematics and physics involved. Although this may be entirely useless from a chemistry education standpoint, it nevertheless will be interesting to those who have had the same questions as me.
 
@@ -19,37 +19,37 @@ As the HMI is at the atomic scale, it is a good idea to use atomic units - units
 
 Now is a good time to remind ourselves of the spherical coordinate system, which is essential when solving the Schrödinger equation for hydrogen. The spherical coordinates $r$, $\theta$, and $\phi$ are defined as follows, with their bounds being $0 \leq r\, ,\; 0 \leq \theta \leq \pi\, ,\; 0 \leq \phi < 2\pi$.
 
-![Spherical Coordinates](/assets/img/hydrogen-molecular-ion/spherical_coords.png)
+![Spherical coordinates: r is the distance from the origin, theta the angle from the z-axis, and phi the angle from the x-axis in the xy-plane](/assets/img/hydrogen-molecular-ion/spherical_coords.png)
 
 Why is the spherical coordinate system used for hydrogen? That is because the hydrogen system is spherically symmetric. More specifically, the Hamiltonian for the Schrödinger equation for hydrogen is (in atomic units)
 
 $$ \hat{H}=-\frac{1}{2}\nabla^{2}-\frac{1}{r} $$
 
-which is dependent and only dependent on $r$: thus, the spherical symmetry.
+where the potential energy $-\frac{1}{r}$ depends only on $r$: thus, the spherical symmetry.
 
 We are now ready for the HMI.
 
 # A Different Way of Thinking About HMI
 
-The HMI is not too different from the case of hydrogen; instead of having one proton and one electron, we now have two protons and one electron. The distance between the two protons - called equilibrium internuclear distance - is found to be approximately $2.0 \; a_0$.
+The HMI is not too different from the case of hydrogen; instead of having one proton and one electron, we now have two protons and one electron. The distance between the two protons at which the energy is lowest - called the equilibrium internuclear distance - is approximately $2.0 \; a_0$.
 
 Now consider the following.
 
-> Imagine a stable Helium-2 $ \; { }^{2}\text{He}^{+}$ ion with a single electron. Initially, the wavefunction of the electron is one of the typical hydrogen-like atomic orbitals. 
+> Imagine a stable helium-2 $ \; { }^{2}\text{He}^{+}$ ion with a single electron. Initially, the wavefunction of the electron is one of the typical hydrogen-like atomic orbitals. 
 >
->As you forcefully tear the two protons of the nucleus apart, the electron wavefunction slowly distorts to reflect the changing system. When the two protons are separated by a distance of  $ \; 2.0 \; a_0$, the electron wave function is that of the familiar HMI treated in physical/quantum chemistry textbooks. 
+>As you forcefully tear the two protons of the nucleus apart, the electron wavefunction slowly distorts to reflect the changing system. When the two protons are separated by a distance of  $ \; 2.0 \; a_0$, the electron wavefunction is that of the familiar HMI treated in physical/quantum chemistry textbooks. 
 >
->At last, as the two protons continue to be separated, this system now closely resembles that of the infinitely separated proton and a neutral hydrogen atom (again, think of hydrogen atomic orbitals).
+>At last, as the two protons continue to be separated, this system now closely resembles that of an infinitely separated proton and neutral hydrogen atom (again, think of hydrogen atomic orbitals).
 
-Let us dive deeper in this line of thought. At first, the HMI resembles that of $^{2}\text{He}^{+}$, which, again, is the typical hydrogen-like atom. Solved practically the same way as that of hydrogen, but with nuclear charge $Z = 2$. This is called the **united-atom limit**.
+Let us dive deeper into this line of thought. At first, the HMI resembles $^{2}\text{He}^{+}$, which, again, is the typical hydrogen-like atom. It is solved practically the same way as hydrogen, but with nuclear charge $Z = 2$. This is called the **united-atom limit**.
 
-On the other extreme end, the HMI has two protons, which are infinitely separated, and an electron, technically bound to either proton. As the two protons are identical, the wavefunction of this HMI is the sum of one hydrogen atomic orbital at one proton and another hydrogen atomic orbital at the other proton. This limit, called the **separated-atoms limit**, is the limit where the LCAO-MO approaches the exact MO.
+On the other extreme end, the HMI has two protons, which are infinitely separated, and an electron, technically bound to either proton. As the two protons are identical, the wavefunction of this HMI is the sum (or difference) of one hydrogen atomic orbital at one proton and another hydrogen atomic orbital at the other proton. This limit, called the **separated-atoms limit**, is the limit where the LCAO-MO approaches the exact MO.
 
-What we must recognize is that this is continuous - the wavefunction of the united-atom limit gradually morphs into the wavefunction of the separated-atoms limit. Below is a table of such correlations. 
+What we must recognize is that this is continuous - the wavefunction of the united-atom limit gradually morphs into the wavefunction of the separated-atoms limit. These correlations are shown in a figure in [The Molecular Orbitals Themselves](#the-molecular-orbitals-themselves). 
 
 # Changes in the Coordinate System
 
-Before we deal with the MOs, let us first think about the coordinate system. As the internuclear distance starts from zero and then increases, the system is no longer spherically symmetric. Thus, we must resort to a newer coordinate system that better reflects the altered symmetry.
+Before we deal with the MOs, let us first think about the coordinate system. As the internuclear distance starts from zero and then increases, the system is no longer spherically symmetric. Thus, we must resort to a new coordinate system that better reflects the altered symmetry.
 
 The natural symmetry that arises is the prolate spheroidal (an ellipse spun around the major axis) symmetry, with the foci of the prolate spheroid on the two nuclei. To exploit this new symmetry, we use the prolate spheroidal coordinate system, which we will shorten to 'spheroidal coordinates'.
 
@@ -57,27 +57,29 @@ For spheroidal coordinates, we let $D$ be the internuclear distance, and we set 
 
 The distance between the electron and nucleus A (located at $(0, 0, -\frac{D}{2})$) is denoted as $r_A$, and the distance between the electron and nucleus B (located at $(0, 0, +\frac{D}{2})$) is denoted as $r_B$. 
 
-![Prolate Spherical Coordinates](/assets/img/hydrogen-molecular-ion/elliptic_coords.png)
+![Nuclei A and B on the z-axis, a distance D apart, with an ellipse of constant xi and a hyperbola of constant eta crossing at distances r_A and r_B](/assets/img/hydrogen-molecular-ion/elliptic_coords.png)
 
 We introduce three coordinates, $\xi$, $\eta$, and $\phi$ (same as the $\phi$ of the hydrogen atom).
 
-$$\xi = \frac{r_A+r_B}{D} \qquad \qquad \allowbreak {1 \leq \xi}$$
-
-$$\eta = \frac{r_A-r_B}{D} \qquad \qquad \allowbreak {-1 \leq \eta \leq +1}$$
-
-$$\phi = \tan^{-1}\left ( \frac{y}{x} \right ) \text{,}\allowbreak \text{ usually defined to be } {0 \leq \phi < 2\pi}$$
+$$
+\begin{aligned}
+\xi &= \frac{r_A+r_B}{D} && 1 \leq \xi \\[8pt]
+\eta &= \frac{r_A-r_B}{D} && {-1} \leq \eta \leq +1 \\[8pt]
+\phi &= \tan^{-1}\left ( \frac{y}{x} \right ) && 0 \leq \phi < 2\pi \text{ (usually)}
+\end{aligned}
+$$
 
 The surface formed by fixing various coordinates can be deduced from the definition of certain conic sections. Fixing $\xi$ and varying the other coordinates yields a prolate spheroid (an ellipse spun around the major axis). Fixing $\eta$ and varying the other coordinates forms one half of a two-sheet hyperboloid (half of a hyperbola spun around the major axis).
 
-![Prolate Spherical Coordinates](/assets/img/hydrogen-molecular-ion/Prolate_spheroidal_coordinates_surf.png)
+![Surfaces of constant xi (red prolate spheroid), eta (blue half hyperboloid), and phi (yellow half-plane)](/assets/img/hydrogen-molecular-ion/Prolate_spheroidal_coordinates_surf.png)
 
 We will not do any advanced mathematics with spheroidal coordinates. The reason spheroidal coordinates were introduced is to demonstrate how the coordinate system morphs from the united-atom limit to the separated-atoms limit. 
 
 As $D \to 0$, $\frac{1}{2}D \xi = \frac{1}{2} \left ( r_A + r_B \right )$ approaches $r$ of spherical coordinates. Therefore, the prolate spheroid formed by fixing $\xi$ is now a sphere, formed by fixing $r$. Similarly, as $D \to 0$, the hyperboloid formed by fixing $\eta$ is now a cone, formed by fixing $\theta$.
 
-![Spherical coordinates surfaces](/assets/img/hydrogen-molecular-ion/spherical_coordinate_surf.png)
+![Surfaces of constant r (red sphere), theta (blue cone), and phi (yellow half-plane)](/assets/img/hydrogen-molecular-ion/spherical_coordinate_surf.png)
 
-For spherical coordinates, we have spherical harmonics. For prolate spheroidal coordinates, we have the prolate spheroidal harmonics. Whereas the wavefunction of the united-atom limit are based on spherical harmonics, the wavefunction of $D > 0$ are based on prolate spheroidal harmonics. As $D \to 0$, prolate spheroidal harmonics converge to spherical harmonics. 
+For spherical coordinates, we have spherical harmonics. For prolate spheroidal coordinates, we have the prolate spheroidal harmonics. Whereas the wavefunctions of the united-atom limit are based on spherical harmonics, the wavefunctions for $D > 0$ are based on prolate spheroidal harmonics. As $D \to 0$, prolate spheroidal harmonics converge to spherical harmonics. 
 
 Unlike spherical harmonics, prolate spheroidal harmonics are difficult to solve. This is why the actual process of obtaining MOs for the HMI is not covered in the aforementioned textbook.
 
@@ -85,17 +87,17 @@ Unlike spherical harmonics, prolate spheroidal harmonics are difficult to solve.
 
 Coming back to the MOs themselves, below is a graphical representation of how MOs morph from the united-atom limit to the separated-atoms limit[^2] (Note: orbitals not to scale).
 
-![Various limits](/assets/img/hydrogen-molecular-ion/orbital-at-limits.png)
+![Eight MOs of the HMI in the middle column, from 1 sigma g at the bottom to 3 sigma u* at the top, between their united-atom AOs (left) and separated-atoms AOs (right)](/assets/img/hydrogen-molecular-ion/orbital-at-limits.png)
 
-There are two things to note. First, notice how similar the MOs of the united-atom limit is to the actual MOs (with $D = 2.0$). Second, the MOs of the separated-atom limit is the exact same as the combination of AOs used for obtaining LCAO-MOs.
+There are two things to note. First, notice how similar the MOs of the united-atom limit are to the actual MOs (with $D = 2.0$). Second, the MOs of the separated-atoms limit are the same combinations of AOs as those used for obtaining LCAO-MOs[^3].
 
 # Now Thinking with Graphs
 
-When the internuclear distance changes and the wavefunction of the HMI morphs accordingly, their energies also change. Let us investigate the electronic energy - total energy except repulsion between the two nuclei.
+When the internuclear distance changes and the wavefunction of the HMI morphs accordingly, their energies also change. Let us investigate the electronic energy - total energy except repulsion between the two nuclei. The dashed lines are not calculated; they are extrapolated to the known energies at $D = 0$.
 
-![Electronic energy](/assets/img/hydrogen-molecular-ion/electronic_energy_graph.png)
+![Electronic energy of eight MOs against the internuclear distance D, from 0 to 10 Bohr radii](/assets/img/hydrogen-molecular-ion/electronic_energy_graph.png)
 
-The graph kind of is a mess, but there are three points to be made:
+The graph is kind of a mess, but there are three points to be made:
 
 A. At the united-atom limit $(D=0)$, the electronic energy converges to that of hydrogen-like AOs with $Z=2$: $E_{el} = -Z^2 / \left ( 2 n^2 \right ) = -2/n^2$.
 
@@ -103,26 +105,39 @@ B. At the separated-atoms limit, the electronic energy converges to the average 
 
 $$E_{el} = \frac{ -\frac{1}{2} + -\frac{1}{2}}{2}  = -\frac{1}{2} $$
 
-and the remaining states converge to
+and the remaining states shown converge to
 
 $$E_{el} = \frac{ -\frac{1}{8} + -\frac{1}{8}}{2}  = -\frac{1}{8} $$
+
+The graph ends at $D = 10$, where the curves are still below these values by roughly $\frac{1}{D} = 0.1$. This is the attraction between the electron and the farther proton.
 
 In hindsight, these two points could have been predicted from our initial observations about the MOs.
 
 C. The order of the MOs is quite unpredictable. This is also the case for multielectron homonuclear diatomic MOs.
 
-![MO correlation](/assets/img/hydrogen-molecular-ion/mo_correlation.png)
+![Correlation diagram for homonuclear diatomic MOs, from united-atom AOs (left) to separated-atoms AOs (right). It does not hold for the HMI](/assets/img/hydrogen-molecular-ion/mo_correlation.png)
 
 Here is the total energy graph for good measure.
 
-![Total energy](/assets/img/hydrogen-molecular-ion/total_energy_graph.png)
+![Total energy of eight MOs against D. Only 1 sigma g has a deep minimum, about -0.6 Hartrees at D = 2](/assets/img/hydrogen-molecular-ion/total_energy_graph.png)
 
 # Conclusion
 
-The MOs for the HMI can be thought of as extensions of the AOs of hydrogen-like atoms.
+The MOs for the HMI can be thought of as extensions of the AOs of hydrogen-like atoms. When the two protons are brought together, each MO becomes an AO of $^{2}\text{He}^{+}$ (the united-atom limit). When they are pulled apart, it becomes a sum or difference of hydrogen AOs on the two protons (the separated-atoms limit). The familiar MOs at $D = 2.0 \; a_0$ are in between.
+
+<details markdown="1">
+<summary>Image credits</summary>
+
+- Prolate spheroidal coordinates (diagram): Grivet, J.-P. *J. Chem. Educ.* **2002**, *79*, 127. [https://doi.org/10.1021/ed079p127](https://doi.org/10.1021/ed079p127)
+- Prolate spheroidal and spherical coordinate surfaces: WillowW, Wikimedia Commons ([1](https://commons.wikimedia.org/wiki/File:Prolate_spheroidal_coordinates.png), [2](https://commons.wikimedia.org/wiki/File:Spherical_coordinate_surfaces.png)), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0)
+- Correlation diagram: Levine, I. N. *Quantum Chemistry*, 7th ed.; Pearson, 2014; p. 370, Figure 13.16
+
+</details>
 
 # Footnotes
 
 [^1]: This assumes the Born-Oppenheimer approximation.
 
-[^2]: The order in which the orbitals are presented are determined by energy, in descending order. This is different from the typical LCAO-MO example with second-period homonuclear diatomic molecules.
+[^2]: The order in which the orbitals are presented is determined by energy, in descending order. This is different from the typical LCAO-MO example with second-period homonuclear diatomic molecules.
+
+[^3]: This is a simplification for the orbitals drawn with $2s$ and $2p_z$. These two AOs of hydrogen have the same energy, so the exact MOs approach mixtures of the two. See Levine, *Quantum Chemistry*, 7th ed., p. 366.

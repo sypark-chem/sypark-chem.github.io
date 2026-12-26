@@ -249,3 +249,10 @@ sup {
         display: block;
     }
 }
+
+// Center images that stand alone in a paragraph (not the small inline icons)
+.post-content p > img:only-child {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
