@@ -17,15 +17,15 @@ published: true
 # 예시: 탄소 $1s^22s^22p^2$
 $1s^22s^22p^2$ 탄소에는 총 6개의 전자가 있으며, 이는 여태까지 보았던 예시보다 훨씬 많습니다. 아래는 $1s^22s^22p^2$의 microstate의 예시입니다.
 
-![탄소 1s2 2s2 2p2의 일부 microstate](/assets/img/atomic-term-symbols/microstates_1.png)
+![탄소 1s2 2s2 2p2의 일부 microstate](/assets/img/atomic-term-symbols/microstates_1.svg)
 
 $1s$와 $2s$ 오비탈에 있는 4개의 전자는 모든 microstate에서 동일합니다. 또한 이 4개의 전자는 $M_L = m_{l1} + m_{l2} + \cdots = 0$이고 서로 스핀이 상쇄되기 때문에 $M_S = m_{s1} + m_{s2} + \cdots = 0$입니다. 
 
-![채워진 1s와 2s 부껍질의 m_l과 m_s가 상쇄되는 모습](/assets/img/atomic-term-symbols/microstates_cancel_1.png)
+![채워진 1s와 2s 부껍질의 m_l과 m_s가 상쇄되는 모습](/assets/img/atomic-term-symbols/microstates_cancel_1.svg)
 
 이러한 특성은 완전히 채워진 부껍질 모두에 해당하며, 아래는 $3d$ 부껍질의 예시입니다.
 
-![채워진 3d 부껍질의 m_l과 m_s가 상쇄되어 M_L = 0, M_S = 0이 되는 모습](/assets/img/atomic-term-symbols/microstates_cancel_2.png)
+![채워진 3d 부껍질의 m_l과 m_s가 상쇄되어 M_L = 0, M_S = 0이 되는 모습](/assets/img/atomic-term-symbols/microstates_cancel_2.svg)
 
 따라서,
 
@@ -33,7 +33,7 @@ $1s$와 $2s$ 오비탈에 있는 4개의 전자는 모든 microstate에서 동�
 
 $2p$ 부껍질에 있는 나머지 2개의 전자는 파울리 배타 원리에 부합하도록 6개의 spin orbital(스핀 궤도) 중 아무거나에 들어갈 수 있습니다.
 
-![2p2의 microstate 15개](/assets/img/atomic-term-symbols/microstates_all.png)
+![2p2의 microstate 15개](/assets/img/atomic-term-symbols/microstates_all.svg)
 
 총 15개의 microstate가 있습니다. 수학적으로는 2개의 동등한 전자(equivalent electron)를 6개의 스핀 오비탈에 넣는 것은 6개의 스핀 오비탈 중 2개를 선택(중복하지 않고, 순서 상관없이)하는 것과 같습니다. 이를 일반화하여 $N$개의 동등한 전자를 $G$개의 스핀 오비탈에 배치하는 것의 microstate의 개수는 다음과 같습니다.
 
@@ -41,12 +41,12 @@ $$\frac{G!}{N!(G-N)!}$$
 
 파트 2에서 보셨듯이 microstate의 개수는 실제 에너지 상태의 개수와 같습니다. 이런 microstate를 파트 2의 접근 방법 2처럼 $M_L$와 $M_S$에 따라 표로 분류합니다. 각 term symbol에 대하여 해당하는 $M_L$과 $M_S$인 microstate를 각각 하나씩 지웁니다. 이 과정을 반복하여 microstate가 더 이상 남아있지 않을 때까지(즉, 에너지 상태가 더 이상 남아있지 않을 때까지) term symbol을 찾으면 됩니다.
 
-![M_L과 M_S에 따라 정리한 2p2의 microstate 15개](/assets/img/atomic-term-symbols/table_1.png)
+![M_L과 M_S에 따라 정리한 2p2의 microstate 15개](/assets/img/atomic-term-symbols/table_1.svg)
 
 Term symbol을 추출하기 전에 이 표 자체에 대해 주목해봅시다. 이 표는 가로 및 세로로 대칭임을 알 수 있습니다. $M_L$과 $M_S$인 항목과 
 $-M_L$과 $M_S$인 항목, $M_L$과 $-M_S$인 항목, 마지막으로 $-M_L$과 $-M_S$인 항목은 단순히 각 전자의 $m_l$과 $m_s$의 부호가 다를 뿐입니다. 
 
-![Microstate 표의 대칭성과 강조된 1/4 부분](/assets/img/atomic-term-symbols/table_symmetry.png)
+![Microstate 표의 대칭성과 강조된 1/4 부분](/assets/img/atomic-term-symbols/table_symmetry.svg)
 
 그리하여
 
@@ -58,21 +58,21 @@ $-M_L$과 $M_S$인 항목, $M_L$과 $-M_S$인 항목, 마지막으로 $-M_L$과 
 
 참고로 전자 배치를 먼저 그린 후 microstate 표를 만들지 말고 microstate 표를 만들면서 시작하면 시간을 많이 절약할 수 있습니다.
 
-![3P에 해당하는 microstate 9개](/assets/img/atomic-term-symbols/table_2.png)
+![3P에 해당하는 microstate 9개](/assets/img/atomic-term-symbols/table_2.svg)
 
 이 표에서 $M_S$의 최댓값이 +1이라서 $S = 1$이며 동시에 가능한 $M_L$의 최댓값이 +1이라서 $L = 1$이므로 첫 번째 term symbol은 $^3P$입니다. 이후 $^3P$에 해당하는 $M_L$과 $M_S$에 해당하는 항목 한 개씩을 지웁니다.
 
-![3P를 지운 후 1D에 해당하는 microstate 5개](/assets/img/atomic-term-symbols/table_4.png)
+![3P를 지운 후 1D에 해당하는 microstate 5개](/assets/img/atomic-term-symbols/table_4.svg)
 
 이번에 $M_S = 0$이라서 $S = 0$이며 $M_L$의 최댓값이 +2이라서 $L = 2$이므로 두 번째 term symbol은 $^1D$입니다.
 
-![1S에 해당하는 마지막 microstate](/assets/img/atomic-term-symbols/table_6.png)
+![1S에 해당하는 마지막 microstate](/assets/img/atomic-term-symbols/table_6.svg)
 
 마지막으로 $M_S = 0$이고 $M_L = 0$이라서 $S = 0$, $L = 0$이므로 남은 term symbol은 $^1S$입니다.
 
 Term symbol은 이렇게 구하였습니다:
 
-![에너지 상태가 9개인 3P, 5개인 1D, 1개인 1S](/assets/img/atomic-term-symbols/term_symbols_1.png)
+![에너지 상태가 9개인 3P, 5개인 1D, 1개인 1S](/assets/img/atomic-term-symbols/term_symbols_1.svg)
 
 아직 $J$의 값이 결정되지 않았으므로 term symbol을 확정 짓지 못하였습니다. 다시금 되돌아보면 $J$는 $\left\|L - S\right\|,\,\cdots,\,L + S$의 값을 가집니다.
 
@@ -84,7 +84,7 @@ $^1S$ ($L = 0$, $S = 0$)의 경우 $J_{\text{min}} = 0$이고 $J_{\text{max}} = 
 
 그리하여 $1s^22s^22p^2$의 term symbol은, 혹은 모든 $np^2$ 전자배치의 term symbol은 다음과 같습니다.
 
-![에너지 상태가 각각 1, 3, 5, 5, 1개인 3P0, 3P1, 3P2, 1D2, 1S0](/assets/img/atomic-term-symbols/term_symbols_2.png)
+![에너지 상태가 각각 1, 3, 5, 5, 1개인 3P0, 3P1, 3P2, 1D2, 1S0](/assets/img/atomic-term-symbols/term_symbols_2.svg)
 
 # 가능한 Term symbol의 표
 
@@ -111,7 +111,7 @@ $^1S$ ($L = 0$, $S = 0$)의 경우 $J_{\text{min}} = 0$이고 $J_{\text{max}} = 
 
 무엇보다 중요한 마지막 포인트는 빈 전자 구멍인 양공과 관련된 팁입니다. 양공이 몇 개 있는 전자 배치와 같은 개수의 전자가 같은 부껍질에 있는 전자 배치는 같은 term symbol을 가집니다. 다른 말로는 빈 부껍질에 전자 $n$개를 넣는 것과 완전히 채워진 부껍질에서 전자 $n$개를 빼는 것이 각운동량의 관점에서는 같다는 것을 의미합니다. 즉, 양공은 전자와 비슷하게 전체 각운동량에 기여합니다.
 
-![2p의 전자 2개와 양공 2개는 같은 term symbol을 가짐](/assets/img/atomic-term-symbols/holes.png)
+![2p의 전자 2개와 양공 2개는 같은 term symbol을 가짐](/assets/img/atomic-term-symbols/holes.svg)
 
 따라서 양공을 전자로 바꾸어 $L$과 $S$를 구해도 아무런 문제가 없으며 때로 이 방법이 더 쉬울 수 있습니다.
 
@@ -270,41 +270,41 @@ $^5D$, $^5P$, $^5S$, $^3F$ (two), $^3D$ (three), $^3P$ (five), $^3S$, $^1G$, $^1
 
 예를 들어 바닥 상태 전자 배치인 $1s^22s^22p^2$ 탄소의 term symbol은 $^1S_0$, $^3P_2$, $^3P_1$, $^3P_0$, $^1D_2$입니다. 이중 $S$가 가장 큰 term symbol은 $^3P_2$, $^3P_1$, $^3P_0$입니다. 
 
-![S가 가장 큰 3P0, 3P1, 3P2](/assets/img/atomic-term-symbols/term_symbols_C_1.png)
+![S가 가장 큰 3P0, 3P1, 3P2](/assets/img/atomic-term-symbols/term_symbols_C_1.svg)
 
 이 세 term symbol 모두 $L$이 같습니다.
 
-![L이 같은 3P0, 3P1, 3P2](/assets/img/atomic-term-symbols/term_symbols_C_2.png)
+![L이 같은 3P0, 3P1, 3P2](/assets/img/atomic-term-symbols/term_symbols_C_2.svg)
 
 따라서 세 번째 규칙으로 넘어가 $J$로 바닥 상태 term symbol을 판단해야 합니다. $2p$ 부껍질이 반보다 더 적게 채워져 있기 때문에 $J$가 가장 작은 term symbol을 골라야 합니다.
 
-![부껍질이 반보다 적게 채워져 J가 가장 작은 3P0를 선택](/assets/img/atomic-term-symbols/term_symbols_C_3.png)
+![부껍질이 반보다 적게 채워져 J가 가장 작은 3P0를 선택](/assets/img/atomic-term-symbols/term_symbols_C_3.svg)
 
 따라서 $^3P_0$가 탄소의 바닥 상태 term symbol입니다.
 
-![탄소의 바닥 상태 term symbol인 3P0](/assets/img/atomic-term-symbols/term_symbols_C_4.png)
+![탄소의 바닥 상태 term symbol인 3P0](/assets/img/atomic-term-symbols/term_symbols_C_4.svg)
 
 이를 파트 2에서 보았던 에너지 도표에 나타낼 수 있습니다.
 
-![3P0의 에너지가 가장 낮은 탄소 term symbol의 에너지 도표](/assets/img/atomic-term-symbols/energy_diagram_2.png)
+![3P0의 에너지가 가장 낮은 탄소 term symbol의 에너지 도표](/assets/img/atomic-term-symbols/energy_diagram_2.svg)
 
 바닥 상태 term symbol을 알고 싶을 때 처음부터 *모든* term symbol을 구할 필요가 없습니다. 바닥 상태 term symbol과 관련이 있는 microstate를 통해 바닥 상태 term symbol을 찾는 간단한 방법이 존재합니다. 우선 $M_S$가 가장 큰 microstate를 구해야 하며, 이는 일반화학의 훈트 규칙으로 "바닥 상태"를 구하는 것과 동일하고 양자역학적으로는 훈트 규칙에서 했던 것처럼 가장 큰 $S$를 가진 term symbol을 구하는 것과 동등합니다.
 
-![M_S = +1이므로 S = 1인 microstate 세 개](/assets/img/atomic-term-symbols/microstates_C_1.png)
+![M_S = +1이므로 S = 1인 microstate 세 개](/assets/img/atomic-term-symbols/microstates_C_1.svg)
 
 이 microstate 중 $L$을 최대화하기 위해 $M_L$이 가장 큰 microstate를 선택합니다.
 
-![M_L = +1로 가장 크므로 L = 1인 microstate](/assets/img/atomic-term-symbols/microstates_C_2.png)
+![M_L = +1로 가장 크므로 L = 1인 microstate](/assets/img/atomic-term-symbols/microstates_C_2.svg)
 
 $S = 1$이고 $L = 1$이므로 $J$를 생략한 term symbol은 $^3P$입니다. $J$를 계산하고 적합한 $J$를 훈트 규칙에 의하여 선택하면 같은 바닥 상태 term symbol인 $^3P_0$에 도달하게 됩니다.
 
-![S = 1과 L = 1로 3P를, 가장 작은 J로 3P0를 구하는 과정](/assets/img/atomic-term-symbols/microstates_C_3.png)
+![S = 1과 L = 1로 3P를, 가장 작은 J로 3P0를 구하는 과정](/assets/img/atomic-term-symbols/microstates_C_3.svg)
 
 더 복잡한 예시는 바닥 상태 전자 배치가 $\left[\text{Ar}\right]3d^54s^2$인 망가니즈입니다. Microstate의 총 개수는 252이며 term symbol은 총 16개가 있습니다. 따라서 모든 term symbol을 먼저 구하는 것은 오래 걸리고 틀리기도 쉽습니다. 위의 방법을 활용하면 몇 단계만으로 바닥 상태 term symbol을 구할 수 있습니다.
 
 우선 $M_S$이 가장 큰 microstate를 구합니다.
 
-![3d에 같은 방향의 스핀 5개가 있어 S = 5/2, L = 0인 망가니즈](/assets/img/atomic-term-symbols/microstate_Mn.png)
+![3d에 같은 방향의 스핀 5개가 있어 S = 5/2, L = 0인 망가니즈](/assets/img/atomic-term-symbols/microstate_Mn.svg)
 
 공교롭게도 하나의 microstate만 남았으며, $M_L = 0$입니다. 따라서 $L=0$이며 $J$를 생략한 term symbol은 $^6S$입니다. 
 

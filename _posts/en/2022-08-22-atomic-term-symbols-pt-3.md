@@ -17,15 +17,15 @@ In [Part 1](/physical-chemistry/atomic-term-symbols-pt-1/) and [Part 2](/physica
 # Example: Carbon $1s^22s^22p^2$
 $1s^22s^22p^2$ carbon consists of 6 electrons, which is a lot compared to our previous examples. The following are some of the microstates of $1s^22s^22p^2$.
 
-![Some microstates of carbon 1s2 2s2 2p2](/assets/img/atomic-term-symbols/microstates_1.png)
+![Some microstates of carbon 1s2 2s2 2p2](/assets/img/atomic-term-symbols/microstates_1.svg)
 
 For all microstates, the four electrons of $1s$ and $2s$ subshells are the same. In addition, for these four electrons, the $M_L = m_{l1} + m_{l2} + \cdots = 0$ and $M_S = m_{s1} + m_{s2} + \cdots = 0$ as they cancel each other out.
 
-![m_l and m_s of the filled 1s and 2s subshells cancel out](/assets/img/atomic-term-symbols/microstates_cancel_1.png)
+![m_l and m_s of the filled 1s and 2s subshells cancel out](/assets/img/atomic-term-symbols/microstates_cancel_1.svg)
 
 This is true for any filled subshells, like the $3d$ subshell below.
 
-![m_l and m_s of a filled 3d subshell cancel out, giving M_L = 0 and M_S = 0](/assets/img/atomic-term-symbols/microstates_cancel_2.png)
+![m_l and m_s of a filled 3d subshell cancel out, giving M_L = 0 and M_S = 0](/assets/img/atomic-term-symbols/microstates_cancel_2.svg)
 
 Therefore,
 
@@ -33,7 +33,7 @@ Therefore,
 
 As for the remaining two electrons of the $2p$ subshell, they can occupy any of the six spin orbitals in a way that obeys the Pauli exclusion principle, as shown below.
 
-![All 15 microstates of 2p2](/assets/img/atomic-term-symbols/microstates_all.png)
+![All 15 microstates of 2p2](/assets/img/atomic-term-symbols/microstates_all.svg)
 
 This results in 15 microstates. Mathematically speaking, assigning 2 equivalent electrons to 6 spin orbitals is the same as choosing 2 spin orbitals (without repetition or order) out of a total of 6. In general, $N$ equivalent electrons and $G$ spin orbitals results in the following number of microstates.
 
@@ -41,11 +41,11 @@ $$\frac{G!}{N!(G-N)!}$$
 
 The number of microstates is equal to the number of actual states, as shown in part 2. Similar to approach 2 of part 2, we organize these microstates into a table, according to their $M_L$ and $M_S$. For each term symbol, we cancel one microstate from each of the possible $M_L$ and $M_S$ for that term symbol. We finish when there are no microstates remaining (thus no states remaining as well).
 
-![The 15 microstates of 2p2 arranged by M_L and M_S](/assets/img/atomic-term-symbols/table_1.png)
+![The 15 microstates of 2p2 arranged by M_L and M_S](/assets/img/atomic-term-symbols/table_1.svg)
 
 Before we deal with term symbols, notice how this table is symmetric vertically and horizontally. The entries of $M_L$ and $M_S$, of $-M_L$ and $M_S$, of $M_L$ and $-M_S$, and finally of $-M_L$ and $-M_S$ only differ in the sign of $m_l$ and $m_s$ of each electron. 
 
-![Symmetry of the microstate table, with one quadrant highlighted](/assets/img/atomic-term-symbols/table_symmetry.png)
+![Symmetry of the microstate table, with one quadrant highlighted](/assets/img/atomic-term-symbols/table_symmetry.svg)
 
 Therefore,
 
@@ -57,21 +57,21 @@ Therefore,
 
 Note that the process of drawing electron configurations and then filling in the table of microstates is somewhat redundant; save time by just starting with the table of microstates.
 
-![The nine microstates assigned to 3P](/assets/img/atomic-term-symbols/table_2.png)
+![The nine microstates assigned to 3P](/assets/img/atomic-term-symbols/table_2.svg)
 
 The first term symbol that arises from this table is $^3P$, as the largest value of $M_S = +1$ (which implies $S = 1$) and simultaneously, the largest possible value of $M_L = +1$ (which implies $L = 1$). We cross out one entry from each $M_L$ and $M_S$ possible for $^3P$.
 
-![The five microstates assigned to 1D, after crossing out 3P](/assets/img/atomic-term-symbols/table_4.png)
+![The five microstates assigned to 1D, after crossing out 3P](/assets/img/atomic-term-symbols/table_4.svg)
 
 The next term symbol is $^1D$, as $M_S = 0$ (which implies $S = 0$) and the largest value of $M_L = +2$ (which implies $L = 2$).
 
-![The last microstate, assigned to 1S](/assets/img/atomic-term-symbols/table_6.png)
+![The last microstate, assigned to 1S](/assets/img/atomic-term-symbols/table_6.svg)
 
 The last term symbol is $^1S$, where $M_S = 0$ and $M_L = 0$ thus $S = 0$ and $L = 0$.
 
 These are the term symbols:
 
-![3P with 9 states, 1D with 5 states, 1S with 1 state](/assets/img/atomic-term-symbols/term_symbols_1.png)
+![3P with 9 states, 1D with 5 states, 1S with 1 state](/assets/img/atomic-term-symbols/term_symbols_1.svg)
 
 We have yet to fully specify these term symbols, notably the value of $J$. Recall how $J$ can have the values $\left\|L - S\right\|,\,\cdots,\,L + S$.
 
@@ -83,7 +83,7 @@ For $^1S$ ($L = 0$ and $S = 0$), $J_{\text{min}} = 0$ and $J_{\text{max}} = 0$. 
 
 Therefore, the term symbols for $1s^22s^22p^2$ carbon, or $np^2$ in general, are as follows.
 
-![3P0, 3P1, 3P2, 1D2, and 1S0 with 1, 3, 5, 5, and 1 states](/assets/img/atomic-term-symbols/term_symbols_2.png)
+![3P0, 3P1, 3P2, 1D2, and 1S0 with 1, 3, 5, 5, and 1 states](/assets/img/atomic-term-symbols/term_symbols_2.svg)
 
 # Table of Possible Term Symbols
 
@@ -110,7 +110,7 @@ Second, electron configurations consisting of only filled subshells are always $
 
 The last and most important point is about electron holes, which are the absence of electrons. Electron configurations with some electron holes (lack of electrons) have the same term symbols as those with the same number of electrons in the same subshell. In other words, adding $n$ electrons to an empty subshell is the same (with respect to angular momentum) as removing $n$ electrons from a full subshell. Holes act like electrons; they contribute to the overall angular momenta in the same way.
 
-![Two electrons in 2p give the same term symbols as two holes in 2p](/assets/img/atomic-term-symbols/holes.png)
+![Two electrons in 2p give the same term symbols as two holes in 2p](/assets/img/atomic-term-symbols/holes.svg)
 
 Therefore, not only is it acceptable to replace electron holes with electrons to calculate $L$ and $S$, it is often easier to do so.
 
@@ -269,41 +269,41 @@ Three empirical rules by spectroscopist Friedrich Hund allow us to obtain the gr
 
 As an example, the term symbols of ground configuration $1s^22s^22p^2$ carbon are $^1S_0$, $^3P_2$, $^3P_1$, $^3P_0$, and $^1D_2$. The term symbols with the largest $S$ are $^3P_2$, $^3P_1$, and $^3P_0$. 
 
-![3P0, 3P1, and 3P2 have the largest S](/assets/img/atomic-term-symbols/term_symbols_C_1.png)
+![3P0, 3P1, and 3P2 have the largest S](/assets/img/atomic-term-symbols/term_symbols_C_1.svg)
 
 Among those term symbols, all three have the same $L$.
 
-![3P0, 3P1, and 3P2 have the same L](/assets/img/atomic-term-symbols/term_symbols_C_2.png)
+![3P0, 3P1, and 3P2 have the same L](/assets/img/atomic-term-symbols/term_symbols_C_2.svg)
 
 Therefore, we move on to the third rule and use $J$ to determine the ground state term symbol. Because the $2p$ subshell is less than half-filled, we choose the term symbol with the smallest value of $J$. 
 
-![3P0 has the smallest J, as the subshell is less than half-filled](/assets/img/atomic-term-symbols/term_symbols_C_3.png)
+![3P0 has the smallest J, as the subshell is less than half-filled](/assets/img/atomic-term-symbols/term_symbols_C_3.svg)
 
 As a result, $^3P_0$ is the ground state term symbol for carbon.
 
-![3P0 is the ground state term symbol of carbon](/assets/img/atomic-term-symbols/term_symbols_C_4.png)
+![3P0 is the ground state term symbol of carbon](/assets/img/atomic-term-symbols/term_symbols_C_4.svg)
 
 These term symbols can be shown with an energy diagram similar to that at the end of Part 2.
 
-![Energy diagram of the carbon term symbols, with 3P0 lowest](/assets/img/atomic-term-symbols/energy_diagram_2.png)
+![Energy diagram of the carbon term symbols, with 3P0 lowest](/assets/img/atomic-term-symbols/energy_diagram_2.svg)
 
 When obtaining the ground state term symbol, it is not necessary to obtain *all* term symbols. There is an easier way that involves finding the microstate that is related to the ground state term symbol. We first start with the microstates with the largest value of $M_S$, in order to maximize $S$. This is the general chemistry version of Hund's Rules, and is deeply related to the quantum mechanical, spectroscopic version of Hund's Rules as well.
 
-![The three microstates with M_S = +1, giving S = 1](/assets/img/atomic-term-symbols/microstates_C_1.png)
+![The three microstates with M_S = +1, giving S = 1](/assets/img/atomic-term-symbols/microstates_C_1.svg)
 
 Of those microstates, we choose the microstate with the largest value of $M_L$, in order to maximize $L$.
 
-![The microstate with the largest M_L = +1, giving L = 1](/assets/img/atomic-term-symbols/microstates_C_2.png)
+![The microstate with the largest M_L = +1, giving L = 1](/assets/img/atomic-term-symbols/microstates_C_2.svg)
 
 As $S = 1$ and $L = 1$, the term symbol without $J$ is $^3P$. Calculating the remaining $J$ and choosing the right value according to Hund's Rules leaves us with the same ground state term symbol: $^3P_0$.
 
-![S = 1 and L = 1 give 3P, and the smallest J gives 3P0](/assets/img/atomic-term-symbols/microstates_C_3.png)
+![S = 1 and L = 1 give 3P, and the smallest J gives 3P0](/assets/img/atomic-term-symbols/microstates_C_3.svg)
 
 A more complicated example would be manganese, with a ground state electron configuration of $\left[\text{Ar}\right]3d^54s^2$. In total, there are 252 microstates for this configuration, which results in 16 term symbols. Finding all of them first would be slow and error-prone. With the method above, the ground state term symbol takes only a few steps.
 
 We start with the microstate with the largest value of $M_S$.
 
-![Five parallel spins in 3d for manganese, giving S = 5/2 and L = 0](/assets/img/atomic-term-symbols/microstate_Mn.png)
+![Five parallel spins in 3d for manganese, giving S = 5/2 and L = 0](/assets/img/atomic-term-symbols/microstate_Mn.svg)
 
 Incidentally, there is only one microstate left, which leaves us with $M_L = 0$. Therefore, $L=0$ and the term symbol (without $J$) is $^6S$. 
 

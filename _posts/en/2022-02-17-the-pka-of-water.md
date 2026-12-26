@@ -60,7 +60,7 @@ The activity of water is taken as unity (as $1$), and even though this '$1$' is 
 
 Although we have established that the $\text{p}K_{\text{a}}$ of water is indeed $14.0$, we must take care when using this result. Below is an easy example.
 
-![Acetylene (pKa 25) and the amide ion in equilibrium with the acetylide ion and ammonia (pKa 38), in water](/assets/img/the-pka-of-water/acid_base_example.png)
+![Acetylene (pKa 25) and the amide ion in equilibrium with the acetylide ion and ammonia (pKa 38), in water](/assets/img/the-pka-of-water/acid_base_example.svg)
 
 Because acetylene has a smaller $\text{p}K_{\text{a}}$ than ammonia, it is the stronger acid. 
 
@@ -68,15 +68,15 @@ More specifically, acetylene is a stronger acid than ammonia *in water*, as the 
 
 Here's another example.
 
-![Acetylacetone (pKa 9.0) and hydroxide in equilibrium with its enolate and water (pKa 14.0), in water](/assets/img/the-pka-of-water/water.png)
+![Acetylacetone (pKa 9.0) and hydroxide in equilibrium with its enolate and water (pKa 14.0), in water](/assets/img/the-pka-of-water/water.svg)
 
 In this case, acetylacetone (the 1,3-diketone on the far left) is a stronger acid than water as **both solvent and acid**. If we wanted to compare the acid strength of acetylacetone and water both as an **acid/solute**, we must use a solvent other than water. 
 
-![Structure of dimethyl sulfoxide (DMSO)](/assets/img/the-pka-of-water/dimethyl_sulfoxide.png)
+![Structure of dimethyl sulfoxide (DMSO)](/assets/img/the-pka-of-water/dimethyl_sulfoxide.svg)
 
 When dissolved in dimethyl sulfoxide (DMSO), acetylacetone and water each have a new $\text{p}K_{\text{a}}$. In practice, this is still referred to as $\text{p}K_{\text{a}}$. However, to reduce confusion, we will denote this new $\text{p}K_{\text{a}}$ as $\text{p}K_{\text{a}}^{\ast}$. 
 
-![The same equilibrium in DMSO, with a pKa* of 13.3 for acetylacetone and 32 for water](/assets/img/the-pka-of-water/DMSO.png)
+![The same equilibrium in DMSO, with a pKa* of 13.3 for acetylacetone and 32 for water](/assets/img/the-pka-of-water/DMSO.svg)
 
 From the $ \text{p} K_{\text{a}}^{\ast} $ of acetylacetone and water, we can conclude that acetylacetone is a stronger acid than water *as acid/solute* (in DMSO).
 
@@ -84,7 +84,7 @@ From the $ \text{p} K_{\text{a}}^{\ast} $ of acetylacetone and water, we can con
 
 One caveat of the method above, using different solvents, is that the order of acid strength may change from solvent to solvent.
 
-![Acetic acid and ammonia in equilibrium with acetate and ammonium. Products are favored in water (Keq = 10^4.4) and reactants in DMSO (Keq = 10^-2.1)](/assets/img/the-pka-of-water/different_solvents.png)
+![Acetic acid and ammonia in equilibrium with acetate and ammonium. Products are favored in water (Keq = 10^4.4) and reactants in DMSO (Keq = 10^-2.1)](/assets/img/the-pka-of-water/different_solvents.svg)
 
 For example, in water, acetic acid is a stronger acid than the ammonium ion (top equilibrium). However, in DMSO, the order is reversed and the ammonium ion is a stronger acid than acetic acid (bottom equilibrium).
 

@@ -26,7 +26,7 @@ published: true
 
 일반화학에서는 전자 배치라고 불리는 서로 다른 표기가 있습니다. 아래는 탄소의 바닥 상태 전자 배치를 두 가지 방법으로 나타낸 것입니다.
 
-![탄소의 전자 배치를 나타내는 두 가지 방법: (1) 1s2 2s2 2p2, (2) 화살표 도식](/assets/img/atomic-term-symbols/e_config.png)
+![탄소의 전자 배치를 나타내는 두 가지 방법: (1) 1s2 2s2 2p2, (2) 화살표 도식](/assets/img/atomic-term-symbols/e_config.svg)
 
 일반적으로 (1) 또는 (2)가 에너지 준위 또는 에너지 상태를 나타낸다고 알려져 있으나 이는 옳지 않습니다.
 
@@ -93,23 +93,23 @@ Term symbol을 직접적으로 구하는 첫 번째 예시로 $1s^1 2s^1$ 전자
 
 파동함수가 특별히 전자의 파동함수라면 두 전자의 표지를 서로 바꾸었을 때 전체 파동함수의 부호가 반대로 변해야 하며, 이를 antisymmetric(반대칭)이라고 합니다. 이를 토대로 전자 배치(microstate(미시상태)[^3]라고 불립니다)로부터 파생되는 파동함수를 만들어봅시다.
 
-![1s1 2s1의 네 가지 microstate](/assets/img/atomic-term-symbols/microstates_helium_1.png)
+![1s1 2s1의 네 가지 microstate](/assets/img/atomic-term-symbols/microstates_helium_1.svg)
 
 두 전자의 스핀이 업 상태인 첫 번째 microstate에 대응될 법한 파동함수는 $1s(1)\alpha(1)\,2s(2)\alpha(2)$[^2]입니다(이는 전자 1이 $1s$에 스핀 업, 전자 2가 $2s$에 스핀 업 상태로 있다는 것을 의미합니다). 하지만 전자는 서로 구분할 수 없기 때문에 $2s(1)\alpha(1)\,1s(2)\alpha(2)$라는, 이번에는 전자 1이 $2s$에 있는 파동함수도 동등하게 타당한 파동함수입니다.
 
-![첫 번째 microstate의 두 파동함수를 결합하여 만든 antisymmetric 파동함수](/assets/img/atomic-term-symbols/microstates_helium_2.png)
+![첫 번째 microstate의 두 파동함수를 결합하여 만든 antisymmetric 파동함수](/assets/img/atomic-term-symbols/microstates_helium_2.svg)
 
-위에서 구한 두 파동함수 $1s(1)\alpha(1)\,2s(2)\alpha(2)$와 $2s(1)\alpha(1)\,1s(2)\alpha(2)$가 전자의 파동함수가 될 수 있을까요? 이 둘은 antisymmetric하지 않기 때문에 전자의 파동함수가 될 수 없습니다. 하지만 흥미롭게도 한 파동함수에서 전자의 표지를 서로 바꾸면 다른 파동함수가 되는 성질을 발견할 수 있습니다. 따라서 위 두 파동함수를 적절히 혼합하여 antisymmetric한 파동함수 $1s(1)\alpha(1)2s(2)\,\alpha(2)-2s(1)\alpha(1)\,1s(2)\alpha(2)$를 만들 수 있습니다. 참고로 Slater determinant를 사용하면 더욱더 쉽게 antisymmetric한 파동함수를 만들 수 있습니다.
+위에서 구한 두 파동함수 $1s(1)\alpha(1)\,2s(2)\alpha(2)$와 $2s(1)\alpha(1)\,1s(2)\alpha(2)$가 전자의 파동함수가 될 수 있을까요? 이 둘은 antisymmetric하지 않기 때문에 전자의 파동함수가 될 수 없습니다. 하지만 흥미롭게도 한 파동함수에서 전자의 표지를 서로 바꾸면 다른 파동함수가 되는 성질을 발견할 수 있습니다. 따라서 위 두 파동함수를 적절히 혼합하여 antisymmetric한 파동함수 $1s(1)\alpha(1)\,2s(2)\alpha(2)-2s(1)\alpha(1)\,1s(2)\alpha(2)$를 만들 수 있습니다. 참고로 Slater determinant를 사용하면 더욱더 쉽게 antisymmetric한 파동함수를 만들 수 있습니다.
 
-![첫 번째 microstate의 파동함수와 Slater determinant](/assets/img/atomic-term-symbols/microstates_helium_3.png)
+![첫 번째 microstate의 파동함수와 Slater determinant](/assets/img/atomic-term-symbols/microstates_helium_3.svg)
 
 두 번째 microstate는 두 전자의 스핀이 모두 다운 상태이며, 첫 번째 파동함수에서 스핀 업을 모두 다운으로 바꾸어 $1s(1)\beta(1)\,2s(2)\beta(2)-2s(1)\beta(1)\,1s(2)\beta(2)$라는 적합한 파동함수를 만들 수 있습니다.
 
-![두 번째 microstate의 파동함수와 Slater determinant](/assets/img/atomic-term-symbols/microstates_helium_4.png)
+![두 번째 microstate의 파동함수와 Slater determinant](/assets/img/atomic-term-symbols/microstates_helium_4.svg)
 
 세 번째와 네 번째 microstate는 조금 다릅니다. $1s$ 전자가 스핀 업이고 $2s$ 전자가 스핀 다운인 세 번째 microstate는 우선 $1s(1)\alpha(1)\,2s(2)\beta(2)$와 $2s(1)\beta(1)\,1s(2)\alpha(2)$라는 파동함수를 만들 수 있습니다.  $1s$ 전자가 스핀 다운이고 $2s$ 전자가 스핀 업인 네 번째 microstate는 $1s(1)\beta(1)\,2s(2)\alpha(2)$와 $2s(1)\alpha(1)\,1s(2)\beta(2)$라는 파동함수를 만들 수 있습니다.
 
-![세 번째와 네 번째 microstate 각각의 antisymmetric 파동함수](/assets/img/atomic-term-symbols/microstates_helium_5.png)
+![세 번째와 네 번째 microstate 각각의 antisymmetric 파동함수](/assets/img/atomic-term-symbols/microstates_helium_5.svg)
 
 따라서 세 번째 microstate의 antisymmetric한 파동함수가 $1s(1)\alpha(1)\,2s(2)\beta(2) - 2s(1)\beta(1)\,1s(2)\alpha(2)$이고 네 번째 microstate의 antisymmetric한 파동함수가 $1s(1)\beta(1)\,2s(2)\alpha(2)-2s(1)\alpha(1)\,1s(2)\beta(2)$라고 생각하실 수 있으나, 앞의 두 함수는 $\hat{S}^2$의 eigenfunction이 아니므로 적합한 파동함수가 아닙니다.
 
@@ -121,7 +121,7 @@ $$1s(1)\alpha(1)\,2s(2)\beta(2) - 2s(1)\beta(1)\,1s(2)\alpha(2) + 1s(1)\beta(1)\
 
 $$1s(1)\alpha(1)\,2s(2)\beta(2) - 2s(1)\beta(1)\,1s(2)\alpha(2) - 1s(1)\beta(1)\,2s(2)\alpha(2) + 2s(1)\alpha(1)\,1s(2)\beta(2)$$
 
-![두 파동함수의 합과 차로 만든 세 번째와 네 번째 에너지 상태](/assets/img/atomic-term-symbols/microstates_helium_6.png)
+![두 파동함수의 합과 차로 만든 세 번째와 네 번째 에너지 상태](/assets/img/atomic-term-symbols/microstates_helium_6.svg)
 
 새로운 두 antisymmetric 파동함수는 $\hat{L}^2$, $\hat{L}_z$, $\hat{S}^2$, $\hat{S}_z$의 eigenfunction이며, 근사적으로 $\hat{H}$의 eigenfunction이기도 합니다. 반면 처음 만들었던 두 antisymmetric 파동함수는 $\hat{S}^2$의 eigenfunction이 아닙니다.
 
@@ -202,15 +202,15 @@ $$ = +\hbar \left(\alpha(1)\alpha(2)\right) $$
 
 여담이지만 Spin part의 "합"은 (Spatial part를 무시하고) 시각적인 방법으로 나타낼 수 있습니다. 먼저 아래 도식은 스핀 함수 $\alpha$와 $\beta$를 나타낸 것입니다.
 
-![벡터로 나타낸 스핀 업(알파)과 스핀 다운(베타)](/assets/img/atomic-term-symbols/spin_up_and_down.png)
+![벡터로 나타낸 스핀 업(알파)과 스핀 다운(베타)](/assets/img/atomic-term-symbols/spin_up_and_down.svg)
 
 이러한 스핀 함수를 곱하고 더해 위의 표에서 볼 수 있는 스핀 부분 함수를 만들어낼 수 있습니다. 
 
-![두 전자의 스핀 벡터를 더하는 네 가지 경우](/assets/img/atomic-term-symbols/spin_addition.png)
+![두 전자의 스핀 벡터를 더하는 네 가지 경우](/assets/img/atomic-term-symbols/spin_addition.svg)
 
 아래의 결과에서 각 스핀 부분의 $S$와 $M_S$가 표의 값과 같음을 알 수 있습니다.
 
-![S = 1이고 M_S = +1, -1, 0인 세 가지 결과와 S = 0이고 M_S = 0인 결과](/assets/img/atomic-term-symbols/spin_result.png)
+![S = 1이고 M_S = +1, -1, 0인 세 가지 결과와 S = 0이고 M_S = 0인 결과](/assets/img/atomic-term-symbols/spin_result.svg)
 
 본론으로 돌아가서 접근방식 1의 치명적인 단점은 먼저 모든 파동함수를 일일이 구해야 한다는 점입니다. 파동함수를 구하지 않고 term symbol을 구할 방법이 있을까요?
 
@@ -224,7 +224,7 @@ $$ = +\hbar \left(\alpha(1)\alpha(2)\right) $$
  
 네 가지 microstate 모두 모든 전자가 $1s$ 오비탈 또는 $2s$ 오비탈에 속해있기 때문에 각 $m_l=0$이며, 따라서 이의 총합인 $M_L = 0$입니다. 이 글에서는 Microstate를 $\left( 0^+, 0^- \right)$처럼 표기할 것인데요, 이는 $m_{l1} = 0, m_{s1} = +\frac{1}{2}, m_{l2} = 0, m_{s2} = -\frac{1}{2}$를 의미합니다.
 
-![M_L과 M_S에 따라 정리한 1s1 2s1의 네 가지 microstate](/assets/img/atomic-term-symbols/table.png)
+![M_L과 M_S에 따라 정리한 1s1 2s1의 네 가지 microstate](/assets/img/atomic-term-symbols/table.svg)
 
 이제 각 term symbol을 구할 때마다 해당하는 microstate(엄밀히 에너지 상태)를 지워 모든 term symbol을 구할 것입니다.
 
@@ -232,11 +232,11 @@ $$ = +\hbar \left(\alpha(1)\alpha(2)\right) $$
 
 $M_L$의 최댓값은 0이므로 $L$은 무조건 0입니다. 따라서 가능한 최대의 $S$와 최대의 $L$의 조합은 $L = 0$과 $S = 1$입니다. 이는 $^3S$ term symbol에 해당되며 총 3개의 에너지 상태를 포함합니다: $M_L = 0$ 동시에 $M_S = -1, \,0, \,+1$. Term symbol $^3S$를 확정 지은 후 위의 표에서 해당하는 $M_L$과 $M_S$에 속한 항 하나씩, 총 3개의 항을 지운 후 더 작은 $S$와 $L$를 지닌 term symbol을 찾습니다.
 
-![3S에 해당하는 microstate 세 개를 지운 표](/assets/img/atomic-term-symbols/table_cross.png)
+![3S에 해당하는 microstate 세 개를 지운 표](/assets/img/atomic-term-symbols/table_cross.svg)
 
 $M_L = 0$과 $M_S = 0$인 항목 중 microstate $\left(0^+, 0^-\right)$을 지우고 $\left(0^-, 0^+\right)$를 지우지 않았습니다. 이는 $^3S$가 $\left(0^+, 0^-\right)$를 포함하고 $\left(0^-, 0^+\right)$는 포함하지 않는다는 것을 의미하지 않으며, 단순히 $M_L = 0$과 $M_S = 0$인 에너지 상태 둘 중 하나가 $^3S$에 포함됨을 의미하며 나머지 에너지 상태는 다른 밝혀지지 않은 term symbol에 포함됨을 의미합니다. 이러한 사실을 가장 엄밀하게 반영해서 지우는 방법은 각 항을 절반씩 지우는 것이겠지만 보는 사람 입장에서 헷갈릴 여지가 있습니다. 따라서 독자의 편의를 위해 microstate 하나를 통째로 지우는 것이며, 어떤 microstate를 지우는지는 전혀 중요하지 않습니다. 
 
-![1S에 해당하는 microstate 하나만 남은 표](/assets/img/atomic-term-symbols/table_erased.png)
+![1S에 해당하는 microstate 하나만 남은 표](/assets/img/atomic-term-symbols/table_erased.svg)
 
 이제 $M_S$의 최댓값은 0이며 $M_L$의 최댓값은 0입니다. 따라서 가능한 $L$과 $S$의 조합은 $L=0$과 $S=0$뿐이며, 이는 $^1S$ term symbol에 해당합니다. 이제 남은 $L = 0$과 $S = 0$에 있는 microstate를 지우고 나면 남은 microstate/에너지 상태가 없게 되며, $1s^12s^1$의 모든 term symbol을 구했다고 말할 수 있습니다. 
 
@@ -246,23 +246,23 @@ $M_L = 0$과 $M_S = 0$인 항목 중 microstate $\left(0^+, 0^-\right)$을 지�
 
 이제는 임의의 각운동량 양자수 $j_1$과 $m_{j1}$, $j_2$와 $m_{j2}$를 더하여 $J$와 $M_J$를 구해봅시다 (이에 $j_1$와 $j_2$도 명시하는 것이 엄밀하나 생략하겠습니다) (아래 그림에서는 $j_1 = \frac{3}{2}$이며 $j_2 = 1$입니다).
 
-![j1 = 3/2일 때 가능한 m_j1과 j2 = 1일 때 가능한 m_j2](/assets/img/atomic-term-symbols/j1j2.png)
+![j1 = 3/2일 때 가능한 m_j1과 j2 = 1일 때 가능한 m_j2](/assets/img/atomic-term-symbols/j1j2.svg)
 
 $M_J$의 최댓값은 $j_1+j_2$입니다. 
 
-![m_j1의 최댓값 3/2와 m_j2의 최댓값 1을 더한 M_J의 최댓값 5/2](/assets/img/atomic-term-symbols/j1j2_add.png)
+![m_j1의 최댓값 3/2와 m_j2의 최댓값 1을 더한 M_J의 최댓값 5/2](/assets/img/atomic-term-symbols/j1j2_add.svg)
 
 따라서 가능한 $J$의 최댓값은 $j_1+j_2$입니다. 앞서 배운 각운동량 양자수와 동일하게 $M_J$는 $-J, \,-J+1,\,\cdots,\, +J-1, +J$와 같은 값이 가능합니다. 
 
-![M_J의 최댓값이 5/2이므로 J = 5/2](/assets/img/atomic-term-symbols/J52.png)
+![M_J의 최댓값이 5/2이므로 J = 5/2](/assets/img/atomic-term-symbols/J52.svg)
 
 $J_{\text{max}} = j_1 + j_2$임을 알았다면 $J_{\text{min}}$는 무엇일까요? $M_J$의 최댓값 중 가장 작은 값은 $m_{j1}$과 $m_{j2}$의 최댓값의 합이 아닌 차입니다. 이는 $j_1$와 $j_2$의 차와 같습니다.
 
-![m_j1 = 3/2와 m_j2 = -1을 더한 M_J = 1/2](/assets/img/atomic-term-symbols/j1j2_sub.png)
+![m_j1 = 3/2와 m_j2 = -1을 더한 M_J = 1/2](/assets/img/atomic-term-symbols/j1j2_sub.svg)
 
 따라서 $M_J$의 최댓값의 최솟값은 $\left\|j_1 - j_2\right\|$이며, $J$의 최솟값은 $\left\|j_1 - j_2\right\|$입니다.
 
-![J의 최솟값 1/2](/assets/img/atomic-term-symbols/J12.png)
+![J의 최솟값 1/2](/assets/img/atomic-term-symbols/J12.svg)
 
 그리하여 $J_{\text{min}} = \left\|j_1 - j_2\right\|$이며, 가능한 $J$의 값은 $\left\|j_1 - j_2\right\|,\,\cdots,\,j_1 + j_2$입니다. 확인차 microstate의 총 가짓수(가능한 $j_1$, $m_{j1}$, $j_2$, $m_{j2}$ 조합의 가짓수)와 에너지 상태의 총 가짓수(가능한 $j_1$, $j_2$, $J$, $M_J$ 조합의 가짓수)를 헤아려봅시다. $j_1$, $j_2$는 상수이므로 전자는 $\left(2j_1+1\right)\left(2j_2+1\right)$입니다. 후자는 $\sum_J \left(2J+1\right)$를 $J = \left\|j_1 - j_2\right\|,\,\cdots,\,j_1 + j_2$에 걸쳐 계산한 합입니다.
 
@@ -376,7 +376,7 @@ $$\left(2L+1\right)\left(2S+1\right) = \sum_{J \, = \, \left| L - S \right|}^{L+
 
 Term symbol은 $^3P_0$, $^3P_1$, $^3P_2$, $^1P_1$입니다. 아래 도표는 각 term symbol의 에너지를 나타내며, 에너지 준위의 에너지 값과 degeneracy가 Hamiltonian이 변함에 따라 어떻게 변하는지 이해할 수 있습니다.
 
-![1s1 2p1의 에너지 도표. 전자 간 반발로 3P와 1P로 나뉜 후 spin-orbit coupling으로 다시 나뉨](/assets/img/atomic-term-symbols/energy_diagram.png)
+![1s1 2p1의 에너지 도표. 전자 간 반발로 3P와 1P로 나뉜 후 spin-orbit coupling으로 다시 나뉨](/assets/img/atomic-term-symbols/energy_diagram.svg)
 
 </details>
 

@@ -26,7 +26,7 @@ An **energy level** is a value of energy that a system can have. It can consist 
 
 In general chemistry, two representations of electron configurations are taught, as shown below for ground-state carbon.
 
-![Two ways to write the electron configuration of carbon: (1) 1s2 2s2 2p2 and (2) an arrow diagram](/assets/img/atomic-term-symbols/e_config.png)
+![Two ways to write the electron configuration of carbon: (1) 1s2 2s2 2p2 and (2) an arrow diagram](/assets/img/atomic-term-symbols/e_config.svg)
 
 It is frequently understood that the two forms, (1) and (2), indicate the energy state or the energy level. That is incorrect.
 
@@ -92,23 +92,23 @@ This approach shows where term symbols come from. If you only want a quick way t
 
 One thing to note about electronic wave functions is that they are *antisymmetric*: the exchange of two electrons results in the same wave function with the opposite sign. With this in mind, let us start by naïvely constructing wave functions from electron configurations, also called microstates[^3].
 
-![The four microstates of 1s1 2s1](/assets/img/atomic-term-symbols/microstates_helium_1.png)
+![The four microstates of 1s1 2s1](/assets/img/atomic-term-symbols/microstates_helium_1.svg)
 
 A plausible wave function for the first microstate, with both electrons spin up, is $1s(1)\alpha(1)\,2s(2)\alpha(2)$ (this means electron 1 is in $1s$ with spin up, electron 2 is in $2s$ with spin up).[^2] Due to the indistinguishability of electrons, the $2s$ electron can be electron 1 as well. This results in another potential wave function: $2s(1)\alpha(1)\,1s(2)\alpha(2)$.
 
-![Two products of spin orbitals for the first microstate, combined into an antisymmetric wave function](/assets/img/atomic-term-symbols/microstates_helium_2.png)
+![Two products of spin orbitals for the first microstate, combined into an antisymmetric wave function](/assets/img/atomic-term-symbols/microstates_helium_2.svg)
 
-Are these two wave functions, $1s(1)\alpha(1)\,2s(2)\alpha(2)$ and $2s(1)\alpha(1)\,1s(2)\alpha(2)$, valid electronic wave functions? The answer is no as they are not antisymmetric. However, the exchange of two electrons rather results in the wave function taking the form of the other wave function. Taking inspiration from this strange property, we can make a new wave function that is antisymmetric from the linear combination of the two: $1s(1)\alpha(1)2s(2)\,\alpha(2)-2s(1)\alpha(1)\,1s(2)\alpha(2)$. Note that Slater determinants can be used to set up antisymmetric wavefunctions with ease.
+Are these two wave functions, $1s(1)\alpha(1)\,2s(2)\alpha(2)$ and $2s(1)\alpha(1)\,1s(2)\alpha(2)$, valid electronic wave functions? The answer is no as they are not antisymmetric. However, the exchange of two electrons rather results in the wave function taking the form of the other wave function. Taking inspiration from this strange property, we can make a new wave function that is antisymmetric from the linear combination of the two: $1s(1)\alpha(1)\,2s(2)\alpha(2)-2s(1)\alpha(1)\,1s(2)\alpha(2)$. Note that Slater determinants can be used to set up antisymmetric wavefunctions with ease.
 
-![The first microstate and its wave function, also as a Slater determinant](/assets/img/atomic-term-symbols/microstates_helium_3.png)
+![The first microstate and its wave function, also as a Slater determinant](/assets/img/atomic-term-symbols/microstates_helium_3.svg)
 
 The wave function for the second microstate, with both electrons spin down, can be made by changing both electrons to be spin down: $1s(1)\beta(1)\,2s(2)\beta(2)-2s(1)\beta(1)\,1s(2)\beta(2)$.
 
-![The second microstate and its wave function, also as a Slater determinant](/assets/img/atomic-term-symbols/microstates_helium_4.png)
+![The second microstate and its wave function, also as a Slater determinant](/assets/img/atomic-term-symbols/microstates_helium_4.svg)
 
 The third and fourth microstates are a bit different. The third microstate, with the $1s$ electron spin up and the $2s$ electron spin down, results in two plausible wave functions: $1s(1)\alpha(1)\,2s(2)\beta(2)$ and $2s(1)\beta(1)\,1s(2)\alpha(2)$. The fourth microstate, with the $1s$ electron spin down and the $2s$ electron spin up, results in $1s(1)\beta(1)\,2s(2)\alpha(2)$ and $2s(1)\alpha(1)\,1s(2)\beta(2)$. 
 
-![The third and fourth microstates, each with its own antisymmetric wave function](/assets/img/atomic-term-symbols/microstates_helium_5.png)
+![The third and fourth microstates, each with its own antisymmetric wave function](/assets/img/atomic-term-symbols/microstates_helium_5.svg)
 
 You might assume that the third microstate produces the wave function $1s(1)\alpha(1)\,2s(2)\beta(2) - 2s(1)\beta(1)\,1s(2)\alpha(2)$, and the fourth microstate produces the wave function $1s(1)\beta(1)\,2s(2)\alpha(2)-2s(1)\alpha(1)\,1s(2)\beta(2)$, both of which are suitable antisymmetric wave functions. This is not the case, as neither is an eigenfunction of $\hat{S}^2$. 
 
@@ -120,7 +120,7 @@ $$1s(1)\alpha(1)\,2s(2)\beta(2) - 2s(1)\beta(1)\,1s(2)\alpha(2) + 1s(1)\beta(1)\
 
 $$1s(1)\alpha(1)\,2s(2)\beta(2) - 2s(1)\beta(1)\,1s(2)\alpha(2) - 1s(1)\beta(1)\,2s(2)\alpha(2) + 2s(1)\alpha(1)\,1s(2)\beta(2)$$
 
-![The third and fourth energy states, from the sum and the difference of the two wave functions](/assets/img/atomic-term-symbols/microstates_helium_6.png)
+![The third and fourth energy states, from the sum and the difference of the two wave functions](/assets/img/atomic-term-symbols/microstates_helium_6.svg)
 
 The two new antisymmetric wave functions are eigenfunctions of $\hat{L}^2$, $\hat{L}_z$, $\hat{S}^2$, and $\hat{S}_z$ (and approximately of $\hat{H}$), while the two old antisymmetric wave functions were not eigenfunctions of $\hat{S}^2$.
 
@@ -201,15 +201,15 @@ From the possible $L$ and $S$ values, we can see that the term symbols that desc
 
 On a side note, the spin parts can be added in a visual way (ignoring the spatial parts). The following are representations of spin functions $\alpha$ and $\beta$.
 
-![Vector pictures of spin up (alpha) and spin down (beta)](/assets/img/atomic-term-symbols/spin_up_and_down.png)
+![Vector pictures of spin up (alpha) and spin down (beta)](/assets/img/atomic-term-symbols/spin_up_and_down.svg)
 
 These spin functions are multiplied and added to produce the spin parts, shown in the table above.
 
-![Adding the spin vectors of two electrons in four ways](/assets/img/atomic-term-symbols/spin_addition.png)
+![Adding the spin vectors of two electrons in four ways](/assets/img/atomic-term-symbols/spin_addition.svg)
 
 The resulting visual representations clearly show the $S$ and the $M_S$ of the spin functions, which is the same as the table above.
 
-![Three combinations with S = 1 and M_S = +1, -1, 0, and one with S = 0 and M_S = 0](/assets/img/atomic-term-symbols/spin_result.png)
+![Three combinations with S = 1 and M_S = +1, -1, 0, and one with S = 0 and M_S = 0](/assets/img/atomic-term-symbols/spin_result.svg)
 
 Coming back to our results of approach 1, the shortcoming of this approach is that you first need to obtain each and every wave function before anything else. Is there a way to obtain the term symbols without the wave functions?
 
@@ -223,7 +223,7 @@ The first microstate has both electrons spin up. Therefore, $M_S = +\frac{1}{2} 
 
 For all four microstates, $M_L = 0$ as $m_l$ for both $1s$ and $2s$ orbitals are 0. We can organize these microstates into a table. They are given as $\left( 0^+, 0^- \right)$, which means $m_{l1} = 0, m_{s1} = +\frac{1}{2}, m_{l2} = 0,$ and $m_{s2} = -\frac{1}{2}$.
 
-![The four microstates of 1s1 2s1 arranged by M_L and M_S](/assets/img/atomic-term-symbols/table.png)
+![The four microstates of 1s1 2s1 arranged by M_L and M_S](/assets/img/atomic-term-symbols/table.svg)
 
 Now, we will obtain the term symbols by progressively erasing the (micro)states of each term symbol.
 
@@ -231,11 +231,11 @@ From these values of $M_L$ and $M_S$, note that the maximum value of $M_S$ is +1
 
 As the maximum value of $M_L$ is 0, it must be that $L = 0$. Thus, the largest possible combination of $S$ and $L$ is $L = 0$ and $S = 1$. This is $^3S$ in term symbol notation, which consists of three states: $M_L = 0$ and $M_S = -1, \,0, \,+1$. After confirming the term symbol $^3S$, we erase three states from the table: one from each possible $M_L$ and $M_S$ to find other term symbols with smaller $S$ and $L$.
 
-![Three microstates crossed out for 3S](/assets/img/atomic-term-symbols/table_cross.png)
+![Three microstates crossed out for 3S](/assets/img/atomic-term-symbols/table_cross.svg)
 
 For the entries in $M_L = 0$ and $M_S = 0$, the microstate $\left(0^+, 0^-\right)$ is erased instead of $\left(0^-, 0^+\right)$. This does not mean that $^3S$ contains the microstate $\left(0^+, 0^-\right)$ but not $\left(0^-, 0^+\right)$; it merely means that one of two states with $M_L = 0$ and $M_S = 0$ is in $^3S$, while the term symbol for the other state is yet to be determined. The most technically accurate way to erase these states would be to erase one-half of both states, but that can result in confusion. Instead, a single state (either one) is completely erased for visual clarity, and the choice of microstate to be erased is unimportant. 
 
-![One microstate left, which belongs to 1S](/assets/img/atomic-term-symbols/table_erased.png)
+![One microstate left, which belongs to 1S](/assets/img/atomic-term-symbols/table_erased.svg)
 
 Now, the maximum value of $M_S$ is 0, and the maximum value of $M_L$ is 0. Thus, the only possible combination of $L$ and $S$ is $L = 0$ and $S = 0$, resulting in a term symbol of $^1S$. We cross out the microstate in $L = 0$ and $S = 0$, which leaves us with no remaining states. All term symbols of $1s^12s^1$ have been accounted for.
 
@@ -245,23 +245,23 @@ Although approach 2 is a lot quicker than approach 1, there is an even faster wa
 
 Now consider the addition of general angular momentum quantum numbers $j_1$ and $m_{j1}$ with $j_2$ and $m_{j2}$, resulting in $J$ and $M_J$ (alongside $j_1$ and $j_2$, which are implicitly understood) (the image below has $j_1 = \frac{3}{2}$ and $j_2 = 1$).
 
-![Possible values of m_j1 for j1 = 3/2 and of m_j2 for j2 = 1](/assets/img/atomic-term-symbols/j1j2.png)
+![Possible values of m_j1 for j1 = 3/2 and of m_j2 for j2 = 1](/assets/img/atomic-term-symbols/j1j2.svg)
 
 The largest value of $M_J$ is $j_1+j_2$. 
 
-![The largest m_j1 = 3/2 and m_j2 = 1 add to give the largest M_J = 5/2](/assets/img/atomic-term-symbols/j1j2_add.png)
+![The largest m_j1 = 3/2 and m_j2 = 1 add to give the largest M_J = 5/2](/assets/img/atomic-term-symbols/j1j2_add.svg)
 
 The largest possible $J$ is therefore $j_1+j_2$. Like all angular momentum quantum numbers, $M_J$ can have the values $+J, \,+J-1,\,\cdots,\, -J+1, -J$. 
 
-![The largest M_J = 5/2 means that J = 5/2](/assets/img/atomic-term-symbols/J52.png)
+![The largest M_J = 5/2 means that J = 5/2](/assets/img/atomic-term-symbols/J52.svg)
 
 If $J_{\text{max}} = j_1 + j_2$, then what is $J_{\text{min}}$? The smallest maximum value of $M_J$ is given by the difference of the largest values of $m_{j1}$ and $m_{j2}$. This is equal to the difference between $j_1$ and $j_2$.
 
-![m_j1 = 3/2 and m_j2 = -1 add to give M_J = 1/2](/assets/img/atomic-term-symbols/j1j2_sub.png)
+![m_j1 = 3/2 and m_j2 = -1 add to give M_J = 1/2](/assets/img/atomic-term-symbols/j1j2_sub.svg)
 
 Thus, the smallest maximum value of $M_J$ is $\left\|j_1 - j_2\right\|$. Therefore, the smallest possible $J$ is $\left\|j_1 - j_2\right\|$.
 
-![The smallest J is 1/2](/assets/img/atomic-term-symbols/J12.png)
+![The smallest J is 1/2](/assets/img/atomic-term-symbols/J12.svg)
 
 Therefore, $J_{\text{min}} = \left\|j_1 - j_2\right\|$. Thus, the possible $J$ are $\left\|j_1 - j_2\right\|,\,\cdots,\,j_1 + j_2$. Just as a check, let us compare the total number of microstates (total number of combinations of $j_1$, $m_{j1}$, $j_2$, $m_{j2}$), with the total number of states (total number of combinations of $j_1$, $j_2$, $J$ and $M_J$). As $j_1$ and $j_2$ are fixed, the former is equal to $\left(2j_1+1\right)\left(2j_2+1\right)$. The latter is equal to $\sum_J \left(2J+1\right)$, summed over $J = \left\|j_1 - j_2\right\|,\,\cdots,\,j_1 + j_2$.
 
@@ -371,7 +371,7 @@ As a quick problem, try to find the term symbols of $1s^12p^1$ excited state hel
 
 The term symbols are $^3P_0$, $^3P_1$, $^3P_2$, and $^1P_1$. The following is an energy diagram of those term symbols, which also shows how the energy and degeneracies of the energy levels change due to the change in Hamiltonian. 
 
-![Energy diagram of 1s1 2p1, split by electron repulsion into 3P and 1P, then by spin-orbit coupling](/assets/img/atomic-term-symbols/energy_diagram.png)
+![Energy diagram of 1s1 2p1, split by electron repulsion into 3P and 1P, then by spin-orbit coupling](/assets/img/atomic-term-symbols/energy_diagram.svg)
 
 </details>
 

@@ -60,7 +60,7 @@ $$K_\text{a} = \frac{1.0 \times 10^{-14}}{a_{\text{H}_{2}\text{O}}} = 1.0 \times
 
 비록 물의 $\text{p}K_{\text{a}}$가 $14.0$임을 위에서 확정 지었지만 이 값을 활용할 때는 특히 주의해야 합니다. 아래 예시를 한번 봅시다.
 
-![물에서 아세틸렌(pKa 25)과 아마이드 이온이 아세틸렌의 짝염기, 암모니아(pKa 38)와 이루는 평형](/assets/img/the-pka-of-water/acid_base_example.png)
+![물에서 아세틸렌(pKa 25)과 아마이드 이온이 아세틸렌의 짝염기, 암모니아(pKa 38)와 이루는 평형](/assets/img/the-pka-of-water/acid_base_example.svg)
 
 아세틸렌의 $\text{p}K_{\text{a}}$가 암모니아의 $\text{p}K_{\text{a}}$보다 더 작으며, 따라서 아세틸렌은 암모니아보다 더 강한 산입니다. 참 쉽죠? 
 
@@ -68,15 +68,15 @@ $$K_\text{a} = \frac{1.0 \times 10^{-14}}{a_{\text{H}_{2}\text{O}}} = 1.0 \times
 
 다른 예시를 봅시다.
 
-![물에서 acetylacetone(pKa 9.0)과 수산화 이온이 acetylacetone의 짝염기, 물(pKa 14.0)과 이루는 평형](/assets/img/the-pka-of-water/water.png)
+![물에서 acetylacetone(pKa 9.0)과 수산화 이온이 acetylacetone의 짝염기, 물(pKa 14.0)과 이루는 평형](/assets/img/the-pka-of-water/water.svg)
 
 이 경우에는 acetylacetone(좌측의 1,3-diketone)은 **용매이며 산**으로 작용하는 물보다 더 강한 산입니다. 만일 acetylacetone과 **산/용질**로만 고려되는 물의 세기를 비교하고 싶다면 물이 아닌 다른 용매에서 비교해야 합니다.
 
-![Dimethyl sulfoxide(DMSO)의 구조](/assets/img/the-pka-of-water/dimethyl_sulfoxide.png)
+![Dimethyl sulfoxide(DMSO)의 구조](/assets/img/the-pka-of-water/dimethyl_sulfoxide.svg)
 
 Dimethyl sulfoxide(DMSO) 용매계에서 acetylacetone과 물은 새로운 $\text{p}K_{\text{a}}$를 갖게 됩니다. 일반적으로 이 새 $\text{p}K_{\text{a}}$도 단순히 $\text{p}K_{\text{a}}$라고 지칭하나 헷갈리지 않도록 특별히 $\text{p}K_{\text{a}}^{\ast}$라고 지칭하겠습니다.
 
-![DMSO에서의 같은 평형. pKa*는 acetylacetone이 13.3, 물이 32](/assets/img/the-pka-of-water/DMSO.png)
+![DMSO에서의 같은 평형. pKa*는 acetylacetone이 13.3, 물이 32](/assets/img/the-pka-of-water/DMSO.svg)
 
 Acetylacetone과 물의 $ \text{p} K_{\text{a}}^{\ast} $를 통하여 acetylacetone이 *산/용질*로 작용하는 물보다 더 강한 산임을 알 수 있습니다.
 
@@ -84,7 +84,7 @@ Acetylacetone과 물의 $ \text{p} K_{\text{a}}^{\ast} $를 통하여 acetylacet
 
 다른 용매계에서 산의 세기를 비교하는 방법의 가장 큰 단점은 일부 산에 대하여 산의 세기의 순서가 뒤바뀔 수 있다는 점입니다.
 
-![아세트산과 암모니아가 아세트산 이온, 암모늄 이온과 이루는 평형. 물에서는 생성물이(Keq = 10^4.4), DMSO에서는 반응물이(Keq = 10^-2.1) 우세함](/assets/img/the-pka-of-water/different_solvents.png)
+![아세트산과 암모니아가 아세트산 이온, 암모늄 이온과 이루는 평형. 물에서는 생성물이(Keq = 10^4.4), DMSO에서는 반응물이(Keq = 10^-2.1) 우세함](/assets/img/the-pka-of-water/different_solvents.svg)
 
 예를 들어 물에서 아세트산은 암모늄 이온보다 더 강한 산입니다(위 화학평형). 하지만 DMSO에서는 암모늄 이온이 아세트산보다 더 강한 산이며(아래 화학평형), 보시는 것과 같이 산의 세기의 순서가 반대입니다.
 

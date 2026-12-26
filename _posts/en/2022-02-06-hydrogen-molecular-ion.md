@@ -19,7 +19,7 @@ As the HMI is at the atomic scale, it is a good idea to use atomic units - units
 
 Now is a good time to remind ourselves of the spherical coordinate system, which is essential when solving the Schrödinger equation for hydrogen. The spherical coordinates $r$, $\theta$, and $\phi$ are defined as follows, with their bounds being $0 \leq r\, ,\; 0 \leq \theta \leq \pi\, ,\; 0 \leq \phi < 2\pi$.
 
-![Spherical coordinates: r is the distance from the origin, theta the angle from the z-axis, and phi the angle from the x-axis in the xy-plane](/assets/img/hydrogen-molecular-ion/spherical_coords.png)
+![Spherical coordinates: r is the distance from the origin, theta the angle from the z-axis, and phi the angle from the x-axis in the xy-plane](/assets/img/hydrogen-molecular-ion/spherical_coords.svg)
 
 Why is the spherical coordinate system used for hydrogen? That is because the hydrogen system is spherically symmetric. More specifically, the Hamiltonian for the Schrödinger equation for hydrogen is (in atomic units)
 
@@ -57,7 +57,7 @@ For spheroidal coordinates, we let $D$ be the internuclear distance, and we set 
 
 The distance between the electron and nucleus A (located at $(0, 0, -\frac{D}{2})$) is denoted as $r_A$, and the distance between the electron and nucleus B (located at $(0, 0, +\frac{D}{2})$) is denoted as $r_B$. 
 
-![Nuclei A and B on the z-axis, a distance D apart, with an ellipse of constant xi and a hyperbola of constant eta crossing at distances r_A and r_B](/assets/img/hydrogen-molecular-ion/elliptic_coords.png)
+![Nuclei A and B on the z-axis, a distance D apart, with an ellipse of constant xi and a hyperbola of constant eta crossing at distances r_A and r_B](/assets/img/hydrogen-molecular-ion/elliptic_coords.svg)
 
 We introduce three coordinates, $\xi$, $\eta$, and $\phi$ (same as the $\phi$ of the hydrogen atom).
 
@@ -71,13 +71,13 @@ $$
 
 The surface formed by fixing various coordinates can be deduced from the definition of certain conic sections. Fixing $\xi$ and varying the other coordinates yields a prolate spheroid (an ellipse spun around the major axis). Fixing $\eta$ and varying the other coordinates forms one half of a two-sheet hyperboloid (half of a hyperbola spun around the major axis).
 
-![Surfaces of constant xi (red prolate spheroid), eta (blue half hyperboloid), and phi (yellow half-plane)](/assets/img/hydrogen-molecular-ion/Prolate_spheroidal_coordinates_surf.png)
+![Surfaces of constant xi (red prolate spheroid), eta (blue half hyperboloid), and phi (yellow half-plane)](/assets/img/hydrogen-molecular-ion/Prolate_spheroidal_coordinates_surf.svg)
 
 We will not do any advanced mathematics with spheroidal coordinates. The reason spheroidal coordinates were introduced is to demonstrate how the coordinate system morphs from the united-atom limit to the separated-atoms limit. 
 
 As $D \to 0$, $\frac{1}{2}D \xi = \frac{1}{2} \left ( r_A + r_B \right )$ approaches $r$ of spherical coordinates. Therefore, the prolate spheroid formed by fixing $\xi$ is now a sphere, formed by fixing $r$. Similarly, as $D \to 0$, the hyperboloid formed by fixing $\eta$ is now a cone, formed by fixing $\theta$.
 
-![Surfaces of constant r (red sphere), theta (blue cone), and phi (yellow half-plane)](/assets/img/hydrogen-molecular-ion/spherical_coordinate_surf.png)
+![Surfaces of constant r (red sphere), theta (blue cone), and phi (yellow half-plane)](/assets/img/hydrogen-molecular-ion/spherical_coordinate_surf.svg)
 
 For spherical coordinates, we have spherical harmonics. For prolate spheroidal coordinates, we have the prolate spheroidal harmonics. Whereas the wavefunctions of the united-atom limit are based on spherical harmonics, the wavefunctions for $D > 0$ are based on prolate spheroidal harmonics. As $D \to 0$, prolate spheroidal harmonics converge to spherical harmonics. 
 
@@ -128,8 +128,7 @@ The MOs for the HMI can be thought of as extensions of the AOs of hydrogen-like 
 <details markdown="1">
 <summary>Image credits</summary>
 
-- Prolate spheroidal coordinates (diagram): Grivet, J.-P. *J. Chem. Educ.* **2002**, *79*, 127. [https://doi.org/10.1021/ed079p127](https://doi.org/10.1021/ed079p127)
-- Prolate spheroidal and spherical coordinate surfaces: WillowW, Wikimedia Commons ([1](https://commons.wikimedia.org/wiki/File:Prolate_spheroidal_coordinates.png), [2](https://commons.wikimedia.org/wiki/File:Spherical_coordinate_surfaces.png)), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0)
+- Prolate spheroidal coordinates (diagram): adapted from Grivet, J.-P. *J. Chem. Educ.* **2002**, *79*, 127. [https://doi.org/10.1021/ed079p127](https://doi.org/10.1021/ed079p127)
 - Correlation diagram: Levine, I. N. *Quantum Chemistry*, 7th ed.; Pearson, 2014; p. 370, Figure 13.16
 
 </details>

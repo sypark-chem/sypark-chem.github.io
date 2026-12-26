@@ -38,7 +38,7 @@ The electronic spin operators are similar in this regard. $\hat{H}$ commutes wit
 
 As a result, the operators $\hat{H}$, $\hat{l}^2$, $\hat{l}_z$, $\hat{s}^2$, and $\hat{s}_z$ all commute with each other as shown below.
 
-![H, l^2, l_z, s^2, and s_z all commute with each other](/assets/img/atomic-term-symbols/pentagram_1.png)
+![H, l^2, l_z, s^2, and s_z all commute with each other](/assets/img/atomic-term-symbols/pentagram_1.svg)
 
 Mathematically, this means that particular wave functions ($\psi$) are eigenfunctions of $\hat{H}$, $\hat{l}^2$, $\hat{l}_z$, $\hat{s}^2$, and $\hat{s}_z$; thus, they satisfy the following.
 
@@ -54,11 +54,11 @@ $$\hat{s}_z \psi = s_z \psi$$
 
 Physically, this means that such energy states have a definite value of observables $E$, $\left\| \bold{l} \right\|^2$, $l_z$, $\left\| \bold{s} \right\|^2$, and $s_z$. For example, the wave function $\psi = \frac{Z^\frac{3}{2}}{\sqrt{\pi}}e^{-Zr} \alpha(\sigma)$ (which translates to one electron in a $1s$ orbital, spin up) has a definite value of $E = -Z^2 m_e e^4/8\epsilon_0^2h^2$, $\left\| \bold{l} \right\|^2 = 0$, $l_z = 0$, $\left\| \bold{s} \right\|^2 =  3\hbar^2/4$, and $s_z = +\hbar/2$ (in SI units).  
 
-![The 1s spin up state and its five definite observables](/assets/img/atomic-term-symbols/hydrogen.png)
+![The 1s spin up state and its five definite observables](/assets/img/atomic-term-symbols/hydrogen.svg)
 
 **Any energy state can be expressed as a linear combination of degenerate energy states with a definite value of $E$, $\left\| \bold{l} \right\|^2$, $l_z$, $\left\| \bold{s} \right\|^2$, and $s_z$.** For example, consider the wave function $\psi = \frac{Z^\frac{3}{2}}{\sqrt{\pi}}e^{-Zr} \times \frac{1}{\sqrt{2}}\left(\alpha(\sigma) + \beta(\sigma)\right)$.
 
-![A 1s state with a superposition of spin up and spin down, where s_z is not definite](/assets/img/atomic-term-symbols/hydrogen_superposition_1.png)
+![A 1s state with a superposition of spin up and spin down, where s_z is not definite](/assets/img/atomic-term-symbols/hydrogen_superposition_1.svg)
 
 This wave function is an energy state, as it has a definite value of $E$, which is the same as the previous example. In fact, $\left\| \bold{l} \right\|^2$, $l_z$, and $\left\| \bold{s} \right\|^2$ of this wave function is the same as the previous example.
 
@@ -66,7 +66,7 @@ However, the spin of the electron ($s_z$) is not definite, as it is a superposit
 
 There are infinitely many cases like this. However, all of these wave functions can be expressed as linear combinations of wave functions with definite values of all five observables. The wave function above is a linear combination of $\frac{Z^\frac{3}{2}}{\sqrt{\pi}}e^{-Zr} \alpha(\sigma)$ (always spin up) and $\frac{Z^\frac{3}{2}}{\sqrt{\pi}}e^{-Zr} \beta(\sigma)$ (always spin down). Mathematically, these two are part of the eigenbasis of $\hat{H}$.
 
-![The superposition as an equal combination of the spin up and spin down states](/assets/img/atomic-term-symbols/hydrogen_superposition_2.png)
+![The superposition as an equal combination of the spin up and spin down states](/assets/img/atomic-term-symbols/hydrogen_superposition_2.svg)
 
 When explaining the various facets of quantum mechanics, it is much easier to deal with wave functions that have a definite value of $E$, $\left\| \bold{l} \right\|^2$, $\cdots$, etc. than wave functions that do not. As a simple example, let us ask a question like "what is the degeneracy of this energy level (number of energy states with the same energy)?" The technical answer would be:
 
@@ -85,7 +85,7 @@ This means that instead of describing $\psi$ by its functional form, we can desc
 
 In practice, it is a bit awkward to list the exact value of the five observables every time we want to refer to an energy state. Instead, we can call these values (and thus the energy state) with the associated **quantum numbers**: $n, l, m_l, s, m_s$. 
 
-![E, l^2, l_z, s^2, and s_z correspond to n, l, m_l, s, and m_s](/assets/img/atomic-term-symbols/observables_qnumbers_1.png)
+![E, l^2, l_z, s^2, and s_z correspond to n, l, m_l, s, and m_s](/assets/img/atomic-term-symbols/observables_qnumbers_1.svg)
 
 The quantum numbers $n$, $l$, and $m_l$ are integers as a consequence of the boundary conditions imposed on $\psi$. The spin quantum numbers $s$ and $m_s$ are half-integers for an electron.
 
@@ -115,7 +115,7 @@ As there is only a single electron for hydrogen-like atoms, $s$ is always $\frac
 
 Going back to our $1s$ orbital, spin up energy state, we can now describe it very concisely with a set of quantum numbers: $\left(n, l, m_l, s, m_s\right) = (1, 0, 0, \frac{1}{2}, +\frac{1}{2})$. 
 
-![The 1s spin up state described by n = 1, l = 0, m_l = 0, s = 1/2, m_s = +1/2](/assets/img/atomic-term-symbols/hydrogen_quantum_numbers.png)
+![The 1s spin up state described by n = 1, l = 0, m_l = 0, s = 1/2, m_s = +1/2](/assets/img/atomic-term-symbols/hydrogen_quantum_numbers.svg)
 
 We can adopt the **bra-ket notation**, where a vector (a wave function) is denoted by a ket, $\|\psi\rangle$, and its conjugate by a bra, $\langle\psi\|$. A very apt name for an energy state would be a list of its quantum numbers ($n\enspace l\enspace m_l\enspace s\enspace m_s$). This name goes inside the ket to denote the energy state $\psi$.
 
@@ -123,7 +123,7 @@ $$\psi = \psi_{\left(n, \,l, \,m_l,\, s,\, m_s\right)} = \left |\, n\enspace l\e
 
 Thus, the $1s$ orbital, spin up energy state $\psi$ is equivalent to $\left \|\, 1\enspace 0\enspace 0\enspace \frac{1}{2}\enspace {+}\frac{1}{2}\,\right \rangle$.
 
-![The 1s spin up state written as a ket of its quantum numbers](/assets/img/atomic-term-symbols/hydrogen_bra_ket.png)
+![The 1s spin up state written as a ket of its quantum numbers](/assets/img/atomic-term-symbols/hydrogen_bra_ket.svg)
 
 To conclude, this section can be condensed into a single statement:
 
@@ -137,7 +137,7 @@ It would be nice if the energy states of multi-electron atoms could be described
 
 One speculation one might have is that such energy states are described by quantum numbers for *each* electron. For example, an energy state of a neutral helium atom might be described as $ \left \|\, n_1\enspace l_1\enspace m_{l1}\enspace s_1\enspace m_{s1};\enspace n_2\enspace l_2\enspace m_{l2}\enspace s_2\enspace m_{s2}\,\right \rangle$, as there are two electrons. For the ground state helium atom, perhaps $ \left \|\, 1\enspace 0\enspace 0\enspace \frac{1}{2}\enspace {+}\frac{1}{2};\enspace 1\enspace 0\enspace 0\enspace \frac{1}{2}\enspace {-}\frac{1}{2}\,\right \rangle$ is appropriate?
 
-![Incorrect picture of helium, with electron 1 spin up and electron 2 spin down](/assets/img/atomic-term-symbols/helium_1.png)
+![Incorrect picture of helium, with electron 1 spin up and electron 2 spin down](/assets/img/atomic-term-symbols/helium_1.svg)
 
 If this seems too convenient, this is because it is incorrect. There are two complementary reasons why energy states cannot be described by quantum numbers of *each* electron.
 
@@ -149,7 +149,7 @@ This means that such a helium energy state cannot have definite values of all of
 
 Second, the scheme $ \left \|\, n_1\enspace l_1\enspace m_{l1}\enspace s_1\enspace m_{s1};\enspace n_2\enspace l_2\enspace m_{l2}\enspace s_2\enspace m_{s2}\,\right \rangle$ implies that we can distinguish the two electrons: one is spin up and one is spin down. However, all electrons are identical and it is impossible to distinguish between any electrons in an atom. For the ground state helium, (1) there is no "electron 1" and "electron 2" and (2) no electron is simply spin up or down, but any electron can be spin up or spin down upon measurement.
 
-![The two electrons of helium cannot be told apart, so neither is simply spin up or spin down](/assets/img/atomic-term-symbols/helium_2.png)
+![The two electrons of helium cannot be told apart, so neither is simply spin up or spin down](/assets/img/atomic-term-symbols/helium_2.svg)
 
 If so, what are the quantum numbers that completely describe an energy state of a multi-electron atom? Another way of saying this would be **"which operators commute with the Hamiltonian and with each other to form a complete set of commuting observables?"**
 
@@ -175,7 +175,7 @@ $$\hat{S}_z = \sum_i \hat{s}_{iz}$$
 
 As expected, any orbital angular momentum operator ($\hat{L}^2$ or $\hat{L}_z$) commutes with any spin operator ($\hat{S}^2$ or $\hat{S}_z$). Similar to hydrogen-like atoms, the operators $\hat{H}$, $\hat{L}^2$, $\hat{L}_z$, $\hat{S}^2$, and $\hat{S}_z$ all commute with each other as shown below.
 
-![H, L^2, L_z, S^2, and S_z all commute with each other](/assets/img/atomic-term-symbols/pentagram_2.png)
+![H, L^2, L_z, S^2, and S_z all commute with each other](/assets/img/atomic-term-symbols/pentagram_2.svg)
 
 This means that energy state $\psi (r_1, \theta_1, \phi_1, \sigma_1;\,\allowbreak r_2, \theta_2, \phi_2, \sigma_2;\, \cdots ;\,\allowbreak r_n, \theta_n, \phi_n, \sigma_n )$ can be described completely by the observables of $\hat{H}$, $\hat{L}^2$, $\hat{L}_z$, $\hat{S}^2$, and $\hat{S}_z$, as $\psi$ is an eigenfunction of all of the operators above. 
 
@@ -216,7 +216,7 @@ The observable $E$, energy, is problematic as although it is discrete, there is 
 
 Luckily, for many electron configurations (ex. $1s^22s^22p^3$), no two energy states have the same $L$, $M_L$, $S$, and $M_S$. Therefore, in many cases, we can substitute $E$ with the electron configuration.
 
-![E, L^2, L_z, S^2, and S_z correspond to electron configuration (mostly), L, M_L, S, and M_S](/assets/img/atomic-term-symbols/observables_qnumbers_2.png)
+![E, L^2, L_z, S^2, and S_z correspond to electron configuration (mostly), L, M_L, S, and M_S](/assets/img/atomic-term-symbols/observables_qnumbers_2.svg)
 
 To sum up, for all cases, $E$, $L$, $M_L$, $S$, and $M_S$ can be used to specify an energy state. For many frequently encountered cases:
 
@@ -226,7 +226,7 @@ To sum up, for all cases, $E$, $L$, $M_L$, $S$, and $M_S$ can be used to specify
 
 As an example, the ground state helium atom can be expressed as $\left \|\, 1s^2\enspace 0\enspace 0\enspace 0\enspace 0\,\right \rangle$ with an electron configuration of $1s^2$, $L=0$, $M_L=0$, $S=0$, and $M_S=0$ (we haven't explained how these values were calculated for now).
 
-![Ground state helium described as a whole by 1s2, L = 0, M_L = 0, S = 0, M_S = 0](/assets/img/atomic-term-symbols/helium_3.png)
+![Ground state helium described as a whole by 1s2, L = 0, M_L = 0, S = 0, M_S = 0](/assets/img/atomic-term-symbols/helium_3.svg)
 
 # Footnotes
 

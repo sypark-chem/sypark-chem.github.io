@@ -38,7 +38,7 @@ $\bold{\hat{l}}$의 z-성분인 $\hat{l}_z$는 $\hat{l}^2$와 유사하게 $\hat
 
 따라서 연산자 $\hat{H}$, $\hat{l}^2$, $\hat{l}_z$, $\hat{s}^2$, $\hat{s}_z$는 아래 도식과 같이 모두 서로 commute합니다.
 
-![서로 commute하는 H, l^2, l_z, s^2, s_z](/assets/img/atomic-term-symbols/pentagram_1.png)
+![서로 commute하는 H, l^2, l_z, s^2, s_z](/assets/img/atomic-term-symbols/pentagram_1.svg)
 
 수학적으로 이는 특정 파동함수 $\psi$는 $\hat{H}$, $\hat{l}^2$, $\hat{l}_z$, $\hat{s}^2$, $\hat{s}_z$의 eigenfunction이며 아래 관계식을 만족함을 의미합니다.
 
@@ -54,11 +54,11 @@ $$\hat{s}_z \psi = s_z \psi$$
 
 이의 물리학적 의미를 살펴보면 이런 에너지 상태는 확정적인 $E$, $\left\| \bold{l} \right\|^2$, $l_z$, $\left\| \bold{s} \right\|^2$, $s_z$ observable 값을 가집니다. 예를 들어 파동함수 $\psi = \frac{Z^\frac{3}{2}}{\sqrt{\pi}}e^{-Zr} \alpha(\sigma)$ ($1s$ 오비탈에 전자 1개가 스핀 업 상태로 있다는 것을 말합니다)의 observable은 SI 단위계로 $E = -Z^2 m_e e^4/8\epsilon_0^2h^2$, $\left\| \bold{l} \right\|^2 = 0$, $l_z = 0$, $\left\| \bold{s} \right\|^2 =  3\hbar^2/4$, $s_z = +\hbar/2$입니다. 
 
-![1s 스핀 업 상태와 확정적인 다섯 observable](/assets/img/atomic-term-symbols/hydrogen.png)
+![1s 스핀 업 상태와 확정적인 다섯 observable](/assets/img/atomic-term-symbols/hydrogen.svg)
 
 수소꼴 원자의 **모든 에너지 상태는 특정 $E$, $\left\| \bold{l} \right\|^2$, $l_z$, $\left\| \bold{s} \right\|^2$, $s_z$을 가진, degenerate한 에너지 상태의 선형 결합으로 만들어질 수 있습니다.** 이의 예로는 파동함수 $\psi = \frac{Z^\frac{3}{2}}{\sqrt{\pi}}e^{-Zr} \times \frac{1}{\sqrt{2}}\left(\alpha(\sigma) + \beta(\sigma)\right)$를 들 수 있습니다.
 
-![s_z가 특정되지 않는, 스핀 업과 스핀 다운이 중첩된 1s 상태](/assets/img/atomic-term-symbols/hydrogen_superposition_1.png)
+![s_z가 특정되지 않는, 스핀 업과 스핀 다운이 중첩된 1s 상태](/assets/img/atomic-term-symbols/hydrogen_superposition_1.svg)
 
 이 파동함수는 $E$는 위의 예시와 같으며 특정한 값을 가지기에 에너지 상태입니다. 이 파동함수의 $\left\| \bold{l} \right\|^2$, $l_z$, $\left\| \bold{s} \right\|^2$ 또한 위의 예시와 같습니다.
 
@@ -66,7 +66,7 @@ $$\hat{s}_z \psi = s_z \psi$$
 
 이와 비슷한 예시는 사실 무한하게 많습니다. 하지만, 이 가능한 모든 파동함수는 다섯 개의 observable 값이 모두 특정되는 파동함수의 선형결합으로 나타낼 수 있습니다. 위의 파동함수는 $\frac{Z^\frac{3}{2}}{\sqrt{\pi}}e^{-Zr} \alpha(\sigma)$ (항상 스핀 업)과 $\frac{Z^\frac{3}{2}}{\sqrt{\pi}}e^{-Zr} \beta(\sigma)$ (항상 스핀 다운)의 선형결합입니다. 수학적으로 이 두 함수는 $\hat{H}$의 eigenbasis 중 일부라고 할 수 있습니다.
 
-![스핀 업 상태와 스핀 다운 상태의 선형결합으로 나타낸 중첩 상태](/assets/img/atomic-term-symbols/hydrogen_superposition_2.png)
+![스핀 업 상태와 스핀 다운 상태의 선형결합으로 나타낸 중첩 상태](/assets/img/atomic-term-symbols/hydrogen_superposition_2.svg)
 
 양자역학의 다양한 현상을 설명할 때 $E$, $\left\| \bold{l} \right\|^2$, $\cdots$, 등 observable이 특정되는 파동함수로 설명하는 것이 그러하지 않은 파동함수로 설명하는 것보다 훨씬 쉽고 이해하기에도 편합니다. 예를 들어 간단한 질문인 "이 에너지 준위의 degeneracy(같은 에너지를 가진 에너지 상태의 개수)는 얼마인가요?"를 묻는다면 엄밀한 정답은 다음과 같을 것입니다.
 
@@ -88,7 +88,7 @@ $$\hat{s}_z \psi = s_z \psi$$
 
 다만 한 에너지 상태를 지칭할 때 5개의 observables의 정확한 값을 매번 제시하는 것은 번거로우며, 따라서 이런 observables 대신 관련된 양자수($n, l, m_l, s, m_s$)를 나열하는 것이 더 편리합니다. 이제는 에너지 상태를 지칭할 때 5개의 양자수를 나타내면 됩니다.
 
-![E, l^2, l_z, s^2, s_z에 각각 대응하는 양자수 n, l, m_l, s, m_s](/assets/img/atomic-term-symbols/observables_qnumbers_1.png)
+![E, l^2, l_z, s^2, s_z에 각각 대응하는 양자수 n, l, m_l, s, m_s](/assets/img/atomic-term-symbols/observables_qnumbers_1.svg)
 
 양자수 $n$, $l$, $m_l$은 $\psi$에 부과된 경계조건에 의해 정수 값을 가집니다. 전자의 스핀 양자수 $s$와 $m_s$는 반정수(half-integer) 값을 가집니다.
 
@@ -118,7 +118,7 @@ $$\hat{s}_z \psi = s_z \psi = m_s \hbar \, \psi $$
 
 조금 전 다루었던 $1s$ 오비탈, 스핀 업 에너지 상태는 이제 양자수의 모임 $\left(n, l, m_l, s, m_s\right) = (1, 0, 0, \frac{1}{2}, +\frac{1}{2})$으로 더욱 간편하게 특정할 수 있습니다.
 
-![n = 1, l = 0, m_l = 0, s = 1/2, m_s = +1/2로 나타낸 1s 스핀 업 상태](/assets/img/atomic-term-symbols/hydrogen_quantum_numbers.png)
+![n = 1, l = 0, m_l = 0, s = 1/2, m_s = +1/2로 나타낸 1s 스핀 업 상태](/assets/img/atomic-term-symbols/hydrogen_quantum_numbers.svg)
 
 이때 유용한 표기법은 바로 브라켓(bra-ket) 표기법입니다. 이는 벡터(파동함수)를 켓(ket, $\|\psi\rangle$)으로, 그 켤레를 브라(bra, $\langle\psi\|$)로 표기하는 것이며, 켓 안에는 벡터의 이름이 들어가게 됩니다. 에너지 상태를 나타내기 위한 가장 적합한 이름은 바로 양자수를 나열한 것($n\enspace l\enspace m_l\enspace s\enspace m_s$)이며, 아래와 같이 $\psi$를 간단하게 표기할 수 있습니다.
 
@@ -126,7 +126,7 @@ $$\psi = \psi_{\left(n, \,l, \,m_l,\, s,\, m_s\right)} = \left |\, n\enspace l\e
 
 이에 입각하여 $1s$ 오비탈, 스핀 업 에너지 상태 $\psi$는 $\left \|\, 1\enspace 0\enspace 0\enspace \frac{1}{2}\enspace {+}\frac{1}{2}\,\right \rangle$로 표기합니다.
 
-![양자수를 켓에 넣어 나타낸 1s 스핀 업 상태](/assets/img/atomic-term-symbols/hydrogen_bra_ket.png)
+![양자수를 켓에 넣어 나타낸 1s 스핀 업 상태](/assets/img/atomic-term-symbols/hydrogen_bra_ket.svg)
 
 여태까지의 내용은 아래와 같이 정리할 수 있습니다:
 
@@ -140,7 +140,7 @@ $$\psi = \psi_{\left(n, \,l, \,m_l,\, s,\, m_s\right)} = \left |\, n\enspace l\e
 
 단순한 추측을 하자면 에너지 상태가 *각각의* 전자에 대한 양자수로 결정되지 않을까 싶습니다. 예를 들어 중성 헬륨 원자의 경우 $ \left \|\, n_1\enspace l_1\enspace m_{l1}\enspace s_1\enspace m_{s1};\enspace n_2\enspace l_2\enspace m_{l2}\enspace s_2\enspace m_{s2}\,\right \rangle$로 표기되지 않을까 생각할 수 있습니다. 바닥 상태 헬륨은 $ \left \|\, 1\enspace 0\enspace 0\enspace \frac{1}{2}\enspace {+}\frac{1}{2};\enspace 1\enspace 0\enspace 0\enspace \frac{1}{2}\enspace {-}\frac{1}{2}\,\right \rangle$이지 않을까요?
 
-![전자 1은 스핀 업, 전자 2는 스핀 다운으로 나타낸 잘못된 헬륨 그림](/assets/img/atomic-term-symbols/helium_1.png)
+![전자 1은 스핀 업, 전자 2는 스핀 다운으로 나타낸 잘못된 헬륨 그림](/assets/img/atomic-term-symbols/helium_1.svg)
 
 이것이 너무 편리하다고 느끼신다면 직감이 탁월하십니다. 위 추측은 틀렸기 때문이지요. 총 두 개의 상호보완적인 이유로 인하여 에너지 상태는 *전자 각각의* 양자수로 나타낼 수 없습니다.
 
@@ -152,7 +152,7 @@ $$\psi = \psi_{\left(n, \,l, \,m_l,\, s,\, m_s\right)} = \left |\, n\enspace l\e
 
 이에 더불어 $ \left \|\, n_1\enspace l_1\enspace m_{l1}\enspace s_1\enspace m_{s1};\enspace n_2\enspace l_2\enspace m_{l2}\enspace s_2\enspace m_{s2}\,\right \rangle$와 같은 표기는 두 전자를 구분할 수 있다는 것을 의미합니다. 하지만 세상의 모든 전자는 같고 서로 구별하는 것이 불가능합니다. 바닥 상태 헬륨의 경우 (1) '전자 1'과 '전자 2'는 존재하지 않으며 (2) 항상 스핀 업 그리고 항상 스핀 다운인 전자는 없고 어느 전자든 관찰 행위에 의해 스핀 업 또는 다운으로 측정될 수 있습니다.
 
-![헬륨의 두 전자는 구분할 수 없으므로 어느 전자도 항상 스핀 업 또는 스핀 다운이 아님](/assets/img/atomic-term-symbols/helium_2.png)
+![헬륨의 두 전자는 구분할 수 없으므로 어느 전자도 항상 스핀 업 또는 스핀 다운이 아님](/assets/img/atomic-term-symbols/helium_2.svg)
 
 그렇다면 다전자 원자를 완전하게 명시하는 양자수는 무엇일까요? 다르게 말하자면 **어떤 Hamiltonian을 포함한 연산자 모임이 서로 commute하여 complete set of commuting observables를 이룰까요?**
 
@@ -178,7 +178,7 @@ $$\hat{S}_z = \sum_i \hat{s}_{iz}$$
 
 이미 눈치채셨겠지만 두 전체 궤도 각운동량 연산자 ($\hat{L}^2$ 또는 $\hat{L}_z$) 중 하나와 두 전체 스핀 연산자 ($\hat{S}^2$ or $\hat{S}_z$) 중 하나를 고르면 그 두 연산자는 무조건 서로 commute합니다.
 
-![서로 commute하는 H, L^2, L_z, S^2, S_z](/assets/img/atomic-term-symbols/pentagram_2.png)
+![서로 commute하는 H, L^2, L_z, S^2, S_z](/assets/img/atomic-term-symbols/pentagram_2.svg)
 
 이는 에너지 상태 $\psi (r_1, \theta_1, \phi_1, \sigma_1;\,\allowbreak r_2, \theta_2, \phi_2, \sigma_2;\, \cdots ;\,\allowbreak r_n, \theta_n, \phi_n, \sigma_n )$가 $\hat{H}$, $\hat{L}^2$, $\hat{L}_z$, $\hat{S}^2$, $\hat{S}_z$ 연산자 모두의 eigenfunction이며 이러한 연산자의 observable로 완전히 특정됨을 의미합니다. 
 
@@ -219,7 +219,7 @@ $S$의 값에 따라 $M_S$는 정수이거나 (예를 들어 $S = 1$일 때 $M_S
 
 다행히도 대다수의 전자배치의 경우 같은 전자배치의 서로 다른 두 에너지 상태가 동일한 $L$, $M_L$, $S$, $M_S$ 값을 지니지 않습니다. 따라서 대부분의 경우 $E$를 전자배치로 대체할 수 있습니다.
 
-![E, L^2, L_z, S^2, S_z에 각각 대응하는 전자 배치(대부분의 경우), L, M_L, S, M_S](/assets/img/atomic-term-symbols/observables_qnumbers_2.png)
+![E, L^2, L_z, S^2, S_z에 각각 대응하는 전자 배치(대부분의 경우), L, M_L, S, M_S](/assets/img/atomic-term-symbols/observables_qnumbers_2.svg)
 
 결론적으로 모든 경우에 에너지 상태는 $E$, $L$, $M_L$, $S$, $M_S$로 특정할 수 있으며, 대다수의 경우:
 
@@ -229,7 +229,7 @@ $S$의 값에 따라 $M_S$는 정수이거나 (예를 들어 $S = 1$일 때 $M_S
 
 예를 들어 바닥 상태 헬륨 원자는 $1s^2$, $L=0$, $M_L=0$, $S=0$, $M_S=0$ 이므로(어떻게 이 값을 구하였는지는 나중에 설명할 예정입니다) $\left \|\, 1s^2\enspace 0\enspace 0\enspace 0\enspace 0\,\right \rangle$로 표기할 수 있습니다.
 
-![1s2, L = 0, M_L = 0, S = 0, M_S = 0으로 원자 전체를 나타낸 바닥 상태 헬륨](/assets/img/atomic-term-symbols/helium_3.png)
+![1s2, L = 0, M_L = 0, S = 0, M_S = 0으로 원자 전체를 나타낸 바닥 상태 헬륨](/assets/img/atomic-term-symbols/helium_3.svg)
 
 # 각주
 
